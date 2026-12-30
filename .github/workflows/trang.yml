@@ -1,0 +1,19 @@
+# Xuất docs/ lên mmtai.app. Máy arm vì ubuntu-latest từng kẹt hàng chờ hơn 1 tiếng (31/12/2026).
+name: trang
+on:
+  push:
+    branches: [main]
+    paths: ["docs/**", ".github/workflows/trang.yml"]
+  workflow_dispatch:
+permissions: {contents: read, pages: write, id-token: write}
+concurrency: {group: trang, cancel-in-progress: true}
+jobs:
+  trang:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 10
+    environment: {name: github-pages}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/upload-pages-artifact@v3
+        with: {path: docs}
+      - uses: actions/deploy-pages@v4
