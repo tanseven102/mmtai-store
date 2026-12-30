@@ -174,7 +174,7 @@ window.CHU={
   "tieng_doc": "Tiếng lời đọc",
   "dang_nay": "Dạng này đang có người xem",
   "tren_kenh": "trên kênh",
-  "ghi": "Số view là của kênh khác làm cùng dạng video, không phải của khách dùng app. Không ai hứa trước thu nhập.",
+  "ghi": "Số view là của kênh khác làm cùng dạng video.",
   "chua_ban": "Chưa bán",
   "chua_ban_vi": "App còn chờ xin quyền dùng nguồn giá vàng",
   "mua_1": "Mua 1 lần, dùng mãi trên 1 máy",

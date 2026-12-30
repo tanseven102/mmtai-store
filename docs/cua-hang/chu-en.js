@@ -174,7 +174,7 @@ window.CHU={
   "tieng_doc": "Narration",
   "dang_nay": "People already watch this kind of video",
   "tren_kenh": "on the channel",
-  "ghi": "Views belong to another channel that makes the same kind of video, not to our customers. Nobody can promise income.",
+  "ghi": "Views belong to another channel that makes the same kind of video.",
   "chua_ban": "Not on sale yet",
   "chua_ban_vi": "We are still waiting for permission to use the gold price source",
   "mua_1": "Pay once, keep it on one computer. About US$39",
