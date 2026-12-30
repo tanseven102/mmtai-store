@@ -35,6 +35,14 @@ C = {"vi": dict(
 THANG = "January February March April May June July August September October November December".split()
 
 
+
+def nut_ngon_ngu(n, kia):                      # cùng một nút với trang chủ (khuon.html)
+    muc = [("vi", "Tiếng Việt"), ("en", "English")]
+    ds = "".join(f'<a href="{"" if x == n else kia}" lang="{x}"' + (' aria-current="true"' if x == n else f' hreflang="{x}"') + f">{t}</a>" for x, t in muc)
+    nhan = {"vi": "Ngôn ngữ: Tiếng Việt", "en": "Language: English"}[n]
+    return f'''<details class="nn"><summary aria-label="{nhan}"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9c-2.6-2.6-3.9-5.6-3.9-9S9.4 5.6 12 3z"/></svg><span>{n.upper()}</span><svg class="mui" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div>{ds}</div></details>'''
+
+
 def ngay(s, n): y, m, d = map(int, s[:10].split("-")); return f"{d}/{m}/{y}" if n == "vi" else f"{THANG[m-1]} {d}, {y}"
 def view(v, n):
     x = f"{v/1e6:.1f}".rstrip("0").rstrip(".")
@@ -54,7 +62,7 @@ def khung(n, duong, kia, title, md, than, them="", anh_og=W + "/assets/loop/anim
     vi, en = (duong, kia) if n == "vi" else (kia, duong)
     nav = "".join(f'<a href="{dn(x, n)}"{" aria-current=page" if chon == x else ""}>{c["nhom"][x][0]}</a>' for x in c["nhom"])
     return f"""<!DOCTYPE html><html lang="{n}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{h(title)}</title><meta name="description" content="{h(md)}"><link rel="canonical" href="{W}{duong}"><link rel="alternate" hreflang="vi" href="{W}{vi}"><link rel="alternate" hreflang="en" href="{W}{en}"><link rel="alternate" hreflang="x-default" href="{W}{en}"><link rel="alternate" type="application/rss+xml" title="{c['ten']}" href="{c['goc']}rss.xml"><meta property="og:type" content="{loai}"><meta property="og:title" content="{h(title)}"><meta property="og:description" content="{h(md)}"><meta property="og:url" content="{W}{duong}"><meta property="og:image" content="{anh_og}"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="/blog/blog.css">{them}</head><body>
-<a class="boqua" href="#nd">{c['bo_qua']}</a><header class="dau"><div class="w"><a class="logo" href="{c['nha']}">MMTAI</a><nav aria-label="Blog"><a href="{c['goc']}"{" aria-current=page" if chon == "goc" else ""}>Blog</a>{nav}</nav><a class="nn" href="{kia}" hreflang="{k}" lang="{k}">{c['kia']}</a><a class="nut" href="{c['nha']}#app">{c['app']}</a></div></header>
+<a class="boqua" href="#nd">{c['bo_qua']}</a><header class="dau"><div class="w"><a class="logo" href="{c['nha']}">MMTAI</a><nav aria-label="Blog"><a href="{c['goc']}"{" aria-current=page" if chon == "goc" else ""}>Blog</a>{nav}</nav>{nut_ngon_ngu(n, kia)}<a class="nut" href="{c['nha']}#app">{c['app']}</a></div></header>
 <main id="nd">{than}</main>
 <footer><div class="w"><a class="logo" href="{c['nha']}">MMTAI</a><p>{c['chan']}</p><p><a href="{c['goc']}">Blog</a> · <a href="{c['goc']}rss.xml">RSS</a> · <a href="{c['nha']}">mmtai.app</a></p></div></footer></body></html>"""
 

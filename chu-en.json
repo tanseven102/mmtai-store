@@ -3,9 +3,6 @@
  "goc": "../",
  "duong": "en/",
  "nha": "#",
- "link_kia": "../",
- "ma_kia": "vi",
- "ten_kia": "Tiếng Việt",
  "tieu_de": "MMTAI · One click with Claude &amp; Codex, one finished video",
  "mo_ta": "Windows apps that make YouTube videos. Type a title, click once, get a video with narration, music, sound effects and thumbnails.",
  "nav_app": "Apps",
@@ -27,5 +24,10 @@
  "h3_lo": "What you need",
  "h2_hoi": "Questions people ask",
  "link_blog": "/en/blog/",
- "chan_blog": "Blog: earn online and grow on YouTube"
+ "chan_blog": "Blog: earn online and grow on YouTube",
+ "nn_nhan": "Language: English",
+ "ma_hien": "EN",
+ "nn_muc": "<a href=\"../\" hreflang=\"vi\" lang=\"vi\">Tiếng Việt</a><a href=\"./\" aria-current=\"true\" lang=\"en\">English</a>",
+ "link_rt": "/en/privacy/",
+ "chan_rt": "Privacy and terms"
 }

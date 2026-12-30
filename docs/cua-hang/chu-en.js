@@ -142,6 +142,10 @@ window.CHU={
    "Download the free installer, open it and copy your machine code. Pick an app on this page, paste the code and pay by scanning the QR code. Once the money arrives your KEY appears on this page, usually within a few minutes. Paste it and the app opens, for good, on that computer."
   ],
   [
+   "Do I lose my app when I change computers?",
+   "No. Sign in with Google on this page, open My apps, remove the old computer and add the new one. A new KEY appears within a few minutes at no extra cost. Each app can move twice in 30 days."
+  ],
+  [
    "Can I get a refund?",
    "No. Purchases are not refundable. Watch the sample clip, read what the app does not do and check your computer before you pay."
   ],
@@ -159,6 +163,33 @@ window.CHU={
   ]
  ],
  "T": {
+  "dang_nhap": "Sign in",
+  "dn_de": "Sign in to buy",
+  "dn_vi": "Your apps and KEYs are kept in your Google account, so you can move them to a new computer yourself.",
+  "dn_rieng": "MMTAI only receives your name, email and profile picture.",
+  "dn_dang": "Signing you in…",
+  "dn_hong": "The Google button did not load. Check your connection and reload the page.",
+  "tk_app": "My apps",
+  "tk_ra": "Sign out",
+  "tk_trong": "You have no apps yet.",
+  "tk_chon": "Choose an app",
+  "tk_mua": "Bought on",
+  "tk_tang": "Received free on",
+  "tk_may": "In use on computer",
+  "tk_xoa": "Remove this computer",
+  "tk_hoi": "Remove this computer? The app will lock there. You can move an app twice in 30 days.",
+  "tk_co": "Remove",
+  "tk_thoi": "Keep it",
+  "tk_chua": "Not on any computer",
+  "tk_gan": "Add this computer",
+  "tk_cho": "Making your KEY. This usually takes a few minutes.",
+  "tk_doi_tien": "Waiting for payment",
+  "tk_mo": "Open order",
+  "tang": "Free at launch",
+  "tang_1": "One computer per account, yours to keep",
+  "tang_nhan": "Get my free KEY",
+  "tang_ten": "Get this app free",
+  "b3_tang": "Paste the machine code below and get your KEY.",
   "xem": "View",
   "chi_tiet": "See details and buy ↗",
   "sap": "Coming soon",
@@ -178,7 +209,7 @@ window.CHU={
   "chua_ban": "Not on sale yet",
   "chua_ban_vi": "We are still waiting for permission to use the gold price source",
   "mua_1": "Pay once, keep it on one computer. About US$39",
-  "b1": "Download the installer and run it. About 400 MB, everything included.",
+  "b1": "Download the installer and run it. About 360 MB, everything included.",
   "b2": "Open MMTAI Apps and copy your machine code.",
   "b3": "Paste the code below, scan the QR code to pay, get your KEY.",
   "tai": "Download for Windows",
@@ -210,6 +241,10 @@ window.CHU={
   "zalo": "Message us on Zalo"
  },
  "LOI": {
+  "dang_nhap": "Your session has ended. Please sign in again.",
+  "doi_nhieu": "This app has moved twice in the last 30 days. Try again later.",
+  "da_nhan": "This account already has this free app. Open My apps to see the KEY.",
+  "chua_mo": "Google sign-in is paused. Try again later.",
   "may": "That machine code is not right. Open MMTAI Apps, click Copy code and paste it again.",
   "lien_he": "Enter your email or Zalo number.",
   "da_mua": "This computer already owns this app. Open your earlier order link to get the KEY.",

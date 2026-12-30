@@ -139,7 +139,11 @@ window.CHU={
   ],
   [
    "Mua rồi nhận app ra sao?",
-   "Tải bộ cài miễn phí, mở lên và bấm Chép mã. Chọn app trên trang này, dán mã máy, quét QR để chuyển khoản. Nhận được tiền, KEY hiện ngay trên trang, thường trong vài phút. Dán KEY vào là app mở, dùng mãi trên máy đó."
+   "Tải bộ cài miễn phí, mở lên và bấm Chép mã. Chọn app trên trang này, đăng nhập Google, dán mã máy, quét QR để chuyển khoản. Nhận được tiền, KEY hiện ngay trên trang, thường trong vài phút. Dán KEY vào là app mở, dùng mãi trên máy đó."
+  ],
+  [
+   "Đổi máy tính thì app đã mua có mất không?",
+   "Không. Đăng nhập Google trên trang này, mở App của tôi, xoá máy cũ rồi gắn máy mới. KEY mới hiện sau ít phút, bạn không phải trả thêm tiền. Mỗi app đổi được 2 lần trong 30 ngày."
   ],
   [
    "Mua rồi có được hoàn tiền không?",
@@ -159,6 +163,33 @@ window.CHU={
   ]
  ],
  "T": {
+  "dang_nhap": "Đăng nhập",
+  "dn_de": "Đăng nhập để mua",
+  "dn_vi": "App đã mua và KEY được lưu trong tài khoản Google của bạn. Sau này đổi máy, bạn tự chuyển được.",
+  "dn_rieng": "MMTAI chỉ nhận tên, email và ảnh đại diện.",
+  "dn_dang": "Đang đăng nhập…",
+  "dn_hong": "Không tải được nút Google. Kiểm tra mạng rồi tải lại trang.",
+  "tk_app": "App của tôi",
+  "tk_ra": "Đăng xuất",
+  "tk_trong": "Bạn chưa có app nào.",
+  "tk_chon": "Chọn app",
+  "tk_mua": "Mua ngày",
+  "tk_tang": "Nhận tặng ngày",
+  "tk_may": "Đang dùng trên máy",
+  "tk_xoa": "Xoá máy này",
+  "tk_hoi": "Xoá máy này? App trên máy đó sẽ khoá lại. Bạn đổi được 2 lần trong 30 ngày.",
+  "tk_co": "Xoá máy",
+  "tk_thoi": "Giữ lại",
+  "tk_chua": "Chưa gắn máy nào",
+  "tk_gan": "Gắn máy mới",
+  "tk_cho": "Đang tạo KEY, thường mất vài phút.",
+  "tk_doi_tien": "Đang chờ tiền vào",
+  "tk_mo": "Mở đơn",
+  "tang": "Miễn phí khai trương",
+  "tang_1": "Tặng 1 máy cho mỗi tài khoản, dùng mãi",
+  "tang_nhan": "Nhận KEY miễn phí",
+  "tang_ten": "Nhận app miễn phí",
+  "b3_tang": "Dán mã máy vào ô dưới, bấm nhận KEY.",
   "xem": "Xem",
   "chi_tiet": "Xem chi tiết và mua ↗",
   "sap": "Sắp có",
@@ -178,7 +209,7 @@ window.CHU={
   "chua_ban": "Chưa bán",
   "chua_ban_vi": "App còn chờ xin quyền dùng nguồn giá vàng",
   "mua_1": "Mua 1 lần, dùng mãi trên 1 máy",
-  "b1": "Tải bộ cài, chạy file vừa tải. Khoảng 400 MB, có đủ mọi thứ.",
+  "b1": "Tải bộ cài, chạy file vừa tải. Khoảng 360 MB, có đủ mọi thứ.",
   "b2": "Mở MMTAI Apps, bấm Chép mã để lấy mã máy.",
   "b3": "Dán mã máy vào ô dưới, quét QR để trả tiền, nhận KEY.",
   "tai": "Tải bộ cài cho Windows",
@@ -210,6 +241,10 @@ window.CHU={
   "zalo": "Nhắn Zalo"
  },
  "LOI": {
+  "dang_nhap": "Phiên đăng nhập đã hết. Hãy đăng nhập lại.",
+  "doi_nhieu": "App này đã đổi máy 2 lần trong 30 ngày. Bạn thử lại sau.",
+  "da_nhan": "Tài khoản này đã nhận app tặng rồi. Mở App của tôi để xem KEY.",
+  "chua_mo": "Đăng nhập Google đang tạm nghỉ, bạn thử lại sau.",
   "may": "Mã máy chưa đúng. Mở MMTAI Apps, bấm Chép mã rồi dán lại.",
   "lien_he": "Điền số Zalo hoặc email của bạn.",
   "da_mua": "Máy này đã mua app này rồi. Mở lại đường dẫn đơn cũ để lấy KEY.",

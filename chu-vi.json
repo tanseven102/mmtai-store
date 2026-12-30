@@ -3,9 +3,6 @@
  "goc": "",
  "duong": "",
  "nha": "#",
- "link_kia": "en/",
- "ma_kia": "en",
- "ten_kia": "English",
  "tieu_de": "MMTAI · 1 Click với Claude &amp; Codex, ra video hoàn chỉnh",
  "mo_ta": "Bộ ứng dụng làm video YouTube trên máy Windows. Gõ tiêu đề, bấm một lần, ra video có giọng, nhạc, tiếng động, ảnh bìa.",
  "nav_app": "Ứng dụng",
@@ -27,5 +24,10 @@
  "h3_lo": "Bạn cần chuẩn bị",
  "h2_hoi": "Câu hỏi thường gặp",
  "link_blog": "/blog/",
- "chan_blog": "Blog: học kiếm tiền online và làm YouTube"
+ "chan_blog": "Blog: học kiếm tiền online và làm YouTube",
+ "nn_nhan": "Ngôn ngữ: Tiếng Việt",
+ "ma_hien": "VI",
+ "nn_muc": "<a href=\"./\" aria-current=\"true\" lang=\"vi\">Tiếng Việt</a><a href=\"en/\" hreflang=\"en\" lang=\"en\">English</a>",
+ "link_rt": "/rieng-tu/",
+ "chan_rt": "Riêng tư và điều khoản"
 }
