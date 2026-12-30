@@ -42,7 +42,7 @@ ${a.cho?`<div class="mua"><b>${T.chua_ban}</b><small>${T.chua_ban_vi}</small></d
 if(!hop.open)hop.showModal();hop.scrollTop=0;canh(hop);
 if(!a.cho){const bm=kho.doc()[id];bm?theo(id,bm):mau(id)}}
 const chu=(p,t)=>{p.textContent=t;return p};
-function mau(id){const d=$("#don");d.innerHTML=`<h3>${T.mua}</h3><form novalidate><label>${T.ma_may}<input name="may" placeholder="${T.ma_may_vd}" autocomplete="off" spellcheck="false" maxlength="40"></label><label>${T.lien_he}<input name="lien_he" autocomplete="email" maxlength="120"></label><p class="phu2">${T.lien_he_vi}</p><button class="nut">${T.tao_don}</button><p role="status" class="sai"></p></form>`;
+function mau(id){const d=$("#don");d.innerHTML=`<h3>${T.mua}</h3><form novalidate><label>${T.ma_may}<input name="may" placeholder="${T.ma_may_vd}" autocomplete="off" spellcheck="false" maxlength="40"></label><label>${T.lien_he}<input name="lien_he" autocomplete="email" maxlength="120"></label><p class="phu2">${T.lien_he_vi}</p><p class="phu2"><b>${T.khong_hoan}</b></p><button class="nut">${T.tao_don}</button><p role="status" class="sai"></p></form>`;
 const f=$("form",d),b=$("button",f),bao=$("[role=status]",f);
 f.onsubmit=async e=>{e.preventDefault();const may=f.may.value,lh=f.lien_he.value.trim();
 if(may.toUpperCase().replace(/[^0-9A-F]/g,"").length!==16){chu(bao,LOI.may);return f.may.focus()}

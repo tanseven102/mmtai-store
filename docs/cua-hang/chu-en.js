@@ -142,6 +142,10 @@ window.CHU={
    "Download the free installer, open it and copy your machine code. Pick an app on this page, paste the code and pay by scanning the QR code. Once the money arrives your KEY appears on this page, usually within a few minutes. Paste it and the app opens, for good, on that computer."
   ],
   [
+   "Can I get a refund?",
+   "No. Purchases are not refundable. Watch the sample clip, read what the app does not do and check your computer before you pay."
+  ],
+  [
    "Can I pay with an international card?",
    "Not yet. For now payment is by Vietnamese bank transfer only."
   ],
@@ -183,6 +187,7 @@ window.CHU={
   "ma_may_vd": "XXXX-XXXX-XXXX-XXXX",
   "lien_he": "Email or Zalo",
   "lien_he_vi": "So the seller can reach you if something goes wrong with the order.",
+  "khong_hoan": "Purchases are not refundable. Check the sample clip and what the app does not do, above, before you pay.",
   "tao_don": "Create the payment QR code",
   "dang_tao": "Creating your order…",
   "quet": "Scan with a Vietnamese banking app",

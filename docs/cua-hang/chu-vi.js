@@ -142,6 +142,10 @@ window.CHU={
    "Tải bộ cài miễn phí, mở lên và bấm Chép mã. Chọn app trên trang này, dán mã máy, quét QR để chuyển khoản. Nhận được tiền, KEY hiện ngay trên trang, thường trong vài phút. Dán KEY vào là app mở, dùng mãi trên máy đó."
   ],
   [
+   "Mua rồi có được hoàn tiền không?",
+   "Không. App đã mua không hoàn tiền. Bạn xem kỹ đoạn mẫu, phần Không làm và cấu hình máy cần có trước khi trả tiền."
+  ],
+  [
    "Trả bằng thẻ quốc tế được không?",
    "Chưa được. Hiện chỉ nhận chuyển khoản ngân hàng Việt Nam qua mã QR."
   ],
@@ -183,6 +187,7 @@ window.CHU={
   "ma_may_vd": "XXXX-XXXX-XXXX-XXXX",
   "lien_he": "Zalo hoặc email",
   "lien_he_vi": "Để người bán tìm được bạn khi đơn có trục trặc.",
+  "khong_hoan": "App đã mua không hoàn tiền. Hãy xem kỹ đoạn mẫu và phần Không làm ở trên trước khi trả tiền.",
   "tao_don": "Tạo mã QR để trả tiền",
   "dang_tao": "Đang tạo đơn…",
   "quet": "Quét mã này bằng app ngân hàng",
