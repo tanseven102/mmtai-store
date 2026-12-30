@@ -1,0 +1,449 @@
+{
+ "id": "sLgHqZSe2o0",
+ "nhom": "dung-video",
+ "luc": "2026-12-30T22:04:59+07:00",
+ "video": {
+  "tieu_de": "How to edit SO good your viewers get addicted to your videos",
+  "kenh": "Learn By Leo",
+  "kenh_url": "https://www.youtube.com/channel/UC3zZSQjycS-dkTgz8Z6n9hA",
+  "view": 6292545,
+  "giay": 872,
+  "ngay": "2024-03-19"
+ },
+ "vi": {
+  "tieu_de": "Cách dựng video YouTube để giữ chân người xem",
+  "slug": "cach-dung-video-youtube-giu-chan-nguoi-xem",
+  "mo_ta": "Hướng dẫn chọn phong cách dựng, thay đổi hình ảnh, nối cảnh mượt và dùng âm thanh, nhạc nền để người xem ở lại với video YouTube của bạn.",
+  "tra_loi_ngan": "Hãy xác định người xem muốn trải nghiệm gì, rồi chọn nhịp dựng phù hợp với trải nghiệm đó. Sau đó thay đổi hình ảnh có chủ đích, nối các cảnh sao cho mắt không bị giật, và dùng hiệu ứng âm thanh cùng nhạc nền để dẫn dắt cảm xúc. Cắt càng nhanh không có nghĩa là càng tốt.",
+  "mo_bai": [
+   "Cắt bỏ khoảng lặng và những đoạn nói hỏng mới chỉ là bước đầu. Một video đã cắt gọn vẫn có thể nhàm chán nếu cả phút chỉ có vài hình để nhìn, hoặc gây mệt nếu hình nhảy liên tục mà không có lý do.",
+   "Bài này sắp xếp lại phương pháp dựng của Leo, chủ kênh Learn By Leo, trong một video năm 2024. Đây là khung để bạn ra quyết định khi dựng, không phải hướng dẫn thao tác trên một phần mềm cụ thể."
+  ],
+  "muc": [
+   {
+    "h": "Chọn phong cách dựng theo người xem",
+    "giay": 63,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Leo so sánh hai thái cực. Một bên là Sam, người quay cảnh mình nói chuyện trong xe rồi đi tập. Video dài 26 phút nhưng chỉ có 17 lần cắt, tức trung bình khoảng 90 giây một lần. Bên kia là MrBeast với nhịp cắt dồn dập."
+     },
+     {
+      "loai": "p",
+      "chu": "Cả hai đều hiệu quả vì phục vụ hai nhu cầu khác nhau. Người xem Sam muốn có cảm giác đang đi chơi cùng một người bạn, nên hiệu ứng lòe loẹt sẽ phá hỏng sự chân thật. Người xem MrBeast tìm đến để giải trí, nên họ thích nhịp nhanh."
+     },
+     {
+      "loai": "p",
+      "chu": "Trước khi mở phần mềm, hãy viết ra một câu: người xem bấm vào video này để có cảm giác gì? Dùng câu đó để xét từng lựa chọn. Ví dụ, cắt hết khoảng ngừng giúp video giải trí cuốn hơn nhưng làm lời nói bớt tự nhiên. Với vlog tâm sự, bạn nên giữ lại một phần."
+     }
+    ]
+   },
+   {
+    "h": "Phối hợp các loại cảnh quay",
+    "giay": 184,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Mắt người chú ý khi có thứ gì đó thay đổi. Vì vậy, một phút chỉ có ba hình khác nhau thường khá tẻ. Leo khuyên luân phiên nhiều loại cảnh, mỗi loại làm đúng việc của nó."
+     },
+     {
+      "loai": "bang",
+      "cot": [
+       "Loại cảnh",
+       "Là gì",
+       "Nên dùng khi nào"
+      ],
+      "hang": [
+       [
+        "A-roll",
+        "Người xem vừa thấy vừa nghe bạn nói",
+        "Dùng ngắn, lúc nói điều quan trọng và cần sự gần gũi"
+       ],
+       [
+        "B-roll",
+        "Cảnh quay riêng, minh họa cho lời nói",
+        "Dùng nhiều nhất có thể để người xem hiểu nhanh hơn"
+       ],
+       [
+        "Cảnh có sẵn (stock)",
+        "Một dạng b-roll mà Leo coi là lựa chọn lười hơn",
+        "Khi bạn không có cảnh tự quay phù hợp"
+       ],
+       [
+        "Đồ họa chuyển động",
+        "Hình động dùng để giải thích",
+        "Khi ý phức tạp, nói suông sẽ chậm hoặc khó hiểu"
+       ]
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Để minh họa cho đồ họa chuyển động, Leo nhắc đến một video của Dude Perfect. Nhân vật phải giải một câu đố toán bằng các quả bi-a. Đoạn này cần thiết nhưng dễ chán, và một hình động ngắn đã giải thích xong rất nhanh. Hãy tìm trong video của bạn những đoạn tương tự: bắt buộc phải có nhưng khó diễn đạt bằng lời."
+     },
+     {
+      "loai": "luu_y",
+      "chu": "Đừng cắt ngắn mọi cảnh chỉ để cho nhanh. Đổi hình quá nhiều khiến người xem rối và mất hứng. Nếu một cảnh thú vị suốt 10 giây, cứ để nó đủ 10 giây."
+     }
+    ]
+   },
+   {
+    "h": "Làm cảnh tĩnh sinh động mà không cần cắt",
+    "giay": 372,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Bạn có thể tạo thay đổi ngay trong một cảnh. Với ảnh hoặc cảnh đứng yên, hãy cho kích thước hay vị trí thay đổi từ từ, hoặc thử đổi góc phối cảnh. Khi nói đến ý quan trọng trong a-roll, hãy phóng gần vào khuôn mặt để báo hiệu rằng đoạn này đáng nghe."
+     },
+     {
+      "loai": "p",
+      "chu": "Khi đưa một bức ảnh lên màn hình, đừng để người xem tự tìm xem phải nhìn vào đâu. Hãy dẫn mắt họ đến điểm chính bằng một trong các cách sau:"
+     },
+     {
+      "loai": "ds",
+      "y": [
+       "Tạo chuyển động cho dòng chữ hoặc vùng ảnh quan trọng nhất.",
+       "Làm tối hoặc làm mờ phần xung quanh.",
+       "Chỉnh màu ảnh ngả sang đỏ để tạo cảm giác tiêu cực, sang vàng hoặc xanh lá để tạo cảm giác tích cực.",
+       "Thêm vòng tròn, mũi tên hoặc gạch chân.",
+       "Làm chủ thể phát sáng."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Phụ đề cũng cần có mục đích. Leo chỉ thêm chữ khi muốn người xem để ý kỹ một vài từ, và giữ mỗi lần tối đa ba từ cho dễ đọc. Chữ chạy kín video dễ gây khó chịu và chiếm chỗ của hình ảnh hay hơn. Tuy vậy, nếu thật sự không có gì để chiếu, có chữ vẫn thường tốt hơn để trống."
+     },
+     {
+      "loai": "p",
+      "chu": "Cuối cùng, chỉnh màu, làm tối viền khung hình hoặc thêm hạt chuyển động nhẹ sẽ giúp video dễ nhìn hơn. Hiệu ứng rung lắc là chuyện sở thích: Leo không dùng vì không thích vẻ ngoài của nó."
+     }
+    ]
+   },
+   {
+    "h": "Nối cảnh sao cho mắt không bị giật",
+    "giay": 516,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Đa dạng hình ảnh cần đi cùng sự liền mạch. Mục tiêu là khoảnh khắc này trôi sang khoảnh khắc kế tiếp mà người xem không để ý đến việc dựng."
+     },
+     {
+      "loai": "buoc",
+      "y": [
+       "Kiểm tra từng hình đồ họa. Hãy cho nó di chuyển vào khung thay vì đột ngột hiện ra.",
+       "Nếu không muốn làm chuyển động, hãy thêm một âm thanh như tiếng màn trập hoặc tiếng pop để sự xuất hiện có lý do.",
+       "Ở mỗi điểm cắt, xem khung cuối của cảnh trước và khung đầu của cảnh sau. Điểm cần nhìn nên nằm gần cùng một vị trí trên màn hình.",
+       "Nếu hai cảnh vẫn không khớp, cân nhắc một hiệu ứng chuyển cảnh toàn màn hình."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Bước thứ ba dễ bị bỏ quên nhất. Nếu mắt phải chạy từ mép này sang mép kia sau mỗi lần cắt, người xem sẽ khó đắm mình vào nội dung. Bạn có thể dời hoặc phóng cảnh sau một chút để hai điểm nhìn gần nhau hơn."
+     },
+     {
+      "loai": "p",
+      "chu": "Thỉnh thoảng bạn vẫn có thể cố ý phá sự liền mạch. Một cú giật đúng lúc sẽ kéo sự chú ý trở lại, miễn là nó không xuất hiện liên tục."
+     }
+    ]
+   },
+   {
+    "h": "Thêm hiệu ứng âm thanh đúng chỗ",
+    "giay": 641,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Âm thanh giúp người xem cảm nhận các điểm cắt và chuyển động bằng thêm một giác quan. Hãy gom sẵn một bộ âm thanh trước khi dựng. Leo gợi ý Freesound và Epidemic Sound. Bạn nên tự kiểm tra điều kiện sử dụng của từng âm thanh trước khi đăng."
+     },
+     {
+      "loai": "p",
+      "chu": "Bắt đầu từ phần đơn giản: vật di chuyển thì thêm tiếng lướt gió, phần được làm nổi bật thì thêm tiếng nhấn. Sau đó mới dùng ba loại âm thanh tác động đến cảm xúc:"
+     },
+     {
+      "loai": "ds",
+      "y": [
+       "Riser: âm dâng dần, tạo căng thẳng và báo rằng sắp có điều quan trọng.",
+       "Hit: âm nhấn mạnh, giải tỏa căng thẳng và làm khoảnh khắc có sức nặng. Có thể dùng riêng hoặc đặt sau riser.",
+       "Drone: âm nền kéo dài, gợi bí ẩn và hồi hộp, hợp với không khí tối."
+      ]
+     },
+     {
+      "loai": "luu_y",
+      "chu": "Chỉ dùng riser khi thật sự có điều đáng chờ. Nếu báo hiệu nhiều lần mà không có gì xảy ra, người xem sẽ thôi tin vào tín hiệu đó. Hit cũng mất tác dụng khi bị lạm dụng."
+     }
+    ]
+   },
+   {
+    "h": "Chọn nhạc theo từng đoạn nội dung",
+    "giay": 724,
+    "khoi": [
+     {
+      "loai": "buoc",
+      "y": [
+       "Chia video thành các đoạn theo chủ đề.",
+       "Ghi cảm xúc bạn muốn người xem có ở mỗi đoạn, chẳng hạn chờ đợi hoặc hào hứng.",
+       "Tìm bài nhạc hợp với từng cảm xúc.",
+       "Căn chỗ nhạc cao trào hoặc lắng xuống khớp với điểm chuyển nội dung, ví dụ lúc từ vấn đề sang giải pháp.",
+       "Ngắt nhạc đột ngột ở khoảnh khắc đặc biệt, hoặc cho nhạc nhỏ dần để báo đoạn đó sắp hết."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Việc tìm nhạc tốn thời gian và Leo nói thẳng rằng bạn nên đầu tư cho khâu này. Về nguồn miễn phí, Leo nhắc đến Thư viện âm thanh của YouTube. Leo cho rằng dịch vụ nhạc bản quyền trả phí là lựa chọn tốt nhất nếu bạn làm nghiêm túc, và kể rằng mình đã tiết kiệm khoảng 4 giờ trong một lần dùng."
+     },
+     {
+      "loai": "luu_y",
+      "chu": "Leo có liên kết tiếp thị cho dịch vụ nhạc mình giới thiệu và không nói giá trong video. Hãy xem mức phí và điều khoản hiện tại rồi mới đăng ký. Người mới có thể bắt đầu với nguồn miễn phí."
+     }
+    ]
+   },
+   {
+    "h": "Những điều video chưa nói rõ",
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Leo cho biết ba video đầu trên kênh này đạt hơn 300.000 lượt xem và khoảng 13.000 người đăng ký mà không quảng bá. Leo cũng nói đã từng đưa một kênh khác lên khoảng 60.000 người đăng ký. Đó là lời kể của riêng Leo, người đã có nhiều năm kinh nghiệm, không phải mức bạn nên chờ đợi. Video cũng có đoạn mời đặt lịch tư vấn."
+     },
+     {
+      "loai": "p",
+      "chu": "Video không chỉ cách làm từng hiệu ứng, cũng không nói mất bao lâu để dựng theo kiểu này. Đồ họa chuyển động, căn điểm nhìn và khớp nhạc đều là việc phải làm thêm. Với video đầu tiên, hãy chọn vài việc: luân phiên a-roll và b-roll, sửa điểm nhìn ở các chỗ cắt, rồi chọn nhạc theo đoạn. Khi đã quen, bạn học tiếp hiệu ứng nào mà người xem của mình thật sự cần."
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "h": "Bao nhiêu giây nên cắt cảnh một lần?",
+    "d": "Không có con số chung. Leo gợi ý đổi hình sau mỗi vài giây để giữ chú ý, nhưng một cảnh vẫn có thể kéo dài 10 giây nếu nó đủ thú vị. Kênh kiểu trò chuyện thân mật có thể cắt thưa hơn nhiều."
+   },
+   {
+    "h": "A-roll và b-roll khác nhau thế nào?",
+    "d": "A-roll là cảnh người xem vừa thấy vừa nghe bạn nói. B-roll là cảnh quay riêng, được chèn vào trong lúc bạn nói để minh họa cho lời nói."
+   },
+   {
+    "h": "Có nên thêm phụ đề chạy suốt video không?",
+    "d": "Theo Leo, chỉ nên thêm chữ khi muốn nhấn mạnh một vài từ, mỗi lần không quá ba từ. Nếu không có hình nào khác để chiếu, phụ đề vẫn thường tốt hơn để trống."
+   },
+   {
+    "h": "Tìm nhạc và âm thanh miễn phí cho video YouTube ở đâu?",
+    "d": "Leo nhắc đến Thư viện âm thanh của YouTube cho nhạc và Freesound cho hiệu ứng âm thanh. Hãy đọc điều kiện sử dụng hiện tại của từng bản trước khi đăng video."
+   }
+  ]
+ },
+ "en": {
+  "tieu_de": "How to Edit YouTube Videos That Keep Viewers Watching",
+  "slug": "edit-youtube-videos-keep-viewers-watching",
+  "mo_ta": "Learn how to choose an editing style, vary your shots, smooth out your cuts and use sound and music so viewers stay with your YouTube video.",
+  "tra_loi_ngan": "Work out what experience your viewers want, then pick an editing pace that fits it. Change the visuals with a purpose, join shots so the eye never has to jump, and use sound effects and music to guide the mood. Faster cutting is not automatically better.",
+  "mo_bai": [
+   "Removing pauses and bad takes is only the first pass. A tidy video can still be dull if there are just a few things to look at each minute, and tiring if the picture keeps jumping for no reason.",
+   "This guide reorganises the editing method Leo of Learn By Leo shared in a 2024 video. Treat it as a way to make editing decisions. It does not cover the buttons in any particular program."
+  ],
+  "muc": [
+   {
+    "h": "Match the editing style to your audience",
+    "giay": 63,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Leo compares two extremes. Sam films himself talking in his car and then working out. One of his videos runs 26 minutes with only 17 cuts, or roughly one every 90 seconds. MrBeast cuts at a rapid pace."
+     },
+     {
+      "loai": "p",
+      "chu": "Both styles work because they serve different needs. Sam's viewers want to feel they are spending time with a person, so flashy animation would spoil the honesty of it. MrBeast's viewers come for entertainment, and speed suits them."
+     },
+     {
+      "loai": "p",
+      "chu": "Before you open your editor, write one sentence: what does someone want to feel when they click this video? Test each choice against it. Cutting every pause, for example, makes an entertainment video tighter but makes speech less natural. In a personal vlog, you may want to leave some pauses in."
+     }
+    ]
+   },
+   {
+    "h": "Mix your types of footage",
+    "giay": 184,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "People notice change. A minute with only three different images gives them little to notice. Leo's answer is to rotate between types of footage and give each one a clear job."
+     },
+     {
+      "loai": "bang",
+      "cot": [
+       "Footage",
+       "What it is",
+       "When to use it"
+      ],
+      "hang": [
+       [
+        "A-roll",
+        "Viewers see and hear you at once",
+        "In short stretches, for important points that need a personal feel"
+       ],
+       [
+        "B-roll",
+        "Separate footage that illustrates your words",
+        "As often as you can, to explain things faster"
+       ],
+       [
+        "Stock footage",
+        "A kind of b-roll that Leo calls the lazy version",
+        "When you have no suitable footage of your own"
+       ],
+       [
+        "Motion graphics",
+        "Animation that explains an idea",
+        "When talking alone would be slow or confusing"
+       ]
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Leo's example of motion graphics comes from a Dude Perfect video in which someone has to solve a math puzzle using pool balls. The moment was necessary but could easily have dragged. A short animation made it clear in seconds. Look for the same kind of moment in your own video: something viewers must understand that is awkward to say out loud."
+     },
+     {
+      "loai": "luu_y",
+      "chu": "Do not shorten shots just to make them short. Too much switching confuses people, and confused viewers lose interest. If a shot stays interesting for 10 seconds, let it run for 10 seconds."
+     }
+    ]
+   },
+   {
+    "h": "Add interest without another cut",
+    "giay": 372,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "You can create change inside a single shot. Give still images a slow shift in size or position, or try altering their perspective. When you reach a key point in your a-roll, zoom in on your face. It quietly tells people to listen."
+     },
+     {
+      "loai": "p",
+      "chu": "When you show an image, do not leave viewers hunting for the part that matters. Point their eyes to it in one of these ways:"
+     },
+     {
+      "loai": "ds",
+      "y": [
+       "Animate the most important text or area.",
+       "Darken or blur everything around it.",
+       "Tint the image red for a negative feel, or yellow or green for a positive one.",
+       "Add a circle, arrow or underline.",
+       "Make the subject glow."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Captions need a reason too. Leo adds them when certain words need to land, and shows no more than three words at a time so they are easy to read. Constant captions can become irritating and take the place of a better visual. If you truly have nothing else to show, though, they usually beat an empty screen."
+     },
+     {
+      "loai": "p",
+      "chu": "Color grading, a vignette or light particle effects can also make the picture more pleasant. Shaky wiggle effects are a matter of taste. Leo dislikes the look and skips them."
+     }
+    ]
+   },
+   {
+    "h": "Make each cut easy on the eye",
+    "giay": 516,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Variety needs continuity to balance it. The aim is for one moment to flow into the next without viewers noticing the editing."
+     },
+     {
+      "loai": "buoc",
+      "y": [
+       "Check every graphic. Have it move into the frame instead of popping up from nowhere.",
+       "If you would rather not animate it, add a shutter or pop sound so its arrival makes sense.",
+       "At each cut, compare the last frame of one shot with the first frame of the next. The point of interest should sit in about the same place on screen.",
+       "If two shots still clash, consider a full-screen transition between them."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Step three is the easiest to miss. If people have to look from one edge of the screen to the other at every cut, they will struggle to stay absorbed. Moving or scaling the second shot slightly can bring the two focus points closer together."
+     },
+     {
+      "loai": "p",
+      "chu": "You can still break the flow on purpose now and then. A well-timed jolt wins attention back, as long as it stays rare."
+     }
+    ]
+   },
+   {
+    "h": "Place sound effects where they belong",
+    "giay": 641,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Sound lets viewers experience your cuts and movement through a second sense. Gather a small library before you start. Leo suggests Freesound and Epidemic Sound as sources. Check the usage terms of each sound yourself before you publish."
+     },
+     {
+      "loai": "p",
+      "chu": "Start with the basics: a whoosh when something moves, and a highlight sound when something is emphasised. Then consider three effects that shape emotion:"
+     },
+     {
+      "loai": "ds",
+      "y": [
+       "Risers build tension and signal that something important is coming.",
+       "Hits release that tension and give a moment weight. Use one alone or after a riser.",
+       "Drones create mystery and suspense, and suit darker moods."
+      ]
+     },
+     {
+      "loai": "luu_y",
+      "chu": "Save risers for moments that deliver. If the build-up keeps leading nowhere, viewers stop believing it. Hits also lose their force when you overuse them."
+     }
+    ]
+   },
+   {
+    "h": "Choose music section by section",
+    "giay": 724,
+    "khoi": [
+     {
+      "loai": "buoc",
+      "y": [
+       "Split the video wherever the subject changes.",
+       "Note the mood you want in each section, such as anticipation or excitement.",
+       "Find a track that fits each mood.",
+       "Line up the rises and dips in the music with turns in the content, such as the move from problem to solution.",
+       "Stop the music suddenly for a special moment, or fade it slowly to signal that a section is ending."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Finding the right tracks takes a while, and Leo says it deserves the time. For free music, Leo mentions the YouTube Audio Library. Leo considers a paid, licensed music service the best option for people who are serious about YouTube, and reports saving about 4 hours with one on a recent project."
+     },
+     {
+      "loai": "luu_y",
+      "chu": "Leo has an affiliate link for the recommended music service, and the video does not give its price. Check current fees and terms before you subscribe. Beginners can start with free sources."
+     }
+    ]
+   },
+   {
+    "h": "What the video leaves out",
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Leo says the first three uploads on this channel brought in over 300,000 views and around 13,000 subscribers without promotion. Leo also reports growing an earlier channel to about 60,000 subscribers. Those are the creator's own figures, from someone with years of experience, and not a result you should expect. The video also invites viewers to book a call about growing their channel, so keep that in mind."
+     },
+     {
+      "loai": "p",
+      "chu": "The video does not show how to build each effect or say how long this style of editing takes. Motion graphics, matched focus points and synced music all add work. For your first video, pick a few things: alternate a-roll and b-roll, fix the focus point at your cuts, and choose music by section. After that, learn only the effects your audience would actually value."
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "h": "How often should you cut in a YouTube video?",
+    "d": "There is no single number. Leo suggests changing the visuals every few seconds to hold attention, but a shot can last 10 seconds if it stays interesting. Relaxed, personal channels can cut far less often."
+   },
+   {
+    "h": "What is the difference between a-roll and b-roll?",
+    "d": "A-roll is footage where viewers see and hear you speaking at the same time. B-roll is recorded separately and placed over your words to illustrate them."
+   },
+   {
+    "h": "Should I put captions on my whole video?",
+    "d": "Leo advises using them mainly to stress certain words, with three words or fewer on screen at once. If you have no other visual to show, captions are usually better than nothing."
+   },
+   {
+    "h": "Where can I find free music and sound effects for YouTube?",
+    "d": "Leo mentions the YouTube Audio Library for music and Freesound for sound effects. Read the current usage terms for each file before you publish."
+   }
+  ]
+ }
+}

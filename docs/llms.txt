@@ -8,6 +8,8 @@
 
 ## Articles
 
+- [How to Edit YouTube Videos That Keep Viewers Watching](https://mmtai.app/en/blog/edit-youtube-videos-keep-viewers-watching/): Learn how to choose an editing style, vary your shots, smooth out your cuts and use sound and music so viewers stay with your YouTube video.
+- [How to Build and Launch Your First App Solo: A Roadmap](https://mmtai.app/en/blog/build-and-launch-your-first-app-solo/): A beginner roadmap for building an app alone: pick one problem, choose a tech stack, add payments, launch a landing page and use feedback.
 - [How to Start Print on Demand on Etsy: A Beginner's Guide](https://mmtai.app/en/blog/start-print-on-demand-etsy-beginners/): Learn how to pick a print on demand product, check trademarks, design it, list it on Etsy and work out your real profit after every fee.
 - [How to Choose and Start a Student Side Hustle: 6 Options](https://mmtai.app/en/blog/choose-and-start-student-side-hustle/): Compare six online side hustles for students, see which can pay sooner, and learn how to pitch your first client with work they can judge.
 - [How to Edit Your First Video in DaVinci Resolve for Free](https://mmtai.app/en/blog/edit-first-video-davinci-resolve-free/): Set up a project, cut clips, balance voice and music, add titles, fix color and export your first video with the free version of DaVinci Resolve.

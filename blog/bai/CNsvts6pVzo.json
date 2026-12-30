@@ -1,0 +1,495 @@
+{
+ "id": "CNsvts6pVzo",
+ "nhom": "kiem-tien",
+ "luc": "2026-12-30T22:00:11+07:00",
+ "video": {
+  "tieu_de": "How I Code Profitable Apps SOLO (no wasted time / beginner friendly / with AI)",
+  "kenh": "Edmund Yong",
+  "kenh_url": "https://www.youtube.com/channel/UCuKVsDS3oVzTuNjnQ79pEEg",
+  "view": 2975123,
+  "giay": 453,
+  "ngay": "2024-12-27"
+ },
+ "vi": {
+  "tieu_de": "Lộ trình tự làm app đầu tiên: từ ý tưởng đến ra mắt",
+  "slug": "lo-trinh-tu-lam-app-dau-tien",
+  "mo_ta": "Lộ trình cho người mới tự làm app: chọn vấn đề, chọn công nghệ, gắn thanh toán, làm landing page, ra mắt và cải tiến theo góp ý người dùng.",
+  "tra_loi_ngan": "Hãy chọn một vấn đề cụ thể của một nhóm người dùng, rồi làm phiên bản nhỏ nhưng hoàn chỉnh với một hoặc hai tính năng chính. Sau đó gắn cổng thanh toán, đưa app lên nền tảng phù hợp, làm landing page và giới thiệu ở các cộng đồng liên quan. Khi có người dùng, thu góp ý và cập nhật thường xuyên.",
+  "mo_bai": [
+   "Nhiều người mới học code mất hàng tháng cho những thứ không giúp họ làm ra sản phẩm. Edmund Yong, người làm nội dung về startup một mình, đề xuất cách ngược lại: xác định thứ cần làm trước, rồi chỉ học phần phục vụ cho nó.",
+   "Bài này sắp xếp lại lộ trình trong video năm 2024 của Edmund thành các bước bạn có thể làm theo. Đây là bản đồ tổng quan, không phải khóa dạy code từng dòng. Bạn vẫn cần dành thời gian học và thực hành."
+  ],
+  "muc": [
+   {
+    "h": "Bắt đầu từ một vấn đề, không phải từ ngôn ngữ lập trình",
+    "giay": 87,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Mục tiêu kiểu \"tôi muốn học code\" quá rộng. Bạn không biết khi nào mình đã đạt được, nên dễ thấy mình luôn thiếu sót. Edmund gợi ý viết ý tưởng thành một câu có đủ ba phần: app làm gì, giải quyết vấn đề nào và dành cho ai."
+     },
+     {
+      "loai": "p",
+      "chu": "Ví dụ do chúng tôi đặt ra: \"Tôi muốn làm một app nhắc lịch gửi hóa đơn, để người làm tự do không quên thu tiền khách.\" Câu này cho bạn biết tính năng chính là gì và nên tìm người dùng ở đâu."
+     },
+     {
+      "loai": "p",
+      "chu": "Nếu chưa có ý tưởng, hãy nhìn vào điều đang làm chính bạn khó chịu. Khi tự gặp vấn đề, bạn hiểu nó rõ hơn và có thể giới thiệu giải pháp cho những người cùng cảnh."
+     },
+     {
+      "loai": "p",
+      "chu": "Theo Edmund, người ta sẵn sàng trả tiền khi sản phẩm làm được ít nhất một trong ba việc sau:"
+     },
+     {
+      "loai": "ds",
+      "y": [
+       "Gỡ bỏ một khó khăn họ đang chịu đựng.",
+       "Giúp họ tiết kiệm thời gian.",
+       "Giúp họ kiếm được nhiều tiền hơn."
+      ]
+     },
+     {
+      "loai": "luu_y",
+      "chu": "Video không hướng dẫn cách kiểm tra nhu cầu trước khi viết code. Một ý tưởng hợp với bạn chưa chắc đã có đủ người chịu trả tiền."
+     }
+    ]
+   },
+   {
+    "h": "Thu nhỏ phiên bản đầu tiên",
+    "giay": 107,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Edmund khuyên nhắm tới một sản phẩm đơn giản, đáng yêu và hoàn chỉnh. Ba tiêu chí này giúp bạn quyết định giữ gì và bỏ gì."
+     },
+     {
+      "loai": "ds",
+      "y": [
+       "Đơn giản: chỉ cần làm tốt một hoặc hai tính năng chính mà bạn đã hứa.",
+       "Đáng yêu: giao diện và trải nghiệm đủ tốt để người ta muốn dùng.",
+       "Hoàn chỉnh: mọi thứ có trong app phải chạy được vào ngày ra mắt."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Nói cách khác, một app nhỏ đã xong tốt hơn một app lớn còn dang dở. Khách trả tiền không muốn dùng thứ làm nửa chừng. Trước khi thêm tính năng, hãy hỏi xem thiếu nó thì app còn giữ được lời hứa ban đầu không. Nếu còn, để nó cho bản sau."
+     }
+    ]
+   },
+   {
+    "h": "Chọn công nghệ rồi theo đến cùng",
+    "giay": 128,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Câu hỏi \"nên học ngôn ngữ nào\" chỉ trả lời được khi bạn biết mình định làm gì. App web, app điện thoại và tiện ích trình duyệt có những hướng đi khác nhau. Vì vậy, hãy chốt ý tưởng trước, rồi mới chọn bộ công nghệ, tức là nhóm ngôn ngữ và công cụ dùng để xây app."
+     },
+     {
+      "loai": "buoc",
+      "y": [
+       "Xác định sản phẩm là app web, app di động hay tiện ích trình duyệt.",
+       "Mở roadmap.sh và tìm lộ trình tương ứng, chẳng hạn frontend, backend hoặc mobile. Edmund cho biết trang này miễn phí và được cập nhật đều.",
+       "Tách chủ đề bắt buộc khỏi chủ đề tùy chọn, rồi học phần bắt buộc trước.",
+       "Áp dụng ngay điều vừa học vào app của bạn, thay vì chờ học xong hết."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Khi đã chọn, hãy gắn bó với nó một thời gian. Cứ thấy công nghệ mới là đổi thì bạn sẽ luôn phải bắt đầu lại, còn app thì đứng yên."
+     }
+    ]
+   },
+   {
+    "h": "Dùng AI để làm nhanh hơn, không phải để nghĩ thay",
+    "giay": 251,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Sau khi chọn công nghệ, bạn có thể dùng AI để rút ngắn thời gian học và làm. Video nhắc đến ba nhóm công cụ. Cursor và Windsurf là trình soạn code có sẵn AI, hỗ trợ tạo, viết lại và rà soát code ngay tại chỗ. v0 của Vercel tạo giao diện và các thành phần hiển thị tốt trên nhiều cỡ màn hình. ChatGPT là công cụ đa dụng để hỏi thêm khi cần."
+     },
+     {
+      "loai": "p",
+      "chu": "Tuy vậy, Edmund cũng nói công việc của bạn không phải là ra lệnh cho AI viết hộ lời giải. Việc chính vẫn là hiểu người dùng cần gì. Khi AI đưa ra một đoạn code, hãy cố hiểu nó làm gì trước khi dùng, để còn sửa được lúc có lỗi."
+     },
+     {
+      "loai": "luu_y",
+      "chu": "Video ra mắt cuối năm 2024 và không nói về chi phí của các công cụ này. Tính năng, giá và giới hạn gói miễn phí có thể đã đổi, nên hãy xem trang chính thức trước khi đăng ký."
+     }
+    ]
+   },
+   {
+    "h": "Chọn cách thu tiền và cổng thanh toán",
+    "giay": 272,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Khi app đã chạy được, hãy chọn mô hình giá. Trả một lần dễ được khách chấp nhận hơn vì họ chỉ chi tiền một lần, và bạn cũng có doanh thu sớm hơn. Thuê bao hợp với doanh thu định kỳ, nhưng Edmund khuyên chờ đến khi thấy có nhu cầu rồi mới thêm. Với thuê bao, nên có thời gian dùng thử để khách kiểm tra app trước khi cam kết."
+     },
+     {
+      "loai": "p",
+      "chu": "Tiếp theo là nơi xử lý thanh toán. Video so sánh ba lựa chọn:"
+     },
+     {
+      "loai": "bang",
+      "cot": [
+       "Nền tảng",
+       "Điểm mạnh theo video",
+       "Hợp với"
+      ],
+      "hang": [
+       [
+        "Stripe",
+        "Phổ biến, mạnh, thân thiện với lập trình viên",
+        "Lập trình viên"
+       ],
+       [
+        "Lemon Squeezy",
+        "Trọn gói, có xử lý thuế, đã được Stripe mua lại",
+        "Người làm app độc lập"
+       ],
+       [
+        "Paddle",
+        "Có sẵn quản lý thuế và thuê bao",
+        "App bán cho khách quốc tế"
+       ]
+      ]
+     },
+     {
+      "loai": "luu_y",
+      "chu": "Video không nêu mức phí hay quốc gia được hỗ trợ. Hãy kiểm tra phí, điều kiện mở tài khoản và quy định thuế hiện hành ở nơi bạn sống trước khi tích hợp."
+     }
+    ]
+   },
+   {
+    "h": "Đưa app lên mạng và làm landing page",
+    "giay": 312,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Nơi phát hành tùy vào loại sản phẩm. App web có thể triển khai qua Vercel hoặc Netlify. App di động thường lên App Store và Google Play. Tiện ích trình duyệt thì có Chrome Web Store cùng kho tiện ích của Firefox và Edge. Video không nói về phí hay khâu xét duyệt, nên hãy đọc yêu cầu của từng nơi từ sớm."
+     },
+     {
+      "loai": "p",
+      "chu": "Sau đó, hãy làm landing page. Trang này chỉ có một nhiệm vụ: khiến người lạ đủ tin tưởng để đăng ký hoặc mua. Bạn có thể dựng theo thứ tự sau:"
+     },
+     {
+      "loai": "buoc",
+      "y": [
+       "Viết tiêu đề rõ ràng, cho biết người dùng nhận được lợi ích gì.",
+       "Thêm hình ảnh hoặc bản demo cho thấy app giải quyết vấn đề ra sao.",
+       "Đưa vào nhận xét thật của người dùng để tăng độ tin cậy.",
+       "Kết thúc bằng một lời mời đăng ký hoặc mua dễ thấy."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Lúc mới ra mắt, có thể bạn chưa có nhận xét nào. Đừng bịa ra. Hãy tạm bỏ phần đó và bổ sung khi có nhận xét từ người dùng thật."
+     }
+    ]
+   },
+   {
+    "h": "Tìm những người dùng đầu tiên",
+    "giay": 352,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Edmund gợi ý giới thiệu app trên Reddit, Product Hunt, Twitter và các diễn đàn chuyên đề. Hãy ưu tiên nơi nhóm người trong câu ý tưởng ban đầu của bạn đang có mặt."
+     },
+     {
+      "loai": "p",
+      "chu": "Bài đăng nên giống một câu chuyện hơn là quảng cáo. Hãy kể bạn đã gặp vấn đề gì, vì sao bạn làm app và nó giúp được gì. Người thấy mình trong câu chuyện sẽ dễ dùng thử và cho bạn những góp ý đầu tiên. Mỗi cộng đồng có quy định riêng về việc tự quảng bá, vì vậy hãy đọc nội quy trước khi đăng."
+     },
+     {
+      "loai": "p",
+      "chu": "Đây cũng là phần khó mà video chỉ lướt qua. Một bài đăng không bảo đảm có khách, và Edmund không đưa ra con số nào về lượng người dùng hay doanh thu có thể đạt được."
+     }
+    ]
+   },
+   {
+    "h": "Lọc góp ý và cập nhật nhanh",
+    "giay": 373,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Ra mắt chưa phải là xong. Hãy đặt trong app một nút góp ý gửi thẳng vào email của bạn, hoặc lập một cộng đồng để người dùng trao đổi. Bạn không cần làm theo mọi yêu cầu. Hãy xét từng góp ý qua ba câu hỏi:"
+     },
+     {
+      "loai": "ds",
+      "y": [
+       "Tần suất: có nhiều người nhắc đến cùng một chuyện không?",
+       "Độ khả thi: làm việc này dễ hay khó? Việc nhỏ có ích thì làm luôn.",
+       "Tác động: nó mang lại bao nhiêu giá trị thật cho người dùng?"
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Edmund lấy chế độ tối làm ví dụ. Nếu app còn hiển thị kém trên điện thoại, sửa phần đó có thể đáng thời gian hơn."
+     },
+     {
+      "loai": "p",
+      "chu": "Cuối cùng, hãy phát hành bản cập nhật nhỏ và đều đặn. Làm một mình có lợi thế là bạn không phải chờ ai duyệt. Đổi lại, mọi việc từ code, bán hàng đến hỗ trợ đều do bạn lo, nên càng cần chọn đúng việc quan trọng nhất."
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "h": "Chưa biết code có tự làm app được không?",
+    "d": "Edmund cho rằng bạn có thể bắt đầu từ con số không và không cần biết hết mọi chi tiết kỹ thuật. Bạn vẫn phải học những phần bắt buộc của công nghệ đã chọn và thực hành trên một app nhỏ."
+   },
+   {
+    "h": "Nên học ngôn ngữ lập trình nào để làm app?",
+    "d": "Điều đó tùy vào thứ bạn muốn làm, chẳng hạn app web, app di động hay tiện ích trình duyệt. Hãy chốt ý tưởng, xem lộ trình phù hợp trên roadmap.sh, rồi theo một lựa chọn trong một thời gian."
+   },
+   {
+    "h": "Nên bán app trả một lần hay thu phí thuê bao?",
+    "d": "Video nghiêng về trả một lần lúc đầu vì khách dễ chấp nhận và doanh thu đến sớm hơn. Có thể thêm thuê bao kèm dùng thử khi bạn đã thấy nhu cầu."
+   },
+   {
+    "h": "Tìm người dùng đầu tiên cho app ở đâu?",
+    "d": "Bạn có thể thử Reddit, Product Hunt, Twitter và các diễn đàn đúng chủ đề. Hãy kể thật lý do bạn làm app và tuân thủ nội quy của từng nơi."
+   }
+  ]
+ },
+ "en": {
+  "tieu_de": "How to Build and Launch Your First App Solo: A Roadmap",
+  "slug": "build-and-launch-your-first-app-solo",
+  "mo_ta": "A beginner roadmap for building an app alone: pick one problem, choose a tech stack, add payments, launch a landing page and use feedback.",
+  "tra_loi_ngan": "Pick one specific problem for one group of users, then build a small but finished app around one or two key features. Add a payment platform, publish the app where it belongs, create a landing page and share it in relevant communities. Once people use it, collect feedback and ship updates often.",
+  "mo_bai": [
+   "Many beginners spend months studying things that never turn into a product. Edmund Yong, who makes content about solo startups, suggests the reverse: decide what you want to build, then learn only what that project needs.",
+   "This article reorganises the roadmap from Edmund's 2024 video into steps you can follow. It is an overview, not a line-by-line coding course, so expect to put in study and practice time of your own."
+  ],
+  "muc": [
+   {
+    "h": "Start with a problem, not a programming language",
+    "giay": 87,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "\"I want to learn to code\" is too vague to be a useful goal. You can't tell when you've reached it, so you always feel behind. Edmund suggests putting your idea into one sentence with three parts: what the app does, which problem it solves and who it is for."
+     },
+     {
+      "loai": "p",
+      "chu": "Here is an example of our own: \"I want to build an app that schedules invoice reminders so freelancers stop forgetting to collect payment.\" That one line tells you what the main feature is and where your users might be."
+     },
+     {
+      "loai": "p",
+      "chu": "If you have no idea yet, look at what annoys you. You understand a problem better when you live with it, and you can offer your fix to others in the same position."
+     },
+     {
+      "loai": "p",
+      "chu": "In Edmund's view, people pay for a product when it does at least one of these things:"
+     },
+     {
+      "loai": "ds",
+      "y": [
+       "Removes a pain they are dealing with.",
+       "Saves them time.",
+       "Helps them earn more."
+      ]
+     },
+     {
+      "loai": "luu_y",
+      "chu": "The video doesn't show how to test demand before you write code. An idea that suits you may still lack enough people willing to pay for it."
+     }
+    ]
+   },
+   {
+    "h": "Shrink your first version",
+    "giay": 107,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Edmund recommends aiming for something simple, lovable and complete. Those three words help you decide what stays in and what gets cut."
+     },
+     {
+      "loai": "ds",
+      "y": [
+       "Simple: it does the one or two main things you promised, and does them well.",
+       "Lovable: the design and experience are good enough that people enjoy using it.",
+       "Complete: everything in the app works on launch day."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "In other words, a small finished app beats a big half-built one. Paying customers don't want to be handed a work in progress. Before you add a feature, ask whether the app can keep its original promise without it. If it can, save the feature for a later release."
+     }
+    ]
+   },
+   {
+    "h": "Choose a tech stack and stay with it",
+    "giay": 128,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "You can only answer \"which language should I learn?\" once you know what you're making. Web apps, mobile apps and browser extensions lead down different paths. Settle on the idea first, then choose your tech stack, meaning the set of languages and tools you'll build with."
+     },
+     {
+      "loai": "buoc",
+      "y": [
+       "Decide whether your product is a web app, a mobile app or a browser extension.",
+       "Open roadmap.sh and find the matching path, such as frontend, backend or mobile. Edmund describes the site as free and actively maintained.",
+       "Separate the essential topics from the optional ones, and learn the essentials first.",
+       "Use each new skill in your own app right away instead of waiting until you've studied everything."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Once you've chosen, commit for a while. If you switch every time a new tool looks exciting, you keep going back to the beginning while your app stands still."
+     }
+    ]
+   },
+   {
+    "h": "Use AI to move faster, not to think for you",
+    "giay": 251,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "With a stack chosen, AI tools can shorten both learning and building. The video covers three kinds. Cursor and Windsurf are code editors with AI built in, so you can generate, rewrite and review code without leaving your work. v0, from Vercel, produces interfaces and components that adapt to different screen sizes. ChatGPT is the general-purpose option for everything else."
+     },
+     {
+      "loai": "p",
+      "chu": "Edmund also makes clear that your job isn't simply prompting AI for answers. The real work is understanding what users need. When a tool hands you code, try to understand what it does before you use it, so you have a chance of fixing it when something breaks."
+     },
+     {
+      "loai": "luu_y",
+      "chu": "The video came out in late 2024 and doesn't discuss what these tools cost. Features, prices and free limits may have changed, so check each official site before signing up."
+     }
+    ]
+   },
+   {
+    "h": "Decide how to charge and who handles payments",
+    "giay": 272,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "When the app works, choose a pricing model. One-time payments are an easier sell because customers pay once, and they can bring in revenue sooner. Subscriptions suit recurring revenue, but Edmund advises waiting for signs of demand before adding them. If you do offer one, include a free trial so people can test the app before committing."
+     },
+     {
+      "loai": "p",
+      "chu": "Next, pick a platform to process the money. The video compares three:"
+     },
+     {
+      "loai": "bang",
+      "cot": [
+       "Platform",
+       "Strengths, per the video",
+       "Good fit for"
+      ],
+      "hang": [
+       [
+        "Stripe",
+        "Popular, powerful and developer friendly",
+        "Developers"
+       ],
+       [
+        "Lemon Squeezy",
+        "All-in-one with tax handling, acquired by Stripe",
+        "Indie developers"
+       ],
+       [
+        "Paddle",
+        "Built-in tax and subscription management",
+        "Apps with international customers"
+       ]
+      ]
+     },
+     {
+      "loai": "luu_y",
+      "chu": "The video gives no fees or list of supported countries. Check current charges, account requirements and your local tax rules before you integrate anything."
+     }
+    ]
+   },
+   {
+    "h": "Publish the app and build a landing page",
+    "giay": 312,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Where you publish depends on what you built. Web apps can be deployed through Vercel or Netlify. Mobile apps usually go to the App Store and Google Play. Browser extensions have the Chrome Web Store, plus the add-on stores for Firefox and Edge. The video skips any fees and review processes, so read each store's requirements early."
+     },
+     {
+      "loai": "p",
+      "chu": "Then create a landing page. It has one job: to earn enough trust from a stranger that they sign up or buy. You can build it in this order:"
+     },
+     {
+      "loai": "buoc",
+      "y": [
+       "Write a clear headline that tells visitors what they will gain.",
+       "Add images or a demo showing how the app solves the problem.",
+       "Include genuine user reviews or testimonials to build credibility.",
+       "Finish with an obvious invitation to sign up or buy."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "You may have no reviews at launch. Don't make them up. Leave that section out and add it once real users have something to say."
+     }
+    ]
+   },
+   {
+    "h": "Find your first users",
+    "giay": 352,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Edmund suggests announcing your app on Reddit, Product Hunt, Twitter and niche forums. Start with the places where the people in your original one-sentence idea already spend time."
+     },
+     {
+      "loai": "p",
+      "chu": "Your post should read more like a story than an advert. Explain the problem you ran into, why you built the app and how it helps. People who recognise themselves in that story are more likely to try it and send your first feedback. Communities set their own limits on self-promotion, so read the rules before posting."
+     },
+     {
+      "loai": "p",
+      "chu": "This is a hard part that the video moves through quickly. One post doesn't guarantee customers, and Edmund gives no figures for how many users or how much revenue to expect."
+     }
+    ]
+   },
+   {
+    "h": "Sort feedback and ship updates quickly",
+    "giay": 373,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Launching isn't the finish line. Put a feedback button in the app that emails you directly, or set up a community where users can talk openly. You don't have to act on every request. Run each one through three questions:"
+     },
+     {
+      "loai": "ds",
+      "y": [
+       "Frequency: do several people keep raising the same thing?",
+       "Feasibility: is it easy or hard to do? If it's a useful quick win, do it now.",
+       "Impact: how much real value would users get from it?"
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Edmund uses dark mode as an example. If your app still looks poor on a phone, fixing that may be a better use of your time."
+     },
+     {
+      "loai": "p",
+      "chu": "Finally, release small updates regularly. Working alone means nobody has to approve your changes, which lets you move quickly. The trade-off is that coding, selling and support all fall to you, so choosing the most important task matters even more."
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "h": "Can I build an app with no coding experience?",
+    "d": "Edmund says you can start from zero and don't need to know every technical detail. You still have to learn the essentials of your chosen stack and practise on a small app."
+   },
+   {
+    "h": "What programming language should I learn to make an app?",
+    "d": "It depends on whether you're building a web app, a mobile app or a browser extension. Settle on the idea, find the matching path on roadmap.sh, and stick with one choice for a while."
+   },
+   {
+    "h": "Should I charge a one-time fee or a subscription for my app?",
+    "d": "The video leans towards one-time payments at first because customers prefer them and revenue can arrive sooner. Consider a subscription with a free trial after you see demand."
+   },
+   {
+    "h": "Where can I find the first users for my app?",
+    "d": "Try Reddit, Product Hunt, Twitter and forums dedicated to your topic. Be honest about why you made the app and follow each community's rules."
+   }
+  ]
+ }
+}
