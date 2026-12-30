@@ -1,0 +1,455 @@
+{
+ "id": "As7abwNhG7Y",
+ "nhom": "lam-youtube",
+ "luc": "2026-12-31T05:46:33+07:00",
+ "video": {
+  "tieu_de": "Shorts Genius Shares Everything She Knows (Jenny Hoyos Interview)",
+  "kenh": "Jay Clouse",
+  "kenh_url": "https://www.youtube.com/channel/UCUoSr3dQcE_MWlRY1WZmCZA",
+  "view": 5092699,
+  "giay": 2293,
+  "ngay": "2023-10-09"
+ },
+ "vi": {
+  "tieu_de": "Cách lên ý tưởng và viết kịch bản YouTube Shorts giữ người xem",
+  "slug": "viet-kich-ban-youtube-shorts-giu-nguoi-xem",
+  "mo_ta": "Quy trình làm YouTube Shorts của Jenny Hoyos: chọn ý tưởng, vẽ hook, báo trước cái kết, viết kịch bản gọn và đọc biểu đồ giữ chân người xem.",
+  "tra_loi_ngan": "Hãy chọn một ý tưởng bạn thật sự muốn làm, rồi nghĩ ra khung hình đầu tiên mà người xem tắt tiếng vẫn hiểu. Viết hook, báo trước cái kết và viết câu cuối trước khi quay, sau đó nối các đoạn bằng những thay đổi kiểu \"nhưng\" và \"vì thế\". Kết thúc ngay khi lời hứa đã được thực hiện, rồi xem biểu đồ giữ chân để sửa cho video sau.",
+  "mo_bai": [
+   "Jenny Hoyos là một YouTuber chuyên làm Shorts. Trong cuộc phỏng vấn năm 2023, Jay Clouse giới thiệu Jenny khi đó 18 tuổi, có hơn 600 triệu lượt xem trong một năm và trung bình 10 triệu lượt xem mỗi video. Đó là kết quả của riêng Jenny, không phải mức bạn nên trông đợi.",
+   "Phần đáng học là cách làm việc. Bài này sắp xếp lại quy trình đó theo thứ tự bạn có thể áp dụng cho video tiếp theo, kèm những chỗ mà chính Jenny cũng chưa chắc chắn."
+  ],
+  "muc": [
+   {
+    "h": "Lọc ý tưởng trước khi nghĩ đến lượt xem",
+    "giay": 915,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Jenny giữ một danh sách khoảng một nghìn ý tưởng nhưng chỉ định làm chừng mười cái. Ý tưởng đến từ việc xem YouTube, hỏi AI, và nhất là từ đời sống hằng ngày. Một video trồng vườn của Jenny bắt đầu từ món ratatouille: nấu món này tốn khoảng 20 đô, vậy sao không tự trồng rau?"
+     },
+     {
+      "loai": "p",
+      "chu": "Bạn chỉ cần một file ghi chú để làm theo. Khi có chuyện gì khiến bạn ngạc nhiên, bực mình hoặc buồn cười, hãy ghi lại ngay. Sau đó lọc danh sách bằng các câu hỏi sau:"
+     },
+     {
+      "loai": "buoc",
+      "y": [
+       "Mình có thật sự muốn làm video này không?",
+       "Mình có đủ điều kiện để quay nó không?",
+       "Hook có rõ và hấp dẫn không?",
+       "Có lý do nào khiến người ta xem đến cuối, rồi xem lại không?"
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Jenny còn gửi danh sách rút gọn cho người dựng video, người này cũng góp ý về chiến lược và loại thêm một vòng nữa. Nếu làm một mình, bạn sẽ thiếu góc nhìn đó. Hãy thử kể ý tưởng cho một người bạn và xem họ có hiểu ngay không."
+     }
+    ]
+   },
+   {
+    "h": "Vẽ hook trước, viết lời sau",
+    "giay": 190,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Hook là vài giây mở đầu quyết định người ta ở lại hay lướt đi. Jenny bắt đầu từ hình ảnh: phác thảo khung hình đầu tiên trên iPad như đang thiết kế thumbnail, thử nhiều cách sắp xếp đến khi thấy ưng. Bạn dùng giấy bút cũng được."
+     },
+     {
+      "loai": "p",
+      "chu": "Phép thử của Jenny là thế này: nếu hook đem làm tiêu đề và thumbnail cho một video dài mà vẫn có người bấm vào, nó hợp với Shorts. Người xem cũng phải hiểu được khi không bật tiếng."
+     },
+     {
+      "loai": "p",
+      "chu": "Ví dụ, trong loạt video làm lại món ăn nhanh với giá một đô, Jenny không mở đầu bằng khuôn mặt mình. Khung hình là món ăn đặt trước cửa hàng, có logo và dòng chữ ghi giá ở giữa. Nhiều người biết thương hiệu đó hơn là biết Jenny. Bố cục lặp lại cũng giúp người xem nhận ra cả loạt video."
+     },
+     {
+      "loai": "p",
+      "chu": "Có hình rồi mới viết lời, càng ngắn càng tốt. Jenny dán lời thoại tiếng Anh vào một công cụ miễn phí đo độ dễ đọc và nhắm mức lớp 5 trở xuống. Jenny thừa nhận công cụ này đôi khi chấm lệch, chỉ một từ như \"business\" cũng đẩy điểm lên cao. Với kịch bản tiếng Việt, hãy giữ tinh thần đó: dùng từ quen thuộc và giải thích khái niệm thay vì gọi tên thuật ngữ."
+     }
+    ]
+   },
+   {
+    "h": "Báo trước cái kết rồi chuyển cảnh thật mượt",
+    "giay": 1245,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Ngay sau hook, Jenny luôn thêm một câu cho biết cuối video sẽ có gì. Hook và câu báo trước thường gói trong khoảng ba giây. \"Mình đi biển\" chưa cho ai lý do để xem tiếp. Thêm việc cuối video sẽ tặng 100 đô cho một người lạ thì người xem có cái để chờ."
+     },
+     {
+      "loai": "p",
+      "chu": "Một lý do cá nhân làm lời hứa đó nặng hơn. Trong video quà Ngày của Mẹ, Jenny nói mẹ mình chưa từng được nhận quà dịp này, nên muốn tặng mẹ một món quà tốt nhất có thể với 5 đô. Người xem vừa biết lý do, vừa biết cảnh nào đang đợi ở cuối."
+     },
+     {
+      "loai": "p",
+      "chu": "Sau hai thông tin dồn dập, người xem cần một nhịp nghỉ, nhưng câu kiểu \"bắt đầu thôi\" lại làm video khựng lại. Jenny thay nó bằng một câu ngắn đã nằm trong câu chuyện. Bạn hãy làm tương tự: chuyển thẳng sang hành động đầu tiên."
+     }
+    ]
+   },
+   {
+    "h": "Giữ phần giữa luôn có thay đổi",
+    "giay": 1393,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Jenny kể chuyện theo kiểu \"nhưng, vì thế\". Hãy so sánh hai cách kể. \"Mình đi dạo, rồi trời mưa, rồi mình về\" chỉ là một danh sách. \"Mình đi dạo, nhưng trời đổ mưa, vì thế mình phải chạy về\" thì có vấn đề và có phản ứng. Khi đọc lại kịch bản, bạn hãy tìm những chỗ chỉ nối bằng \"rồi\" và thử thay chúng."
+     },
+     {
+      "loai": "p",
+      "chu": "Video cũng cần một cơ chế kéo người xem về cuối. Jenny lấy ví dụ thử thách ở trong vòng tròn của MrBeast: vòng tròn cứ thu nhỏ dần nên ai cũng muốn biết kết cục. Cách dễ nhất cho người mới là nói trước rằng có ba bước hoặc ba việc cần làm. Người xem sẽ tự biết mình đang ở đâu."
+     },
+     {
+      "loai": "p",
+      "chu": "Đến cuối, hãy giữ đúng lời hứa rồi thêm một cú xoay nhỏ nếu có. Trong video tặng quà, mẹ của Jenny có nhận quà thật, nhưng lỡ làm rơi vỡ. Bất ngờ nằm sau lời hứa chứ không thay thế nó."
+     }
+    ]
+   },
+   {
+    "h": "Viết và quay theo đúng thứ tự này",
+    "giay": 1476,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Jenny không viết từ đầu đến cuối. Câu kết được viết rất sớm để cả video có đích đến."
+     },
+     {
+      "loai": "buoc",
+      "y": [
+       "Chốt một ý tưởng.",
+       "Viết hook.",
+       "Viết câu cuối. Nếu chưa biết phản ứng sẽ ra sao, để trống chỗ đó, ví dụ: \"Thế là mình tặng quà cho mẹ và...\"",
+       "Quay lại viết câu báo trước, đặt ngay sau hook.",
+       "Phác phần giữa bằng kịch bản nháp hoặc vài gạch đầu dòng, rồi đếm số từ để ước lượng độ dài.",
+       "Quay video.",
+       "Sửa và chốt kịch bản theo những gì thật sự đã quay được.",
+       "Dựng video."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Jenny nhắm độ dài 34 giây vì các video nhiều lượt xem nhất trên kênh mình dài chừng đó. Đây là số liệu của một kênh, không phải công thức chung. Bạn hãy tìm con số của mình trong phần phân tích."
+     }
+    ]
+   },
+   {
+    "h": "Cắt đoạn cuối và đọc số liệu",
+    "giay": 417,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Khi lời hứa đã xong, hãy dừng. Jenny kể có một video chỉ đạt khoảng 50.000 lượt xem sau năm ngày, thấp hơn nhiều so với mức thường thấy của kênh. Biểu đồ giữ chân tụt mạnh ở giây cuối, từ 70% xuống 45%. Theo lời Jenny, sau khi cắt giây đó, tỷ lệ giữ chân tăng từ 83% lên 88% và lượt xem tăng vọt."
+     },
+     {
+      "loai": "p",
+      "chu": "Với video 30 giây, mỗi giây chiếm hơn 3% thời lượng, nên một câu chào thừa cũng khá đắt. Jenny nói YouTube đã bỏ tính năng cắt mà Jenny đã dùng khi đó. Tốt nhất là cắt gọn trước khi đăng, và kiểm tra YouTube Studio hiện nay cho phép sửa những gì."
+     },
+     {
+      "loai": "p",
+      "chu": "Jenny theo dõi hai chỉ số. Thứ nhất là tỷ lệ người chọn xem thay vì lướt qua: Jenny cho rằng trung bình khoảng 70%, còn kênh mình khoảng 85%. Thứ hai là tỷ lệ giữ chân, với mốc cá nhân từ 90% trở lên. Muốn đạt mức đó phải có người xem lại. Với video dưới 30 giây trên kênh mình, Jenny thấy cần vượt 100%."
+     },
+     {
+      "loai": "luu_y",
+      "chu": "Các mốc này là quan sát của Jenny vào năm 2023. Cách YouTube tính và hiển thị số liệu có thể đã đổi, nên hãy xem lại hướng dẫn hiện hành và so sánh video của bạn với chính kênh của bạn."
+     }
+    ]
+   },
+   {
+    "h": "Học từ Shorts của người khác và chọn nền tảng chính",
+    "giay": 1745,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Jenny nói đã phân tích hàng nghìn Shorts. Cách làm khá thủ công: mở Short trên máy tính, đổi địa chỉ sang dạng trang xem video thường (watch?v= kèm mã video), mở bản chép lời rồi xem câu chữ và cấu trúc. Lúc mới làm, Jenny còn viết nhiều hook theo giọng của các YouTuber lớn, so tỷ lệ người chọn xem, rồi thêm nét riêng. Hãy mượn cấu trúc, đừng chép nguyên lời."
+     },
+     {
+      "loai": "p",
+      "chu": "Một video cũng khó hợp mọi nơi. Jenny kể cùng một video có thể đạt một triệu lượt xem trên TikTok nhưng chỉ một nghìn trên Shorts, và về sau thì ngược lại. Bảng dưới tóm tắt nhận xét của Jenny năm 2023."
+     },
+     {
+      "loai": "bang",
+      "cot": [
+       "Nền tảng",
+       "Nhịp và độ dài",
+       "Nội dung hợp hơn"
+      ],
+      "hang": [
+       [
+        "YouTube Shorts",
+        "Chậm hơn, khoảng 34 giây với kênh của Jenny",
+        "Có câu chuyện, người xem trưởng thành hơn"
+       ],
+       [
+        "TikTok",
+        "Nhanh, 10 đến 20 giây",
+        "Dày thông tin, ít đùa"
+       ],
+       [
+        "Instagram Reels",
+        "Không nêu độ dài cụ thể",
+        "Nhiều hình ảnh, có phụ đề, dễ chia sẻ"
+       ]
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Nếu mới bắt đầu, hãy chọn một nền tảng chính và làm video cho nơi đó trước."
+     }
+    ]
+   },
+   {
+    "h": "Những điều cuộc phỏng vấn chưa trả lời",
+    "giay": 2223,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Giữ chân cao không bảo đảm nhiều lượt xem. Jenny kể có những người bạn làm Shorts vượt 100% mà không bùng nổ, trong khi một video của chính Jenny chỉ khoảng 70% ở 100.000 lượt xem đầu vẫn đạt chừng 10 triệu. Jenny đoán lượt chia sẻ và sự hài lòng của người xem cũng quan trọng, nhưng nói rõ là chưa có đủ dữ liệu."
+     },
+     {
+      "loai": "p",
+      "chu": "Cuộc trò chuyện cũng không nói về chi phí làm video, tiền trả người dựng hay thu nhập từ Shorts. Khối lượng việc thì khá rõ. Jenny từng định đăng mỗi ngày nhưng chỉ duy trì được một hai tuần. Hãy chọn nhịp đăng bạn theo được, và dành thời gian xem lại số liệu sau mỗi video."
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "h": "YouTube Shorts nên dài bao nhiêu giây?",
+    "d": "Không có con số chung. Jenny Hoyos nhắm 34 giây vì các video nhiều lượt xem nhất của kênh mình dài như vậy. Bạn nên xem video nào chạy tốt nhất trên kênh của mình rồi thử quanh độ dài đó."
+   },
+   {
+    "h": "Tỷ lệ giữ chân bao nhiêu là tốt cho Shorts?",
+    "d": "Jenny lấy 90% làm mốc tối thiểu cho kênh mình, và trên 100% với video dưới 30 giây. Đó là kinh nghiệm cá nhân năm 2023, và Jenny cũng kể về một video có tỷ lệ giữ chân ban đầu thấp hơn nhiều mà vẫn có lượt xem cao."
+   },
+   {
+    "h": "Viết hook cho Shorts như thế nào?",
+    "d": "Bắt đầu bằng khung hình đầu tiên, sao cho người xem tắt tiếng vẫn hiểu. Sau đó viết một câu thật ngắn bằng từ dễ hiểu, rồi thêm một câu báo trước điều sẽ xảy ra ở cuối."
+   },
+   {
+    "h": "Có nên đăng cùng một video lên TikTok, Reels và Shorts không?",
+    "d": "Bạn có thể đăng, nhưng đừng trông đợi kết quả giống nhau. Theo Jenny, mỗi nơi chuộng một nhịp khác nhau, nên hãy chọn một nền tảng chính để tối ưu trước."
+   }
+  ]
+ },
+ "en": {
+  "tieu_de": "How to Plan and Script a YouTube Short People Watch to the End",
+  "slug": "how-to-script-youtube-shorts-viewers-finish",
+  "mo_ta": "Learn Jenny Hoyos's process for YouTube Shorts: pick an idea, design the hook, foreshadow the ending, write a tight script and read your retention.",
+  "tra_loi_ngan": "Pick an idea you truly want to make, then design a first frame that makes sense with the sound off. Write the hook, a line that foreshadows the ending and the last line before you film, and link the scenes with \"but\" and \"therefore\" changes. Stop as soon as the promise is kept, then use the retention graph to improve the next one.",
+  "mo_bai": [
+   "Jenny Hoyos is a YouTuber who specialises in Shorts. In a 2023 interview, host Jay Clouse introduced Hoyos as an 18-year-old with over 600 million views in a year and an average of 10 million per video. Those are one creator's results, not a forecast for your channel.",
+   "The useful part is the working method. This guide puts it in an order you can follow for your next video, and points out where Hoyos is still guessing."
+  ],
+  "muc": [
+   {
+    "h": "Filter your ideas before you think about views",
+    "giay": 915,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Hoyos keeps a list of about a thousand ideas and plans to make around ten of them. Some come from watching YouTube or asking AI, but the best ones come from daily life. One popular garden video began with a plate of ratatouille: if the dish costs about $20 to cook, why not grow the vegetables?"
+     },
+     {
+      "loai": "p",
+      "chu": "A single notes file is enough to copy this habit. When something surprises, annoys or amuses you, write it down. Then run the list through these questions:"
+     },
+     {
+      "loai": "buoc",
+      "y": [
+       "Do I really want to make this?",
+       "Can I realistically film it?",
+       "Is the hook clear and strong?",
+       "Is there a reason to stay until the end, and then watch again?"
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Hoyos also sends the shortlist to a video editor who doubles as a strategist and cuts it further. If you work alone, you don't have that second opinion. Describe the idea to a friend and see whether they get it straight away."
+     }
+    ]
+   },
+   {
+    "h": "Draw the hook first, then write the words",
+    "giay": 190,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "The hook is the opening moment that decides whether someone stays or swipes. Hoyos starts with the picture, sketching the first frame on an iPad like a thumbnail and trying layouts until one clicks. Pen and paper will do the same job."
+     },
+     {
+      "loai": "p",
+      "chu": "The test is simple. If the hook would earn clicks as the title and thumbnail of a long video, it should suit a Short. It also has to be clear to someone watching on mute."
+     },
+     {
+      "loai": "p",
+      "chu": "Take the series where Hoyos remakes fast food for a dollar. The opening frame doesn't lead with a face. It shows the food in front of the restaurant, with the logo and a price label in the centre, because more people recognise the restaurant than the creator. Repeating that layout also helps viewers spot the series."
+     },
+     {
+      "loai": "p",
+      "chu": "Only then write the line, and keep it short. Hoyos pastes scripts into a free readability checker and aims for a fifth grade level or lower. The score can be off, as Hoyos admits: one word such as \"business\" can push it up several grades. Treat it as a prompt to use plainer words, and explain an idea instead of naming the jargon."
+     }
+    ]
+   },
+   {
+    "h": "Foreshadow the ending, then move on smoothly",
+    "giay": 1245,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Right after the hook, Hoyos always adds a spoken line about what is coming at the end. The two lines together usually take three seconds or less. \"I'm going to the beach\" gives nobody a reason to stay. Add that a stranger will get $100 before the video ends, and viewers have something to wait for."
+     },
+     {
+      "loai": "p",
+      "chu": "A personal reason makes the promise stronger. In a Mother's Day Short, Hoyos explained that their mom had never received a gift for the occasion, then set out to find the best one possible for $5. Viewers knew why it mattered and which scene to expect."
+     },
+     {
+      "loai": "p",
+      "chu": "After two quick pieces of information, people need a breather. A line like \"let's get started\" gives them one but stalls the video. Hoyos swaps it for a short line that is already part of the story. Do the same by cutting straight to your first action."
+     }
+    ]
+   },
+   {
+    "h": "Keep something changing in the middle",
+    "giay": 1393,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Hoyos builds stories on \"but\" and \"therefore\". Compare two versions. \"I took a walk, then it rained, then I went home\" is a list. \"I took a walk, but it poured, therefore I had to run home\" has a problem and a response. Read your draft, find the scenes joined only by \"then\", and rework them."
+     },
+     {
+      "loai": "p",
+      "chu": "You also need a mechanism, meaning something that pulls the viewer towards the end. Hoyos points to MrBeast's circle challenge, where the circle keeps shrinking and you want to see who is left. The easiest version for a beginner is to say up front that there are three steps. Viewers can then track their own progress."
+     },
+     {
+      "loai": "p",
+      "chu": "At the end, deliver what you promised, then add a small twist if you have one. In the gift video, the mother did receive the present, and then dropped and broke it. The surprise came on top of the promise. It did not replace it."
+     }
+    ]
+   },
+   {
+    "h": "Write and film in this order",
+    "giay": 1476,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Hoyos does not write from top to bottom. The last line comes early, so the whole video has somewhere to go."
+     },
+     {
+      "loai": "buoc",
+      "y": [
+       "Settle on one idea.",
+       "Write the hook.",
+       "Write the last line. If it depends on a reaction, leave a gap, such as \"So I gave Mom the present and...\"",
+       "Go back and write the foreshadowing line that follows the hook.",
+       "Outline the middle as a rough script or bullet points, and use the word count to estimate the length.",
+       "Film it.",
+       "Revise and finalise the script to match what you captured.",
+       "Edit."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Hoyos aims for 34 seconds because the channel's most popular videos run that long. That is one channel's data, not a rule. Look for your own number in your analytics."
+     }
+    ]
+   },
+   {
+    "h": "Trim the ending and read the numbers",
+    "giay": 417,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Once the promise is kept, stop. Hoyos describes a Short that reached about 50,000 views in five days, well below the channel's usual level. The retention graph fell from 70% to 45% in the final second. Hoyos says that trimming that second lifted retention from 83% to 88%, and views took off."
+     },
+     {
+      "loai": "p",
+      "chu": "In a 30-second video, each second is more than 3% of the running time, so a spare goodbye is expensive. Hoyos said YouTube had since removed the trimming feature used here. Make your cuts before you upload, and check what YouTube Studio lets you edit today."
+     },
+     {
+      "loai": "p",
+      "chu": "Two numbers matter most in this process. The first is the share of people who watched instead of swiping away. Hoyos puts the average near 70% and their own near 85%. The second is retention, where Hoyos's personal bar is 90% or more, which requires some people to rewatch. For Shorts under 30 seconds on this channel, Hoyos found it had to pass 100%."
+     },
+     {
+      "loai": "luu_y",
+      "chu": "These benchmarks are one creator's observations from 2023. YouTube may have changed how it counts or displays them, so check the current help pages and compare your videos with your own past results."
+     }
+    ]
+   },
+   {
+    "h": "Study other Shorts and choose a lead platform",
+    "giay": 1745,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Hoyos claims to have analysed thousands of Shorts, using a fairly manual method. Open a Short on desktop, change the address to the normal watch page format (watch?v= plus the video ID), open the transcript, and study the wording and structure. Early on, Hoyos also wrote hooks in the style of big YouTubers, compared how many people stayed, then added a personal twist. Borrow structure, not sentences."
+     },
+     {
+      "loai": "p",
+      "chu": "One video rarely suits every app. Hoyos recalls the same clip getting a million views on TikTok and a thousand on Shorts, with the pattern later reversing. This table sums up those 2023 impressions."
+     },
+     {
+      "loai": "bang",
+      "cot": [
+       "Platform",
+       "Pace and length",
+       "What tended to work"
+      ],
+      "hang": [
+       [
+        "YouTube Shorts",
+        "Slower, around 34 seconds for Hoyos",
+        "More story, a more mature audience"
+       ],
+       [
+        "TikTok",
+        "Fast, 10 to 20 seconds",
+        "Dense information, fewer jokes"
+       ],
+       [
+        "Instagram Reels",
+        "No length given",
+        "Strong visuals, subtitles, easy to share"
+       ]
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "If you are starting out, choose one lead platform and make the video for that audience first."
+     }
+    ]
+   },
+   {
+    "h": "What the interview leaves open",
+    "giay": 2223,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "High retention does not guarantee reach. Hoyos has friends whose Shorts passed 100% and never took off, while one Hoyos video held only about 70% over its first 100,000 views and still reached around 10 million. Hoyos suspects that shares and viewer satisfaction matter too, but says there isn't enough data yet to prove it."
+     },
+     {
+      "loai": "p",
+      "chu": "The conversation also skips production costs, what an editor charges and what Shorts pay. The workload is easier to see. Hoyos once planned to post daily and lasted only a week or two. Pick a schedule you can keep, and leave time to review the numbers after each upload."
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "h": "How long should a YouTube Short be?",
+    "d": "There is no universal number. Jenny Hoyos aims for 34 seconds because the channel's most popular Shorts are that long. Check which of your own videos perform best and test around that length."
+   },
+   {
+    "h": "What is a good retention rate for YouTube Shorts?",
+    "d": "Hoyos treats 90% as the personal minimum, and over 100% for videos under 30 seconds. Those are one creator's 2023 figures, and Hoyos also had a hit with much lower early retention."
+   },
+   {
+    "h": "How do I write a good hook for a Short?",
+    "d": "Start with a first frame that people understand on mute. Add one short line in plain words, then a second line that tells viewers what will happen at the end."
+   },
+   {
+    "h": "Can I post the same video to TikTok, Reels and Shorts?",
+    "d": "You can, but don't expect the same result on each. Hoyos found that every platform favoured a different pace, so choose one to optimise for first."
+   }
+  ]
+ }
+}

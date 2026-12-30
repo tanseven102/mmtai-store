@@ -1,0 +1,391 @@
+{
+ "id": "1-XR9hAubyY",
+ "nhom": "lam-youtube",
+ "luc": "2026-12-31T05:43:20+07:00",
+ "video": {
+  "tieu_de": "How I Make Thumbnails for Wifies",
+  "kenh": "Kbashed ",
+  "kenh_url": "https://www.youtube.com/channel/UCypOSK5b2gH_oQkVwKKKHzw",
+  "view": 2604997,
+  "giay": 822,
+  "ngay": "2026-12-21"
+ },
+ "vi": {
+  "tieu_de": "Cách làm thumbnail Minecraft có chiều sâu và điểm nhấn",
+  "slug": "cach-lam-thumbnail-minecraft-co-chieu-sau",
+  "mo_ta": "Học cách Kbashed làm thumbnail Minecraft: phác thảo, tương phản màu, tạo sương mù, viền sáng, đóng khung tiền cảnh và bỏ chi tiết thừa.",
+  "tra_loi_ngan": "Hãy phác thảo vài bố cục, chọn một điểm nhấn duy nhất và cho nó màu đối lập với nền. Sau đó dùng sương mù, ánh sáng và tiền cảnh trong Photoshop để tách các lớp gần xa. Cuối cùng, thử ẩn từng chi tiết và bỏ thứ đang tranh sự chú ý với ý chính của tiêu đề.",
+  "mo_bai": [
+   "Kbashed là người làm thumbnail cho kênh Minecraft Wifies. Trong video năm 2026, Kbashed mổ xẻ hai ảnh: một con quái vật biển khổng lồ và một thế giới bí ẩn trong video về một thế giới không tồn tại.",
+   "Bài này sắp xếp lại các kỹ thuật đó thành quy trình bạn có thể làm theo. Ví dụ đều là Minecraft, nhưng phần lớn phép thử về bố cục, màu và ánh sáng cũng áp dụng được cho ảnh khác."
+  ],
+  "muc": [
+   {
+    "h": "Phác thảo nhiều bố cục trước khi dựng ảnh",
+    "giay": 149,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Đừng mở Photoshop ngay. Với ảnh quái vật biển, Wifies gửi ảnh tham khảo và yêu cầu cận cảnh con mắt để nó trông thật lớn. Kbashed vẽ năm bản phác thảo rồi gửi lại để cùng chọn. Bản vẽ không cần đẹp, chỉ cần cho thấy vật chính ở đâu, nhân vật ở đâu và hai bên nhìn về hướng nào."
+     },
+     {
+      "loai": "buoc",
+      "y": [
+       "Viết một câu mô tả điều người xem phải hiểu, ví dụ: một người bơi đang đối mặt với con quái vật khổng lồ.",
+       "Vẽ vài bố cục khác nhau, thay đổi vị trí và tư thế nhân vật.",
+       "Che vật chính đi. Nếu chỉ nhìn tư thế nhân vật mà vẫn đoán được vật đó nằm ở đâu, hướng nhìn đã rõ.",
+       "Kiểm tra các mép quan trọng có bị nhân vật che hoặc bị khung hình cắt mất không.",
+       "Chọn bản tốt nhất, nhưng giữ các bản còn lại để quay về khi cần."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Bước cuối rất đáng giá. Kbashed đã dựng thử bản số ba rồi mới nhận ra góc trái của con mắt bị Steve che. Dịch Steve sang trái thì cánh tay lại bị cắt. Kbashed quay về bản số bốn, nơi có một dải nước ngăn giữa nhân vật và con mắt."
+     }
+    ]
+   },
+   {
+    "h": "Dùng nhân vật để tạo kích thước và mối đe dọa",
+    "giay": 42,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Một con mắt đứng một mình không cho biết nó to đến đâu. Khi đặt Steve bên cạnh, người xem có vật để so sánh. Steve còn giúp họ nhận ra ngay đây là Minecraft, điều mà ảnh cận cảnh con mắt chưa làm được."
+     },
+     {
+      "loai": "p",
+      "chu": "Hãy thử đặt máy quay phía sau vai nhân vật, giống phim kinh dị. Người xem đứng cùng phía với nhân vật và nhìn thẳng vào mối nguy, nên họ có cảm giác nó cũng đang tiến về phía mình. Nhớ chừa khoảng trống giữa hai bên. Khi Kbashed kéo máy quay ra xa một chút, Steve nhỏ lại, con mắt lộ trọn đường viền và trông lớn hơn hẳn."
+     },
+     {
+      "loai": "p",
+      "chu": "Bề mặt của vật lớn cũng phải có hình khối. Bản dựng đầu tiên có vảy xếp như ô lưới, khiến con mắt giống như bị gắn vào tường gạch. Kbashed uốn các hàng vảy theo đường cong của mắt. Khi che con mắt đi, bạn vẫn nhận ra hình dạng của nó."
+     }
+    ]
+   },
+   {
+    "h": "Chọn một màu nổi bật và bảo vệ nó",
+    "giay": 63,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Cảnh dưới nước dễ chìm trong một màu xanh. Kbashed chọn màu cam cho con mắt vì cam và xanh dương nằm đối diện nhau trên bánh xe màu, rồi thêm quầng sáng và con ngươi thật mảnh để tăng vẻ đe dọa. Bạn có thể làm tương tự: xác định màu chủ đạo của nền, tìm màu đối diện và dành nó cho điểm nhấn."
+     },
+     {
+      "loai": "p",
+      "chu": "Sau đó, tìm xem còn thứ gì mang màu ấy. Khi Kbashed thêm cát dưới đáy biển, phần cát được chiếu sáng cũng ngả cam và kéo mắt người xem khỏi con quái vật. Cách sửa là giảm sáng trên cát đến khi chỉ còn thấy lờ mờ các bậc khối, rồi làm mờ đám cỏ sát máy quay."
+     },
+     {
+      "loai": "luu_y",
+      "chu": "Chi tiết đúng với bối cảnh vẫn có thể gây hại. Nếu mắt bạn dừng ở đồ trang trí trước vật chính, hãy làm nó tối hơn, mờ hơn hoặc bỏ hẳn."
+     }
+    ]
+   },
+   {
+    "h": "Hòa nhân vật vào cảnh bằng ánh sáng",
+    "giay": 337,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Nhân vật vừa dán vào thường trông rời khỏi nền. Kbashed dùng một phép thử đơn giản: lấy ngón tay lần theo đường viền, bắt đầu từ đỉnh đầu. Chỗ nào bạn bị mất dấu là chỗ nhân vật và nền có độ sáng quá gần nhau."
+     },
+     {
+      "loai": "buoc",
+      "y": [
+       "Lần theo toàn bộ đường viền và ghi nhớ những đoạn khó thấy.",
+       "Đừng tăng sáng cả nền. Kbashed đã thử, tóc hiện ra nhưng áo lại chìm mất.",
+       "Dùng cọ lớn, mềm để làm sáng riêng vùng nền sau đầu, rồi lần theo viền thêm một lượt.",
+       "Lấy màu của nguồn sáng trong cảnh, ở đây là màu cam của con mắt, tô nhẹ lên các mép hướng về nó như má, cánh tay và chân.",
+       "Ẩn nguồn sáng đi. Nếu nhìn nhân vật vẫn đoán được vị trí và màu của nó, ánh sáng đã hợp lý."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Cuối cùng, thêm dấu hiệu nhỏ của môi trường. Trước khi có vài bong bóng nước, Steve trông như đang bay chứ không phải đang bơi."
+     }
+    ]
+   },
+   {
+    "h": "Tạo chiều sâu bằng hai ảnh chụp và sương mù",
+    "giay": 500,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Ở ảnh thứ hai, bản đồ do một người xây dựng thực hiện vẫn trông phẳng vì khó biết nhánh cây nào nằm trước. Kbashed mượn hiệu ứng phối cảnh khí quyển: núi càng xa thì càng nhạt, càng ngả xanh và càng ít chi tiết."
+     },
+     {
+      "loai": "buoc",
+      "y": [
+       "Chụp hai ảnh ở đúng cùng một vị trí: một ảnh có bóng đổ đậm, một ảnh nhiều sương mù.",
+       "Đưa cả hai vào Photoshop, đặt ảnh sương mù lên trên và giảm độ mờ đục (opacity).",
+       "Thêm layer mask cho lớp sương mù. Nếu bỏ qua bước này, cả ảnh chỉ mờ đều chứ không sâu hơn.",
+       "Dùng cọ đen tô lên mask ở những vật nằm gần để ẩn sương và lộ ảnh tối bên dưới.",
+       "Dùng cọ cứng ở mép gần để giữ rõ từng khối. Chuyển sang cọ mềm thật lớn ở đoạn nhánh cây lùi dần vào sương.",
+       "Lặp lại với các nhánh khác, sau đó mới chỉnh màu và thêm hiệu ứng."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Đây là phần tốn công. Kbashed nói phải lặp lại thao tác với rất nhiều nhánh, nhưng không cho biết mất bao lâu. Nếu mới tập, bạn nên bắt đầu với cảnh chỉ có vài lớp gần xa."
+     }
+    ]
+   },
+   {
+    "h": "Đưa người xem vào giữa khung cảnh",
+    "giay": 583,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Wifies nhận xét rằng bản đầu tạo cảm giác đang đứng ở lối vào, chưa thực sự ở trong thế giới đó. Kbashed xử lý bằng tiền cảnh, tức những thứ nằm sát người xem nhất."
+     },
+     {
+      "loai": "ds",
+      "y": [
+       "Kéo gờ đất xuống tận mép dưới ảnh để người xem có cảm giác đang đứng trên đó.",
+       "Nối đường đi liền mạch. Kbashed phải kéo dài mảng rêu tới cầu thang vì gờ đất vừa thêm vào trông như hòn đảo riêng.",
+       "Lấp bốn góc bằng một phần của cảnh. Nhánh cây chạy ra ngoài khung khiến người xem không biết nó lớn đến đâu.",
+       "Đặt ngón tay ở mép dưới và thử lần đường tới điểm đến. Nếu không biết bắt đầu từ đâu, bố cục cần sửa."
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Bỏ thứ không phục vụ tiêu đề",
+    "giay": 689,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Bản gần cuối có một nhân vật nhỏ phát sáng. Kbashed lỡ tay xóa nhân vật, định hoàn tác, rồi nhận ra ảnh bí ẩn hơn. Video nói về việc tìm một thế giới, trong khi đốm sáng lại hút mắt khỏi chính thế giới đó. Khi không còn nhân vật, gờ đất nằm ngay dưới chân người xem và họ trở thành người chơi."
+     },
+     {
+      "loai": "p",
+      "chu": "Bạn có thể chủ động làm phép thử này. Nhìn lướt ảnh trong một giây và ghi lại thứ đập vào mắt đầu tiên. Đọc lại tiêu đề. Nếu hai thứ không khớp, hãy ẩn từng lớp và so sánh. Tuy nhiên, đừng coi việc xóa nhân vật là luật: ở ảnh quái vật biển, Steve lại cần thiết để thể hiện kích thước."
+     },
+     {
+      "loai": "p",
+      "chu": "Kbashed cho biết bản không có nhân vật đã thắng và video đạt hơn 30 triệu lượt xem. Đó là kết quả của một kênh cụ thể. Video không tách riêng phần đóng góp của thumbnail so với nội dung hay lượng khán giả sẵn có."
+     }
+    ]
+   },
+   {
+    "h": "Những phần khó mà video chưa nói rõ",
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Hai ảnh này không do một người làm từ đầu đến cuối. Con mắt là mô hình 3D được đặt làm, còn thế giới kia cần thuê người xây bản đồ. Video không nêu chi phí, thời gian hay cách tìm người. Phần mềm chỉnh sửa được dùng là Photoshop, nhưng giá cũng không được nhắc tới."
+     },
+     {
+      "loai": "p",
+      "chu": "Dù vậy, lý do chọn 3D rất đáng học. Nếu xây con mắt bằng khối trong Minecraft, chỉ một yêu cầu xoay nhẹ cũng có thể làm hỏng cả tuần công sức. Mô hình 3D cho phép chỉnh hướng nhìn thoải mái. Hãy giữ những phần dễ thay đổi ở dạng dễ sửa, và chốt bố cục trên bản phác thảo trước khi trả tiền cho ai."
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "h": "Màu nào nổi bật nhất trên nền xanh dương?",
+    "d": "Kbashed chọn màu cam vì nó nằm đối diện xanh dương trên bánh xe màu. Hãy dành màu này cho vật chính và giảm sáng những chi tiết khác có màu tương tự."
+   },
+   {
+    "h": "Làm sao để nhân vật không giống bị cắt dán vào thumbnail?",
+    "d": "Làm sáng riêng vùng nền phía sau những đoạn viền bị chìm, rồi tô màu của nguồn sáng lên các mép hướng về nó. Thêm chi tiết môi trường nhỏ, chẳng hạn bong bóng nếu cảnh ở dưới nước."
+   },
+   {
+    "h": "Làm sao tạo chiều sâu cho thumbnail Minecraft?",
+    "d": "Chụp cùng một góc hai lần, một ảnh rõ bóng đổ và một ảnh có sương mù. Chồng ảnh sương lên trên trong Photoshop, rồi dùng layer mask để ẩn sương khỏi các vật ở gần."
+   },
+   {
+    "h": "Thumbnail có cần nhân vật không?",
+    "d": "Không phải lúc nào cũng cần. Giữ nhân vật khi nó thể hiện kích thước hoặc mối nguy, và thử bỏ đi khi nó kéo sự chú ý khỏi điều tiêu đề đang nói tới."
+   }
+  ]
+ },
+ "en": {
+  "tieu_de": "How to Make Minecraft Thumbnails With Depth and Focus",
+  "slug": "make-minecraft-thumbnails-with-depth-and-focus",
+  "mo_ta": "Learn how Kbashed plans and edits Minecraft thumbnails: sketching, color contrast, fog, rim light, foreground framing and removing distractions.",
+  "tra_loi_ngan": "Sketch several layouts, choose one focal point and give it a color that opposes the background. Then use fog, light and foreground shapes in Photoshop to separate near from far. Finish by hiding elements one at a time and cutting anything that competes with the idea in the title.",
+  "mo_bai": [
+   "Kbashed designs thumbnails for the Minecraft channel Wifies. In a 2026 video, Kbashed takes apart two of them: a giant sea monster, and a mysterious landscape for a video about a world that doesn't exist.",
+   "This guide rearranges those techniques into a process you can follow. The examples are all Minecraft, but most of the checks for layout, color and light work on other images too."
+  ],
+  "muc": [
+   {
+    "h": "Sketch several layouts before you build anything",
+    "giay": 149,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Don't open Photoshop yet. For the sea monster, Wifies sent reference pictures and asked for a close view of the eye so it would feel huge. Kbashed drew five sketches and sent them over for feedback. Yours can be rough. They only need to show where the subject sits, where the character sits and which way each one faces."
+     },
+     {
+      "loai": "buoc",
+      "y": [
+       "Write one sentence saying what the viewer must understand, such as: a swimmer is facing an enormous monster.",
+       "Draw several layouts, changing the character's position and pose each time.",
+       "Cover the main subject. If the character's pose alone tells you where it should be, the direction is clear.",
+       "Check that no important edge is hidden by the character or cropped by the frame.",
+       "Pick the strongest sketch, but keep the others in case you need to go back."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "That last step paid off here. Kbashed had already rendered an early version of sketch three before noticing that Steve covered the left corner of the eye. Moving Steve further over would have cropped an arm. The answer was sketch four, which left a strip of water between the two."
+     }
+    ]
+   },
+   {
+    "h": "Use a character to show scale and danger",
+    "giay": 42,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "An eye on its own gives no sense of size. Put Steve next to it and the viewer has something to measure against. Steve also solves a second problem: the close-up did not look like Minecraft, and a familiar character fixes that at once."
+     },
+     {
+      "loai": "p",
+      "chu": "Try placing the camera behind the character's shoulder, as horror films do. The viewer shares the character's position and faces the threat, so it seems to be coming for them as well. Leave a gap between the two. When Kbashed pulled the camera back slightly, Steve shrank, the full outline of the eye became visible and the monster felt far larger."
+     },
+     {
+      "loai": "p",
+      "chu": "A large surface also needs form. In the first render the scales sat in a grid, so the eye looked stuck in a brick wall. Kbashed curved the rows of scales around it. With the eye covered, you can still make out its shape."
+     }
+    ]
+   },
+   {
+    "h": "Pick one standout color and protect it",
+    "giay": 63,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Underwater scenes easily turn into a wash of blue. Kbashed made the eye orange because orange and blue face each other on the color wheel, then added a glow and a very thin pupil to make it more menacing. You can do the same: name the main color of your background, find its opposite and reserve that for the focal point."
+     },
+     {
+      "loai": "p",
+      "chu": "Next, look for anything else wearing that color. When Kbashed added sand to the sea floor, the lit sand turned orange too and drew attention from the monster. The fix was to dim the sand until its block steps were barely visible, and to blur the grass closest to the camera."
+     },
+     {
+      "loai": "luu_y",
+      "chu": "A detail can suit the setting and still hurt the image. If your eye lands on decoration before the subject, darken it, blur it or remove it."
+     }
+    ]
+   },
+   {
+    "h": "Blend the character in with light",
+    "giay": 337,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "A character you have just pasted in usually looks detached from the scene. Kbashed uses a simple test: follow the outline with a finger, starting at the top of the head. Wherever you lose the line, the character and the background are too close in brightness."
+     },
+     {
+      "loai": "buoc",
+      "y": [
+       "Follow the whole outline and note the parts that disappear.",
+       "Don't brighten the entire background. Kbashed tried it, and the hair appeared while the shirt vanished.",
+       "Use a large soft brush to lighten only the area behind the head, then trace the outline again.",
+       "Take the color of the scene's light source, here the orange eye, and paint a little on the edges that face it, such as the cheek, arm and leg.",
+       "Hide the light source. If the character still tells you where it is and what color it is, the lighting works."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Finally, add a small clue about the environment. Until a few bubbles went in, Steve seemed to be flying instead of swimming."
+     }
+    ]
+   },
+   {
+    "h": "Build depth with two screenshots and fog",
+    "giay": 500,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "For the second thumbnail, a hired builder made the map, yet it still looked flat because you could not tell which branches were in front. Kbashed borrowed an effect called atmospheric perspective: distant mountains look paler, bluer and less detailed than close ones."
+     },
+     {
+      "loai": "buoc",
+      "y": [
+       "Take two screenshots from exactly the same spot: one with strong shadows, one with heavy fog.",
+       "Open both in Photoshop, place the foggy one on top and reduce its opacity.",
+       "Add a layer mask to the fog layer. Without it, the whole picture just gets hazier, not deeper.",
+       "Paint on the mask in black over nearby objects to hide the fog and show the darker image below.",
+       "Use a hard brush on close edges to keep each block crisp. Switch to a very large soft brush where a branch recedes into the fog.",
+       "Repeat for the other branches, and only then correct the colors and add effects."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "This is the laborious part. Kbashed admits to repeating it on a huge number of branches but never says how long it took. If you are new to masking, start with a scene that has only a few layers."
+     }
+    ]
+   },
+   {
+    "h": "Place the viewer inside the scene",
+    "giay": 583,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Wifies felt the first version left you at the entrance to the map, not within it. Kbashed solved this with foreground, meaning the things nearest to the viewer."
+     },
+     {
+      "loai": "ds",
+      "y": [
+       "Run a ledge down to the bottom edge of the image, so the viewer seems to be standing on it.",
+       "Connect the path. Kbashed had to extend the moss to the stairs because the new ledge looked like a separate island.",
+       "Fill the four corners with parts of the scene. When a branch runs out of frame, nobody can tell how big it is.",
+       "Put a finger at the bottom edge and trace a route to the destination. If you can't tell where to start, rework the layout."
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Cut whatever doesn't serve the title",
+    "giay": 689,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "The near-final version included a small glowing player. Kbashed deleted it by accident, went to undo the mistake, then saw that the image had become more mysterious. The video was about searching for a world, and the bright figure was pulling attention from that world. With it gone, the ledge sits beneath the viewer's feet and they become the player."
+     },
+     {
+      "loai": "p",
+      "chu": "You can run this test on purpose. Look at your image for one second and note what you saw first. Then reread the title. If the two don't match, hide one layer at a time and compare. Removing the character is not a rule, though. In the sea monster image, Steve is needed to show scale."
+     },
+     {
+      "loai": "p",
+      "chu": "Kbashed says the version without the player won and that the video passed 30 million views. That is one channel's result. The video does not separate the thumbnail's effect from the content or the existing audience."
+     }
+    ]
+   },
+   {
+    "h": "The hard parts the video leaves out",
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Neither image was a solo job from start to finish. The eye was a 3D model that Kbashed had made, and the landscape needed a hired map builder. The video gives no costs, no timelines and no advice on finding these people. The editing happens in Photoshop, and its price is not mentioned either."
+     },
+     {
+      "loai": "p",
+      "chu": "The reason for choosing 3D is still worth copying. If the eye had been built from Minecraft blocks, one request to turn it slightly could have wasted a week of work. A 3D model let Kbashed adjust its gaze freely. Keep the parts that are likely to change easy to edit, and settle the layout in a sketch before you pay anyone."
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "h": "What color stands out most on a blue background?",
+    "d": "Kbashed uses orange because it sits opposite blue on the color wheel. Save it for the main subject and dim anything else with a similar color."
+   },
+   {
+    "h": "How do I stop a character looking pasted into a thumbnail?",
+    "d": "Lighten only the background behind the parts of the outline that disappear, then paint the light source's color on the edges facing it. Add a small environmental detail, such as bubbles in an underwater scene."
+   },
+   {
+    "h": "How do I add depth to a Minecraft thumbnail?",
+    "d": "Capture the same view twice, once with clear shadows and once with fog. Put the foggy image on top in Photoshop and use a layer mask to hide the fog from nearby objects."
+   },
+   {
+    "h": "Does a thumbnail need a character in it?",
+    "d": "Not always. Keep one when it shows scale or danger, and try removing it when it draws attention away from what the title promises."
+   }
+  ]
+ }
+}
