@@ -1,0 +1,493 @@
+{
+ "id": "Lk_4GUymeOI",
+ "nhom": "lam-youtube",
+ "luc": "2026-12-30T21:51:36+07:00",
+ "video": {
+  "tieu_de": "How to Create a NEW YouTube Channel in 2026 (Step-By-Step)",
+  "kenh": "vidIQ",
+  "kenh_url": "https://www.youtube.com/channel/UCZLFu8bHbwtnIgWLg5UtINw",
+  "view": 5140347,
+  "giay": 735,
+  "ngay": "2024-01-19"
+ },
+ "vi": {
+  "tieu_de": "Cách tạo kênh YouTube mới và cài đặt đúng ngay từ đầu",
+  "slug": "cach-tao-kenh-youtube-va-cai-dat",
+  "mo_ta": "Hướng dẫn lập kênh YouTube từ đầu: tạo tài khoản Google riêng, xác minh số điện thoại, chỉnh cài đặt tải lên, làm banner và chuẩn bị video đầu tiên.",
+  "tra_loi_ngan": "Bạn tạo một tài khoản Google riêng cho kênh, đặt tên, handle và ảnh đại diện, rồi xác minh kênh bằng số điện thoại trong YouTube Studio. Sau đó, đặt video tải lên mặc định ở chế độ riêng tư, khai báo nội dung có dành cho trẻ em hay không và bật xác thực hai yếu tố. Cuối cùng, viết mô tả, làm banner đơn giản và bắt tay vào video đầu tiên.",
+  "mo_bai": [
+   "Tạo kênh YouTube không khó, nhưng có vài cài đặt dễ bị bỏ qua: xác minh kênh, chế độ hiển thị mặc định và email liên hệ công khai. Bài này sắp xếp các việc đó theo thứ tự để bạn làm lần lượt.",
+   "Nội dung dựa trên video của kênh vidIQ, do Rob hướng dẫn, đăng tháng 1 năm 2024. Tên menu và điều kiện của YouTube có thể đã đổi, nên hãy đối chiếu với những gì bạn thấy trong tài khoản của mình."
+  ],
+  "muc": [
+   {
+    "h": "Tạo tài khoản Google riêng cho kênh",
+    "giay": 43,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "YouTube thuộc Google, nên muốn có kênh thì bạn cần một tài khoản Google trước. Bạn có thể dùng email sẵn có, nhưng vidIQ khuyên lập email mới và chọn loại tài khoản cho công việc hoặc kinh doanh. Cách này tách kênh khỏi email cá nhân, có lợi khi sau này có người phụ bạn quản lý hoặc nhiều người muốn liên hệ."
+     },
+     {
+      "loai": "buoc",
+      "y": [
+       "Mở trang chủ YouTube và bấm nút đăng nhập ở góc trên bên phải.",
+       "Chọn tạo tài khoản mới, loại dành cho công việc hoặc kinh doanh.",
+       "Điền thông tin và tạo một địa chỉ Gmail mới cho kênh.",
+       "Đặt mật khẩu mạnh.",
+       "Xác minh bằng số điện thoại nếu Google yêu cầu."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Bước nhập số điện thoại có thể hơi phiền, nhưng nó giúp bảo vệ tài khoản. Bạn cũng sẽ cần số điện thoại thêm một lần nữa để mở khóa tính năng của kênh."
+     }
+    ]
+   },
+   {
+    "h": "Chọn tên kênh, handle và ảnh đại diện",
+    "giay": 126,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Khi đã có tài khoản, bạn tạo kênh bằng cách điền tên, handle và tải ảnh đại diện lên. Người mới hay nhầm tên kênh với handle. Bảng dưới đây cho thấy chỗ khác nhau."
+     },
+     {
+      "loai": "bang",
+      "cot": [
+       "Tiêu chí",
+       "Tên kênh",
+       "Handle"
+      ],
+      "hang": [
+       [
+        "Vai trò",
+        "Tên hiển thị của kênh",
+        "Tên định danh có ký hiệu @, giống tên trên mạng xã hội"
+       ],
+       [
+        "Có được trùng không",
+        "Nhiều kênh có thể trùng tên",
+        "Mỗi handle chỉ thuộc về một kênh"
+       ],
+       [
+        "Xuất hiện ở đâu",
+        "Trang chủ kênh và dưới hình thu nhỏ của video",
+        "Bình luận bạn viết và địa chỉ dẫn tới kênh"
+       ],
+       [
+        "Đổi sau này",
+        "Được",
+        "Được"
+       ]
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Hãy chọn tên ngắn, dễ nhớ và dễ viết đúng chính tả. Dù YouTube cho phép trùng tên kênh, bạn vẫn nên tìm một cái tên khác biệt để không lẫn với các kênh khác. Đừng mất nhiều ngày cho bước này, vì cả tên lẫn handle đều sửa được."
+     },
+     {
+      "loai": "p",
+      "chu": "Ảnh đại diện hiển thị trong khung tròn. Hãy chọn hình vẫn ổn khi bốn góc bị cắt."
+     }
+    ]
+   },
+   {
+    "h": "Xác minh kênh để mở khóa tính năng quan trọng",
+    "giay": 229,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Theo vidIQ, đây là việc quan trọng thứ hai trong ngày đầu, chỉ sau việc tạo kênh. Nếu chưa xác minh, bạn không thể đăng video dài hơn 15 phút và không thể dùng hình thu nhỏ tự thiết kế."
+     },
+     {
+      "loai": "buoc",
+      "y": [
+       "Bấm vào ảnh đại diện và mở YouTube Studio.",
+       "Vào phần Cài đặt, chọn Kênh.",
+       "Mở mục điều kiện sử dụng tính năng (Feature eligibility).",
+       "Làm theo hướng dẫn xác minh bằng số điện thoại."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Xác minh số điện thoại cũng là bước đầu để tiến tới nhóm tính năng nâng cao, gồm quyền đăng nhiều nội dung hơn và khả năng kiếm tiền về sau. Đây mới chỉ là bước đầu. Video không giải thích các bước còn lại, nên bạn hãy xem yêu cầu hiển thị ngay trong mục này."
+     }
+    ]
+   },
+   {
+    "h": "Chỉnh cài đặt tải lên, bình luận và nội dung trẻ em",
+    "giay": 270,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Các cài đặt này gần như chỉ cần làm một lần. Trong phần Cài đặt của YouTube Studio, mở mục cài đặt mặc định cho video tải lên và tìm chế độ hiển thị. Đừng để mặc định là công khai, vì video sẽ lên sóng khi bạn chưa kịp viết tiêu đề, mô tả hay thêm hình thu nhỏ."
+     },
+     {
+      "loai": "p",
+      "chu": "Lựa chọn tốt nhất là riêng tư, khi chỉ bạn xem được video cho tới lúc bạn công khai nó. Không công khai (Unlisted) cũng là một lựa chọn chấp nhận được."
+     },
+     {
+      "loai": "p",
+      "chu": "Cũng trong màn hình này, thẻ Nâng cao có phần kiểm duyệt bình luận. Nếu chủ đề của bạn dễ kéo theo người gây rối, hoặc bạn không muốn đọc lời tiêu cực, hãy chọn mức nghiêm ngặt."
+     },
+     {
+      "loai": "p",
+      "chu": "Tiếp theo, vào phần Kênh, mở cài đặt nâng cao và trả lời câu hỏi nội dung có dành cho trẻ em không. Nếu để trống, bạn phải trả lời lại mỗi lần đăng video."
+     },
+     {
+      "loai": "luu_y",
+      "chu": "Hãy đọc các bài trợ giúp của YouTube về nội dung cho trẻ em trước khi chọn. YouTube từng bị phạt nặng vì vấn đề này, và vidIQ cảnh báo rằng khai sai có thể khiến kênh bị xóa."
+     }
+    ]
+   },
+   {
+    "h": "Bảo mật kênh trước khi có người theo dõi",
+    "giay": 393,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Trong màn hình Tùy chỉnh, phần thông tin cơ bản có ô email liên hệ. Địa chỉ này hiện công khai. Đừng dùng email đăng nhập kênh ở đây, vì như vậy người lạ đã biết một nửa thông tin đăng nhập của bạn. Hãy dùng một email khác chỉ để liên hệ."
+     },
+     {
+      "loai": "p",
+      "chu": "Bạn cũng nên bật xác thực hai yếu tố. Ngoài việc bảo vệ tài khoản, đây là điều kiện bắt buộc nếu muốn bật kiếm tiền."
+     },
+     {
+      "loai": "p",
+      "chu": "Khi cần người phụ, đừng đưa mật khẩu cho họ. Hãy vào mục Quyền trong phần Cài đặt để mời và giao vai trò cho từng người. Họ chỉ truy cập được kênh YouTube, không vào được toàn bộ tài khoản Google của bạn."
+     }
+    ]
+   },
+   {
+    "h": "Viết mô tả và thiết kế banner",
+    "giay": 435,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Khi ghé kênh, người xem chỉ thấy khoảng 80 ký tự đầu của phần mô tả. Hãy dùng chỗ đó để nói họ nhận được gì, đừng mở đầu bằng tiểu sử của bạn. Ví dụ, một kênh nấu ăn có thể viết: \"Món ngon 20 phút cho người bận rộn\". Phần sau của mô tả là nơi thêm các từ khóa giúp YouTube hiểu kênh nói về gì."
+     },
+     {
+      "loai": "p",
+      "chu": "Banner cần giúp khách nhận ra ngay kênh có hợp với họ hay không. Một banner tốt nên có:"
+     },
+     {
+      "loai": "ds",
+      "y": [
+       "Hình ảnh hoặc đồ vật liên quan tới chủ đề.",
+       "Màu sắc và phong cách khớp với hình thu nhỏ của video.",
+       "Một câu khẩu hiệu dễ nhớ, dùng cách nói quen thuộc với khán giả của bạn."
+      ]
+     },
+     {
+      "loai": "luu_y",
+      "chu": "Rìa banner bị cắt trên ứng dụng di động. Hãy đặt chữ và hình quan trọng ở chính giữa, rồi xem bản xem trước trên các thiết bị khi tải lên."
+     },
+     {
+      "loai": "p",
+      "chu": "Hình mờ kêu gọi đăng ký ở góc dưới bên phải video thì có cũng được. vidIQ nói tính năng này đã cũ và không mang lại nhiều người đăng ký. Phần bố cục trang chủ có thể để sau, vì bạn chưa có video nào để sắp xếp."
+     }
+    ]
+   },
+   {
+    "h": "Hiểu đúng về kiếm tiền khi kênh còn mới",
+    "giay": 579,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Mục Kiếm tiền trong YouTube Studio liệt kê các điều kiện, theo dõi tiến độ và báo cho bạn khi đạt mốc. Có một mức tham gia thấp hơn, cần ít người đăng ký, ít giờ xem hoặc ít lượt xem Shorts hơn. Tuy nhiên, mức này không cho bạn doanh thu quảng cáo."
+     },
+     {
+      "loai": "p",
+      "chu": "Thông tin này có từ năm 2024, nên hãy xem con số hiện hành ngay trong mục Kiếm tiền. Video cũng không nói sẽ mất bao lâu để đạt mốc, vì vậy đừng lên kế hoạch chi tiêu dựa trên khoản tiền chưa có."
+     },
+     {
+      "loai": "p",
+      "chu": "Một mục hữu ích ngay từ bây giờ là Thư viện âm thanh. Ở đó có nhạc và hiệu ứng miễn phí để dùng trong video mà không phải lo khiếu nại bản quyền."
+     }
+    ]
+   },
+   {
+    "h": "Chuẩn bị video đầu tiên",
+    "giay": 640,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Cài đặt xong thì kênh vẫn trống. Phần khó hơn là làm ra video có người muốn xem. vidIQ gợi ý bốn điểm:"
+     },
+     {
+      "loai": "buoc",
+      "y": [
+       "Trả lời hai câu hỏi: video này dành cho ai và vì sao họ nên xem? Câu trả lời chính là khán giả mục tiêu và giá trị bạn mang lại.",
+       "Ưu tiên sự tò mò và cảm xúc. Hãy nghĩ tới mong muốn, nỗi sợ và mục tiêu của người xem thay vì nhồi từ khóa hay thẻ video.",
+       "Dành thời gian cho tiêu đề và hình thu nhỏ. Nếu được, làm hai thứ này trước khi quay.",
+       "Bắt đầu làm video thay vì xem thêm video hướng dẫn, để biết bạn có thật sự thích việc này không."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Những video đầu tiên có thể khiến bạn ngượng khi xem lại sau sáu tháng. Rob coi đó là dấu hiệu tốt: bạn đã tiến bộ nhờ thực hành."
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "h": "Tên kênh YouTube và handle khác nhau thế nào?",
+    "d": "Tên kênh hiện trên trang chủ kênh và dưới video, và nhiều kênh có thể trùng tên. Handle có ký hiệu @, là duy nhất và hiện khi bạn bình luận."
+   },
+   {
+    "h": "Vì sao tôi không đăng được video dài hơn 15 phút?",
+    "d": "Nhiều khả năng kênh của bạn chưa được xác minh. Hãy vào YouTube Studio, mở Cài đặt, chọn Kênh, rồi vào mục điều kiện sử dụng tính năng để xác minh bằng số điện thoại."
+   },
+   {
+    "h": "Có nên dùng Gmail cá nhân để tạo kênh YouTube không?",
+    "d": "Bạn dùng được, nhưng vidIQ khuyên lập tài khoản riêng để tách kênh khỏi đời sống cá nhân. Email liên hệ công khai cũng nên khác email đăng nhập."
+   },
+   {
+    "h": "Kênh mới có kiếm tiền từ quảng cáo ngay được không?",
+    "d": "Không. Kênh phải đạt các điều kiện của YouTube, và mức kiếm tiền thấp hơn được nhắc trong video năm 2024 không gồm doanh thu quảng cáo. Hãy xem yêu cầu hiện tại trong mục Kiếm tiền."
+   }
+  ]
+ },
+ "en": {
+  "tieu_de": "How to Set Up a New YouTube Channel: Beginner Settings Guide",
+  "slug": "set-up-new-youtube-channel-beginners",
+  "mo_ta": "Set up a YouTube channel from scratch: a separate Google account, phone verification, safe upload defaults, a banner and tips for your first video.",
+  "tra_loi_ngan": "Create a separate Google account, choose a channel name, handle and profile picture, then verify the channel by phone in YouTube Studio. Next, make private the default for uploads, answer the made for kids question and turn on two-factor authentication. Finish with a channel description and a simple banner, then start on your first video.",
+  "mo_bai": [
+   "Opening a YouTube channel is easy. The parts beginners miss are the settings behind it, such as channel verification, default visibility and the public contact email. This guide puts those jobs in a sensible order.",
+   "It is based on a vidIQ tutorial presented by Rob and published in January 2024. YouTube may have changed its menus and requirements since then, so check each step against what you see in your own account."
+  ],
+  "muc": [
+   {
+    "h": "Create a separate Google account",
+    "giay": 43,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Google owns YouTube, so you need a Google account before you can have a channel. An existing email will work, but vidIQ recommends a new one, set up as a work or business account. That keeps the channel apart from your personal email, which helps if other people later contact you or help run things."
+     },
+     {
+      "loai": "buoc",
+      "y": [
+       "Open the YouTube home page and click the sign-in button at the top right.",
+       "Choose to create an account for work or business.",
+       "Fill in the forms and create a new Gmail address for the channel.",
+       "Set a strong password.",
+       "Confirm your phone number if Google asks for it."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "The phone check can feel like a nuisance, but it helps protect the account. You will need a phone number again shortly to unlock channel features."
+     }
+    ]
+   },
+   {
+    "h": "Pick a channel name, handle and profile picture",
+    "giay": 126,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "With the account ready, you can create the channel itself. YouTube asks for a name, a handle and a picture. The first two are easy to mix up, so here is how they differ."
+     },
+     {
+      "loai": "bang",
+      "cot": [
+       "Question",
+       "Channel name",
+       "Handle"
+      ],
+      "hang": [
+       [
+        "What is it?",
+        "The display name of your channel",
+        "Your @ name, like a social media username"
+       ],
+       [
+        "Can two channels share it?",
+        "Yes",
+        "No, each handle belongs to one channel"
+       ],
+       [
+        "Where does it show?",
+        "On your channel page and under your video thumbnails",
+        "On comments you post and in your channel address"
+       ],
+       [
+        "Can you change it later?",
+        "Yes",
+        "Yes"
+       ]
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Go for a name that is simple, easy to remember and easy to spell. YouTube lets channels share a name, but a distinctive one stops you being confused with somebody else. Don't lose a week over it, since you can edit both later."
+     },
+     {
+      "loai": "p",
+      "chu": "Your profile picture is shown in a circle. Choose an image that still works with its corners cut off."
+     }
+    ]
+   },
+   {
+    "h": "Verify the channel to unlock key features",
+    "giay": 229,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "vidIQ ranks this as the second most important job of the day, right after creating the channel. Until you verify, you can't upload videos over 15 minutes or add your own custom thumbnails."
+     },
+     {
+      "loai": "buoc",
+      "y": [
+       "Click your profile picture and open YouTube Studio.",
+       "Go to Settings, then Channel.",
+       "Open Feature eligibility.",
+       "Follow the prompts to verify with a phone number."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Verification also starts you on the path to advanced features, which let you upload more and support monetization later. It is only the first step, though. The video doesn't explain the remaining ones, so read the requirements listed on that same screen."
+     }
+    ]
+   },
+   {
+    "h": "Set your upload, comment and kids content defaults",
+    "giay": 270,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "You can mostly set these once and leave them alone. In YouTube Studio settings, open Upload defaults and find Visibility. Avoid Public. With that setting, a video could go live before you have written the title and description or added a thumbnail."
+     },
+     {
+      "loai": "p",
+      "chu": "Private is the best default because nobody else can watch the video until you publish it. Unlisted is an acceptable second choice."
+     },
+     {
+      "loai": "p",
+      "chu": "The Advanced tab on the same screen holds comment moderation. Choose the strict option if your topic tends to attract trolls or you would rather not deal with negative comments."
+     },
+     {
+      "loai": "p",
+      "chu": "Now go to the Channel section, open its advanced settings and say whether your content is made for kids. If you skip the question, you will have to answer it for every upload."
+     },
+     {
+      "loai": "luu_y",
+      "chu": "Read YouTube's help pages on made for kids content before you answer. YouTube was heavily fined over this issue, and vidIQ warns that a wrong declaration could get your channel terminated."
+     }
+    ]
+   },
+   {
+    "h": "Lock down security early",
+    "giay": 393,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "The basic info area of the Customization screen has a field for a contact email. Anyone can see that address. If it matches the email you log in with, you have given strangers half of your login. Use a different address just for enquiries."
+     },
+     {
+      "loai": "p",
+      "chu": "Turn on two-factor authentication as well. It protects the account, and you can't monetize the channel without it."
+     },
+     {
+      "loai": "p",
+      "chu": "When you want help running the channel, don't share your password. Use Permissions in the settings to invite people and give each one a role. They can reach your YouTube channel but not the rest of your Google account."
+     }
+    ]
+   },
+   {
+    "h": "Write the description and design a banner",
+    "giay": 435,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Visitors see only about the first 80 characters of your channel description. Spend them on what the viewer gets, not on your life story. A cooking channel, for example, might open with \"20-minute dinners for busy people\". Use the rest of the text for keywords that tell YouTube what you cover."
+     },
+     {
+      "loai": "p",
+      "chu": "A banner has one job: showing people at a glance whether the channel is for them. Keep it simple and include:"
+     },
+     {
+      "loai": "ds",
+      "y": [
+       "Objects or images connected to your topic.",
+       "Colors and a style that match your thumbnails.",
+       "A memorable slogan in the kind of language your audience uses."
+      ]
+     },
+     {
+      "loai": "luu_y",
+      "chu": "The mobile app crops the edges of your banner. Keep text and key images in the center, and check the device preview when you upload."
+     },
+     {
+      "loai": "p",
+      "chu": "The subscribe watermark in the bottom right corner of your videos is optional. vidIQ calls it an outdated feature that brings in few subscribers. You can also ignore the layout options for now, because there are no videos to arrange."
+     }
+    ]
+   },
+   {
+    "h": "Know what monetization does and doesn't offer",
+    "giay": 579,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "The Earn screen in YouTube Studio lists the monetization requirements, tracks your progress and tells you when you reach them. There is a lower entry tier that asks for fewer subscribers and less watch time or fewer Shorts views. The catch is that it does not include ad revenue."
+     },
+     {
+      "loai": "p",
+      "chu": "That was the position in 2024, so check the Earn screen for current thresholds. The video also doesn't say how long reaching them takes. Don't budget around money the channel hasn't made."
+     },
+     {
+      "loai": "p",
+      "chu": "One screen is useful from day one: the Audio library. It has free music and sound effects you can put in your videos without worrying about copyright claims."
+     }
+    ]
+   },
+   {
+    "h": "Prepare your first video",
+    "giay": 640,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "A well-configured channel is still an empty one. Making videos that people want to watch is the harder part, and vidIQ offers four pieces of advice for it:"
+     },
+     {
+      "loai": "buoc",
+      "y": [
+       "Decide who the video is for and why they should watch. Those answers give you a target audience and a value proposition.",
+       "Put curiosity and emotion ahead of SEO. Think about what viewers want, fear and hope for instead of stuffing in keywords and tags.",
+       "Give your title and thumbnail real time. If you can, make them before you film.",
+       "Stop studying YouTube and make something. It is the only way to learn whether you enjoy the work."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Expect to wince at your early videos six months from now. Rob sees that as a good sign, because it means practice has made you better."
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "h": "What is the difference between a YouTube channel name and a handle?",
+    "d": "A channel name is the display name on your page and under your videos, and other channels can share it. A handle starts with @, is unique to you and appears when you comment."
+   },
+   {
+    "h": "Why can't I upload a YouTube video longer than 15 minutes?",
+    "d": "Your channel probably isn't verified yet. In YouTube Studio, go to Settings, Channel, then Feature eligibility, and verify with a phone number."
+   },
+   {
+    "h": "Should I use my personal Gmail for a YouTube channel?",
+    "d": "You can, but vidIQ recommends a separate account so the channel stays apart from your personal life. Your public contact email should also differ from your login email."
+   },
+   {
+    "h": "Can a new YouTube channel earn ad revenue right away?",
+    "d": "No. You must first meet YouTube's requirements, and the lower monetization tier described in the 2024 video doesn't include ad revenue. Check the Earn screen for the current rules."
+   }
+  ]
+ }
+}

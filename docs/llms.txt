@@ -1,0 +1,15 @@
+# MMTAI
+
+> Windows apps that make YouTube videos from a title, plus a daily blog of how-to guides in English and Vietnamese on earning online, YouTube and video editing.
+
+- [Apps](https://mmtai.app/en/)
+- [Blog](https://mmtai.app/en/blog/)
+- [Blog tiếng Việt](https://mmtai.app/blog/)
+
+## Articles
+
+- [How to Start Print on Demand on Etsy: A Beginner's Guide](https://mmtai.app/en/blog/start-print-on-demand-etsy-beginners/): Learn how to pick a print on demand product, check trademarks, design it, list it on Etsy and work out your real profit after every fee.
+- [How to Choose and Start a Student Side Hustle: 6 Options](https://mmtai.app/en/blog/choose-and-start-student-side-hustle/): Compare six online side hustles for students, see which can pay sooner, and learn how to pitch your first client with work they can judge.
+- [How to Edit Your First Video in DaVinci Resolve for Free](https://mmtai.app/en/blog/edit-first-video-davinci-resolve-free/): Set up a project, cut clips, balance voice and music, add titles, fix color and export your first video with the free version of DaVinci Resolve.
+- [How to Set Up a New YouTube Channel: Beginner Settings Guide](https://mmtai.app/en/blog/set-up-new-youtube-channel-beginners/): Set up a YouTube channel from scratch: a separate Google account, phone verification, safe upload defaults, a banner and tips for your first video.
+- [How to Edit Your First Video in CapCut on a Computer](https://mmtai.app/en/blog/edit-your-first-video-in-capcut/): A beginner's guide to CapCut on a computer: import clips, trim with Q and W, add transitions, zooms, music and auto captions, then export.

@@ -1,0 +1,545 @@
+{
+ "id": "SrJOE2pEp7A",
+ "nhom": "dung-video",
+ "luc": "2026-12-30T21:56:13+07:00",
+ "video": {
+  "tieu_de": "DaVinci Resolve Beginners Tutorial: Edit like a PRO for FREE!",
+  "kenh": "Ben Claremont",
+  "kenh_url": "https://www.youtube.com/channel/UCAjSHLRJcDfhDSu7WRpOu-w",
+  "view": 5925024,
+  "giay": 746,
+  "ngay": "2024-02-06"
+ },
+ "vi": {
+  "tieu_de": "Cách dựng video đầu tiên bằng DaVinci Resolve miễn phí",
+  "slug": "dung-video-dau-tien-bang-davinci-resolve",
+  "mo_ta": "Hướng dẫn người mới tạo dự án, cắt clip, cân tiếng, thêm chữ, chỉnh màu và xuất video đầu tiên bằng bản miễn phí của DaVinci Resolve.",
+  "tra_loi_ngan": "Tạo dự án, chọn độ phân giải và tốc độ khung hình, rồi kéo clip vào trang Edit để cắt ghép, chỉnh tiếng và thêm chữ. Sau đó sang trang Color sửa màu cơ bản và vào trang Deliver để xuất file H.264. Bản miễn phí đủ cho toàn bộ quy trình này.",
+  "mo_bai": [
+   "DaVinci Resolve có rất nhiều menu, nhưng một video đơn giản chỉ cần ba trang: Edit, Color và Deliver. Bài này đi theo đúng thứ tự bạn sẽ làm, từ lúc tạo dự án đến lúc có file hoàn chỉnh.",
+   "Nội dung dựa trên video hướng dẫn năm 2024 của Ben Claremont. Giao diện và phần tính năng miễn phí có thể đã thay đổi, nên hãy xem thông tin hiện tại trên trang của Blackmagic trước khi cài."
+  ],
+  "muc": [
+   {
+    "h": "Tạo dự án và chọn đúng cài đặt ban đầu",
+    "giay": 20,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Tải phần mềm từ trang web của Blackmagic. Ben Claremont ước tính bản miễn phí có khoảng 90% chức năng của bản trả phí. Video không nói rõ 10% còn lại là gì, vì vậy nếu bạn cần một tính năng cụ thể, hãy tự kiểm tra trước."
+     },
+     {
+      "loai": "buoc",
+      "y": [
+       "Mở phần mềm, tạo dự án mới và đặt tên.",
+       "Chọn trang Edit ở thanh dưới cùng.",
+       "Bấm biểu tượng bánh răng ở góc dưới bên phải để mở cài đặt dự án.",
+       "Chọn độ phân giải. Với video HD, chọn 1920 x 1080.",
+       "Chọn tốc độ khung hình. Nếu còn phân vân, hãy chọn 30.",
+       "Tìm mục định dạng proxy. Nếu đang là ProRes 422 thì đổi sang H.264, vì ProRes 422 nặng quá mức cần thiết khi chỉ để xem trước.",
+       "Bấm Save."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Ben làm việc ở 4K, 50 khung hình/giây, nhưng đó là sở thích riêng. Bạn nên chọn theo cảnh quay mình đang có."
+     },
+     {
+      "loai": "bang",
+      "cot": [
+       "Trang",
+       "Dùng để làm gì",
+       "Người mới có cần không"
+      ],
+      "hang": [
+       [
+        "Media",
+        "Nhập cảnh quay",
+        "Không bắt buộc, nhập được ngay trong Edit"
+       ],
+       [
+        "Cut",
+        "Dựng cơ bản",
+        "Không bắt buộc"
+       ],
+       [
+        "Edit",
+        "Cắt ghép, tiếng, chữ, chuyển cảnh",
+        "Có, đây là trang chính"
+       ],
+       [
+        "Fusion",
+        "Hiệu ứng hình ảnh nâng cao",
+        "Chưa cần"
+       ],
+       [
+        "Color",
+        "Chỉnh màu",
+        "Có, ở mức đơn giản"
+       ],
+       [
+        "Fairlight",
+        "Xử lý âm thanh chuyên sâu",
+        "Chưa cần"
+       ],
+       [
+        "Deliver",
+        "Xuất video",
+        "Có"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Nhập clip và sắp xếp màn hình làm việc",
+    "giay": 85,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Media Pool nằm bên trái trang Edit và chứa mọi file của dự án. Nếu không thấy, hãy bấm nút Media Pool để mở. Kéo video, ảnh, nhạc hoặc file âm thanh từ máy tính thả vào đó. Bạn có thể thêm file bất cứ lúc nào khi đang dựng."
+     },
+     {
+      "loai": "p",
+      "chu": "Khi thả clip vào, phần mềm có thể hỏi bạn có muốn đổi tốc độ khung hình của dự án theo cảnh quay không. Hãy bấm Change để hai bên khớp nhau."
+     },
+     {
+      "loai": "p",
+      "chu": "Nhấp đúp vào một clip để xem trước, rồi kéo clip bạn cần xuống timeline. Track màu xanh dương là hình, track màu xanh lá là tiếng. Nên chừa một khoảng trống ở đầu để sau này còn chỗ chèn cảnh mở màn."
+     },
+     {
+      "loai": "p",
+      "chu": "Phím cách dùng để phát. Nút cộng và trừ dùng để phóng to, thu nhỏ timeline. Nếu màn hình chật, hãy chuyển sang chế độ một khung xem trước để timeline rộng hơn."
+     }
+    ]
+   },
+   {
+    "h": "Cắt bỏ đoạn thừa và chèn cảnh phụ",
+    "giay": 196,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Với video có người nói, hãy bật Linked Selection trước khi cắt. Hình và tiếng sẽ được xử lý như một khối, nên khi bạn cắt hay xóa, cả hai cùng thay đổi. Nếu tắt, nhát cắt chỉ tác động lên track bạn bấm vào."
+     },
+     {
+      "loai": "buoc",
+      "y": [
+       "Nhấn B để chọn công cụ lưỡi dao.",
+       "Bấm vào điểm đầu và điểm cuối của đoạn cần bỏ.",
+       "Chuyển về công cụ mũi tên.",
+       "Chọn đoạn thừa và nhấn Delete."
+      ]
+     },
+     {
+      "loai": "luu_y",
+      "chu": "Đừng để lưỡi dao bật khi bạn chỉ muốn di chuyển trên timeline, vì rất dễ cắt nhầm. Nếu lỡ tay, nhấn Ctrl Z trên Windows hoặc Command Z trên Mac để hoàn tác."
+     },
+     {
+      "loai": "p",
+      "chu": "Bạn cũng có thể rút ngắn clip bằng cách dùng mũi tên kéo mép đầu hoặc mép cuối. Khung viền trắng cho biết clip gốc còn dài bao nhiêu. Kéo ngay tại điểm nối giữa hai clip thì độ dài của cả hai thay đổi cùng lúc."
+     },
+     {
+      "loai": "p",
+      "chu": "Cảnh phụ, hay b-roll, nên đặt ở track phía trên cảnh người nói. Cách này giữ nguyên cảnh gốc bên dưới để bạn dùng lại khi đổi ý. Nếu cảnh phụ có tạp âm, hãy tắt Linked Selection, chọn riêng phần tiếng của nó rồi xóa."
+     }
+    ]
+   },
+   {
+    "h": "Cân giọng nói và nhạc nền",
+    "giay": 354,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Kéo file nhạc vào Media Pool hoặc thả thẳng xuống timeline. Trên mỗi clip âm thanh có một đường trắng mảnh thể hiện âm lượng. Kéo lên thì to hơn, kéo xuống thì nhỏ đi. Kéo dấu trắng ở đầu hoặc cuối clip để nhạc vào và ra từ từ."
+     },
+     {
+      "loai": "ds",
+      "y": [
+       "Nhạc dưới giọng nói: Ben để tối đa khoảng -20 dB, có lúc xuống tới -25 dB.",
+       "Âm thanh tổng: nhắm quanh -10 ở những chỗ to nhất, có thể chạm -5.",
+       "Tránh xa mức 0, vì tiếng sẽ bị vỡ và méo."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Hãy phát thử và nhìn cột đo âm lượng bên phải. Nếu chỉ một câu nói bị to, đừng hạ cả clip. Hãy dùng keyframe để hạ riêng đoạn đó."
+     },
+     {
+      "loai": "buoc",
+      "y": [
+       "Bấm biểu tượng keyframe ở cạnh dưới của clip âm thanh để mở đường âm lượng.",
+       "Bấm hình thoi để đặt một điểm ở chỗ âm lượng bình thường trước đoạn to.",
+       "Đặt một điểm nữa ở chỗ bình thường sau đoạn to.",
+       "Thêm hai điểm tại nơi đoạn to bắt đầu và kết thúc.",
+       "Kéo phần nằm giữa xuống cho đến khi sóng âm ngang với xung quanh."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Mục Audio ở góc trên bên phải còn có Dialogue Leveler, tự hạ chỗ to và nâng chỗ nhỏ. Ben thấy kết quả lúc được lúc không và kém chính xác hơn làm tay, nhưng bạn vẫn có thể bật thử."
+     },
+     {
+      "loai": "luu_y",
+      "chu": "Video dùng nhạc tải từ Epidemic Sound nhưng không nói đến chi phí hay bản quyền. Hãy kiểm tra giấy phép của bài nhạc trước khi đăng video."
+     }
+    ]
+   },
+   {
+    "h": "Thêm chữ và chuyển cảnh",
+    "giay": 505,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Mở thẻ Effects và chọn Titles. Rê chuột từ trái sang phải trên từng mẫu để xem chuyển động của chữ. Khi đã chọn được, kéo mẫu xuống timeline và đặt phía trên clip. Bấm vào mẫu để nhập nội dung, đổi phông, màu và cỡ chữ."
+     },
+     {
+      "loai": "p",
+      "chu": "Chuyển cảnh nằm ở mục Video Transitions, cũng trong thẻ Effects. Thả hiệu ứng vào đầu hoặc cuối clip, hay vào giữa hai clip liền nhau. Đây là phần tùy chọn. Cắt thẳng từ cảnh này sang cảnh khác vẫn ổn."
+     },
+     {
+      "loai": "p",
+      "chu": "Trang Fusion làm được hiệu ứng phức tạp hơn, nhưng video gốc không hướng dẫn. Khi mới bắt đầu, bộ hiệu ứng có sẵn trong trang Edit là lựa chọn Ben khuyên dùng."
+     }
+    ]
+   },
+   {
+    "h": "Chỉnh màu cơ bản",
+    "giay": 595,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Sang trang Color và chọn clip cần sửa. Trang này có rất nhiều công cụ, nhưng bạn chỉ cần vài thanh chỉnh ở khu vực bánh xe màu phía dưới."
+     },
+     {
+      "loai": "buoc",
+      "y": [
+       "Chỉnh Color Temperature nếu hình quá xanh hoặc quá cam, đến khi màu trông tự nhiên.",
+       "Giảm Contrast nếu sáng tối chênh nhau quá gắt.",
+       "Tăng Shadows để vùng tối rõ hơn.",
+       "Giảm Highlights để kìm vùng quá sáng, chẳng hạn cửa sổ.",
+       "Tăng Color Boost nếu muốn màu rực hơn."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Các hướng tăng giảm trên hợp với cảnh quay mẫu của Ben. Cảnh của bạn có thể cần làm ngược lại, nên hãy so hình trước và sau khi chỉnh."
+     },
+     {
+      "loai": "p",
+      "chu": "Để sửa nhiều clip một lượt, giữ Ctrl hoặc Command rồi chọn chúng. Chỉ nên làm vậy khi các clip thuộc cùng một cảnh quay. Cảnh khác nhau cần chỉnh riêng."
+     }
+    ]
+   },
+   {
+    "h": "Xuất video hoàn chỉnh",
+    "giay": 665,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Trước khi xuất, hãy đánh dấu điểm đầu và điểm cuối. Nhờ đó, các clip dự phòng còn nằm rải rác trên timeline sẽ không lọt vào file cuối."
+     },
+     {
+      "loai": "buoc",
+      "y": [
+       "Mở trang Deliver.",
+       "Đưa thanh phát đến đầu video và nhấn I.",
+       "Đưa thanh phát đến cuối video và nhấn O.",
+       "Chọn codec H.264.",
+       "Kiểm tra lại độ phân giải và tốc độ khung hình.",
+       "Đặt tên file và chọn nơi lưu.",
+       "Bấm Add to Render Queue, sau đó bấm Render All."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Video không nói đến thời gian xuất hay cấu hình máy cần có. Bạn nên xuất thử một đoạn ngắn để kiểm tra hình và tiếng trước khi xuất cả video dài."
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "h": "DaVinci Resolve có miễn phí thật không?",
+    "d": "Có bản miễn phí và bản trả phí. Theo Ben Claremont, vào năm 2024 bản miễn phí có khoảng 90% chức năng và dùng được cho cả công việc có trả tiền. Hãy xem điều kiện hiện tại trên trang của Blackmagic."
+   },
+   {
+    "h": "Người mới nên dùng trang Cut hay Edit?",
+    "d": "Với một video đơn giản, bạn có thể vào thẳng trang Edit. Tại đây bạn nhập được file, cắt clip, chỉnh tiếng, thêm chữ và chuyển cảnh."
+   },
+   {
+    "h": "Nhạc nền nên để bao nhiêu dB?",
+    "d": "Khi có người nói, Ben giữ nhạc ở mức tối đa khoảng -20 dB và có lúc giảm tới -25 dB. Hãy nghe lại để chắc rằng giọng nói vẫn rõ."
+   },
+   {
+    "h": "Làm sao xóa tiếng mà vẫn giữ hình?",
+    "d": "Tắt Linked Selection, bấm vào phần âm thanh của clip rồi nhấn Delete. Phần hình vẫn ở nguyên trên timeline."
+   }
+  ]
+ },
+ "en": {
+  "tieu_de": "How to Edit Your First Video in DaVinci Resolve for Free",
+  "slug": "edit-first-video-davinci-resolve-free",
+  "mo_ta": "Set up a project, cut clips, balance voice and music, add titles, fix color and export your first video with the free version of DaVinci Resolve.",
+  "tra_loi_ngan": "Create a project, set its resolution and frame rate, then drag your clips into the Edit page to cut them, balance the sound and add titles. Make basic fixes on the Color page and export an H.264 file from the Deliver page. The free version covers this whole workflow.",
+  "mo_bai": [
+   "DaVinci Resolve is packed with menus, but a simple video needs only three of its pages: Edit, Color and Deliver. This guide follows the order you will work in, from a blank project to a finished file.",
+   "It is based on a 2024 tutorial by Ben Claremont. The interface and the free feature set may have changed since, so check the current details on the Blackmagic website before you install."
+  ],
+  "muc": [
+   {
+    "h": "Create a project with the right settings",
+    "giay": 20,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Get the software from the Blackmagic website. Ben Claremont estimates that the free version has about 90% of what the paid one can do. The video doesn't say what falls in the other 10%, so if you depend on a particular feature, look it up first."
+     },
+     {
+      "loai": "buoc",
+      "y": [
+       "Open the program, start a new project and name it.",
+       "Choose the Edit page from the bar at the bottom.",
+       "Click the gear in the bottom right corner to open the project settings.",
+       "Set the resolution. For HD video, that is 1920 x 1080.",
+       "Set the frame rate. If you have no preference, use 30.",
+       "Find the proxy format setting. If it says ProRes 422, switch to H.264, because ProRes 422 is far heavier than previews require.",
+       "Click Save."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Ben works in 4K at 50 frames per second, but that is a personal preference. Let the footage you have guide your choice."
+     },
+     {
+      "loai": "bang",
+      "cot": [
+       "Page",
+       "What it does",
+       "Do beginners need it?"
+      ],
+      "hang": [
+       [
+        "Media",
+        "Imports footage",
+        "Optional, you can import in Edit"
+       ],
+       [
+        "Cut",
+        "Basic editing",
+        "Optional"
+       ],
+       [
+        "Edit",
+        "Cuts, sound, titles, transitions",
+        "Yes, this is your main page"
+       ],
+       [
+        "Fusion",
+        "Advanced visual effects",
+        "Not yet"
+       ],
+       [
+        "Color",
+        "Color correction",
+        "Yes, at a simple level"
+       ],
+       [
+        "Fairlight",
+        "In-depth audio work",
+        "Not yet"
+       ],
+       [
+        "Deliver",
+        "Exports the video",
+        "Yes"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Import clips and tidy your workspace",
+    "giay": 85,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "The Media Pool sits on the left of the Edit page and holds every file in your project. If it is hidden, click its button to open it. Drag in videos, photos, music or other audio from your computer. You can add more files at any stage of the edit."
+     },
+     {
+      "loai": "p",
+      "chu": "When you drop in a clip, Resolve may offer to switch the project to the footage's frame rate. Click Change so that the two match."
+     },
+     {
+      "loai": "p",
+      "chu": "Double click a clip to preview it, then drag the ones you want down to the timeline. The blue track is picture and the green track is sound. Leave a small gap at the start so there is room for an opening shot later."
+     },
+     {
+      "loai": "p",
+      "chu": "The space bar plays the timeline, and the plus and minus buttons zoom it. If your screen feels cramped, switch to a single preview window to give the timeline more room."
+     }
+    ]
+   },
+   {
+    "h": "Cut out mistakes and layer in b-roll",
+    "giay": 196,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "If someone talks in your video, turn on Linked Selection before you cut. Resolve then treats picture and sound as one piece, so a cut or a deletion affects both. With it off, a cut changes only the track you click."
+     },
+     {
+      "loai": "buoc",
+      "y": [
+       "Press B to pick up the blade tool.",
+       "Click at the beginning and end of the part you want gone.",
+       "Switch back to the arrow tool.",
+       "Select the unwanted piece and press Delete."
+      ]
+     },
+     {
+      "loai": "luu_y",
+      "chu": "Don't leave the blade active while you move around the timeline, because it is easy to slice a clip by accident. If that happens, undo it with Ctrl Z on Windows or Command Z on a Mac."
+     },
+     {
+      "loai": "p",
+      "chu": "You can also trim a clip by dragging either end with the arrow. A white outline shows how much of the original recording is left to use. Drag the join between two clips and both lengths change together."
+     },
+     {
+      "loai": "p",
+      "chu": "Put b-roll, your supporting shots, on a track above the main talking shot. The original stays underneath in case you change your mind. If the b-roll has background noise, turn Linked Selection off, select only its sound and delete it."
+     }
+    ]
+   },
+   {
+    "h": "Balance your voice and music",
+    "giay": 354,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Drag a music file into the Media Pool or straight onto the timeline. Each audio clip has a thin white line that sets its volume. Move it up for louder and down for quieter. To fade music in or out, drag the white marker at the start or end of the clip."
+     },
+     {
+      "loai": "ds",
+      "y": [
+       "Music under speech: Ben keeps it at about -20 dB at most, and sometimes as low as -25 dB.",
+       "Overall sound: aim for around -10 at the loudest moments, with -5 as the upper limit.",
+       "Stay well away from 0, where audio clips and distorts."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Play the video and watch the level meters on the right. If a single sentence is too loud, don't lower the whole clip. Use keyframes to bring down just that part."
+     },
+     {
+      "loai": "buoc",
+      "y": [
+       "Click the keyframe icon at the bottom of the audio clip to open its volume line.",
+       "Click the diamond to add a point where the level is normal, before the loud part.",
+       "Add another point where the level is normal again, after it.",
+       "Add two more points where the loud part begins and ends.",
+       "Drag the middle section down until its waveform matches the rest."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "The Audio panel at the top right also has a Dialogue Leveler, which lowers loud passages and lifts quiet ones for you. Ben finds it unreliable and less precise than manual work, but sees no harm in trying it."
+     },
+     {
+      "loai": "luu_y",
+      "chu": "The video uses a track from Epidemic Sound but says nothing about its cost or licensing. Check the license for any music before you publish."
+     }
+    ]
+   },
+   {
+    "h": "Add titles and transitions",
+    "giay": 505,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Open the Effects tab and choose Titles. Move your mouse across a style from left to right to preview its animation. Drag your pick to the timeline and place it above the clip. Click it to type your own words and change the font, color and size."
+     },
+     {
+      "loai": "p",
+      "chu": "Transitions are in the same tab, under Video Transitions. Drop one on the start or end of a clip, or on the join between two clips. They are optional. A straight cut from one shot to the next works fine."
+     },
+     {
+      "loai": "p",
+      "chu": "The Fusion page can build more complex effects, but the video doesn't teach it. Ben's advice for beginners is to stick with the effects built into the Edit page."
+     }
+    ]
+   },
+   {
+    "h": "Fix the color with a few sliders",
+    "giay": 595,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Go to the Color page and select a clip. There are many tools here, but a handful of controls around the color wheels at the bottom will do."
+     },
+     {
+      "loai": "buoc",
+      "y": [
+       "Adjust Color Temperature if the shot is too blue or too orange, until it looks natural.",
+       "Lower Contrast if the gap between light and dark is too harsh.",
+       "Raise Shadows to brighten dark areas.",
+       "Lower Highlights to tame bright spots such as a window.",
+       "Raise Color Boost if you want more vivid colors."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Those directions suited Ben's sample shot. Yours may need the opposite, so compare the picture before and after each change."
+     },
+     {
+      "loai": "p",
+      "chu": "To correct several clips together, hold Ctrl or Command while you select them. Do this only when they come from the same shot. Different shots need their own adjustments."
+     }
+    ]
+   },
+   {
+    "h": "Export the finished video",
+    "giay": 665,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Mark where your video starts and ends before you export. That keeps spare clips left elsewhere on the timeline out of the final file."
+     },
+     {
+      "loai": "buoc",
+      "y": [
+       "Open the Deliver page.",
+       "Move the playhead to the start of your video and press I.",
+       "Move it to the end and press O.",
+       "Choose the H.264 codec.",
+       "Check the resolution and frame rate again.",
+       "Name the file and choose where to save it.",
+       "Click Add to Render Queue, then Render All."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "The video doesn't mention export times or what kind of computer you need. Export a short section first and check its picture and sound before you commit to a long video."
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "h": "Is DaVinci Resolve really free?",
+    "d": "There is a free version and a paid one. Ben Claremont said in 2024 that the free version offers about 90% of the functionality and can be used for paid work. Check the current terms on the Blackmagic website."
+   },
+   {
+    "h": "Should a beginner use the Cut page or the Edit page?",
+    "d": "For a simple video, you can go straight to the Edit page. It lets you import files, cut clips, adjust sound, and add titles and transitions in one place."
+   },
+   {
+    "h": "How loud should background music be in a video?",
+    "d": "Under speech, Ben keeps music at around -20 dB at most and sometimes drops it to -25 dB. Listen back to make sure the voice is still clear."
+   },
+   {
+    "h": "How do I delete audio but keep the video in DaVinci Resolve?",
+    "d": "Turn off Linked Selection, click the audio part of the clip and press Delete. The picture stays on the timeline."
+   }
+  ]
+ }
+}
