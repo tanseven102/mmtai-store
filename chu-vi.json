@@ -29,5 +29,13 @@
  "ma_hien": "VI",
  "nn_muc": "<a href=\"./\" aria-current=\"true\" lang=\"vi\">Tiếng Việt</a><a href=\"en/\" hreflang=\"en\" lang=\"en\">English</a>",
  "link_rt": "/rieng-tu/",
- "chan_rt": "Riêng tư và điều khoản"
+ "chan_rt": "Riêng tư và điều khoản",
+ "h2_xem": "Xem làm trọn một video",
+ "xem_mo": "Quay màn hình War Map 3D, từ lúc tải app tới lúc có video. Bấm mốc nào, xem ngay đoạn đó.",
+ "xem_moc": "<li><button data-giay=\"0\"><time>0:00</time>Kênh mẫu The Battle Blueprint, 3,1 triệu view</button></li><li><button data-giay=\"89\"><time>1:29</time>Tải app và nhận KEY</button></li><li><button data-giay=\"217\"><time>3:37</time>Nối Claude hoặc ChatGPT</button></li><li><button data-giay=\"329\"><time>5:29</time>Gõ tiêu đề, ra video</button></li><li><button data-giay=\"383\"><time>6:23</time>Nhắn Claude một câu, ra video</button></li><li><button data-giay=\"523\"><time>8:43</time>Một đề tài, làm cho nhiều nước</button></li>",
+ "xem_nut": "Phát video hướng dẫn",
+ "xem_anh": "assets/video-huong-dan.jpg",
+ "xem_alt": "Ảnh bìa video hướng dẫn làm video bản đồ chiến tranh 3D",
+ "xem_nhan": "Nhận War Map 3D miễn phí",
+ "xem_dau": "Xem video hướng dẫn · 11:40"
 }
