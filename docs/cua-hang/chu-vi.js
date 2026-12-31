@@ -193,6 +193,7 @@ window.CHU={
   "xem": "Xem",
   "chi_tiet": "Xem chi tiết và mua ↗",
   "sap": "Sắp có",
+  "xem_hd": "Xem video hướng dẫn",
   "phut_moi": "phút mỗi video",
   "tiep": "Tiếp tục",
   "dung": "Tạm dừng",

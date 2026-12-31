@@ -57,11 +57,15 @@ if(xo)xo.onclick=()=>{const h=$(".hang",r);h.innerHTML=`<p>${T.tk_hoi}</p><butto
 if(f)f.onsubmit=e=>{e.preventDefault();if(f.may.value.toUpperCase().replace(/[^0-9A-F]/g,"").length!==16){chu(bao,LOI.may);return f.may.focus()}lam($("button",f),"/gan-may",{may:f.may.value})}});
 if(x.don.some(o=>o.status==="paid"&&o.ma_may&&!o.key)&&!$$(".cua input").some(i=>i.value))hen=setTimeout(async()=>{const y=await gui("/toi");if(!$$(".cua input").some(i=>i.value)&&!$(".hang p"))veTK(y,l)},5000)}
 async function chepKey(b,key){try{await navigator.clipboard.writeText(key)}catch{const t=document.createElement("textarea");t.value=key;hop.append(t);t.select();document.execCommand("copy");t.remove()}chu(b,T.da_chep);setTimeout(()=>chu(b,T.chep),2000)}
+/* video hướng dẫn của từng app: [mã YouTube, độ dài]. Chưa công khai thì ảnh bìa YouTube chỉ rộng 120px, nút không hiện */
+const HD={"war-map-3d":["RtJ1BaBc2fE","11:40"]};
+const congKhai=v=>new Promise(xong=>{const i=new Image();i.onload=()=>xong(i.naturalWidth>120);i.onerror=()=>xong(false);i.src=`https://i.ytimg.com/vi/${v}/mqdefault.jpg?`+Math.floor(Date.now()/3e5)});
+const khungYT=(v,giay,ten)=>{const f=document.createElement("iframe");f.src=`https://www.youtube-nocookie.com/embed/${v}?autoplay=1&rel=0&playsinline=1&start=${giay}`;f.title=ten;f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.referrerPolicy="strict-origin-when-cross-origin";return f};
 /* khung chi tiết */
 document.body.insertAdjacentHTML("beforeend",`<dialog id="hop"><button class="tat" aria-label="${T.dong}">×</button><div id="trong"></div></dialog>`);
 const hop=$("#hop");let hen=0,luot=0;
 async function mo(id){const a=APPS.find(x=>x.id===id);if(!a)return;await Promise.race([cauHinh,new Promise(r=>setTimeout(r,1500))]);clearTimeout(hen);luot++;
-$("#trong").innerHTML=`${vid(a,"controls")}<div class="than">${a.cho?`<span class="sap">${T.sap}</span>`:""}<h2>${a.ten}</h2><p class="vi">${a.vi} · ${a.phut} ${T.phut_moi}</p><p>${a.mo}</p><p class="vd">${T.vi_du}: “${a.de}”</p>
+$("#trong").innerHTML=`${vid(a,"controls")}<div class="than">${a.cho?`<span class="sap">${T.sap}</span>`:""}<h2>${a.ten}</h2><p class="vi">${a.vi} · ${a.phut} ${T.phut_moi}</p><p>${a.mo}</p>${HD[id]?`<button class="phim" id="hd" hidden><i aria-hidden="true"></i>${T.xem_hd} · ${HD[id][1]}</button>`:""}<p class="vd">${T.vi_du}: “${a.de}”</p>
 <div class="hinh">${[1,2,3].map(n=>`<img src="${GOC}assets/hinh/${a.id}-${n}.jpg" alt="${T.hinh_trong} ${a.ten}" loading="lazy">`).join("")}</div>
 <dl><dt>${T.lam_duoc}</dt><dd><ul>${li(a.co)}</ul></dd><dt>${T.khong_lam}</dt><dd>${a.khong}</dd><dt>${T.tieng_doc}</dt><dd>${a.tieng}</dd></dl>
 <p class="dt">${T.dang_nay}: <a href="https://www.youtube.com/${a.dt[2]?"watch?v="+a.dt[2]:"results?search_query="+encodeURIComponent(a.dt[0])}" target="_blank" rel="noopener"><b>${view(a.dt[1])}</b> ${T.tren_kenh} ${a.dt[0]}</a>. <small>${T.ghi}</small></p>
@@ -69,6 +73,7 @@ ${a.cho?`<div class="mua"><b>${T.chua_ban}</b><small>${T.chua_ban_vi}</small></d
 <ol class="cm"><li>${T.b1}</li><li>${T.b2}</li><li>${a.tang?T.b3_tang:T.b3}</li></ol>
 <div class="nm"><a class="nut" href="${TAI}">${T.tai}</a>${LIEN_HE?`<a class="nut nhat" href="${LIEN_HE}" target="_blank" rel="noopener">${T.zalo}</a>`:""}</div><div class="don" id="don"></div>`}</div>`;
 if(!hop.open)hop.showModal();hop.scrollTop=0;canh(hop);
+const hd=$("#hd");if(hd){congKhai(HD[id][0]).then(x=>{hd.hidden=!x});hd.onclick=()=>{$("#trong>video,#trong>iframe").replaceWith(khungYT(HD[id][0],0,T.xem_hd));hop.scrollTop=0}}
 if(!a.cho){const bm=kho.doc()[id];bm?theo(id,bm):cauHinh.then(()=>{if(hop.open&&$("#don"))mau(id)})}}
 const chu=(p,t)=>{p.textContent=t;return p};
 function mau(id){const d=$("#don"),a=APPS.find(x=>x.id===id),tang=a.tang;if(GOOGLE&&!khach)return dangNhap(d,tang?T.tang_ten:T.dn_de,()=>mau(id));d.innerHTML=`<h3>${tang?T.tang_ten:T.mua}</h3><form novalidate><label>${T.ma_may}<input name="may" placeholder="${T.ma_may_vd}" autocomplete="off" spellcheck="false" maxlength="40"></label>${GOOGLE?`<p class="phu2">${thoat(khach.nguoi.email)}</p>`:`<label>${T.lien_he}<input name="lien_he" autocomplete="email" maxlength="120"></label><p class="phu2">${T.lien_he_vi}</p>`}${tang?"":`<p class="phu2"><b>${T.khong_hoan}</b></p>`}<button class="nut">${tang?T.tang_nhan:T.tao_don}</button><p role="status" class="sai"></p></form>`;
@@ -97,7 +102,7 @@ if(y.key){const t=$("textarea",d),b=$(".nut",d);t.value=y.key;b.onclick=()=>chep
 const o=$(".doi",d);if(o)o.onclick=()=>{clearTimeout(hen);luot++;const k=kho.doc();delete k[id];kho.ghi(k);mau(id)}};
 if(x)ve2(x);x?hen=setTimeout(hoiLai,4000):hoiLai()}
 const dong=()=>{$$("video",hop).forEach(v=>v.pause());hop.close()};
-hop.addEventListener("close",()=>{clearTimeout(hen);luot++});
+hop.addEventListener("close",()=>{clearTimeout(hen);luot++;$$("iframe",hop).forEach(f=>{if(f.src.includes("youtube"))f.remove()})});
 const nutT=$("#tk");if(nutT)nutT.onclick=taiKhoan;
 document.addEventListener("click",e=>$$("details.nn[open]").forEach(n=>{if(!n.contains(e.target))n.open=false}));document.addEventListener("keydown",e=>{if(e.key==="Escape")$$("details.nn[open]").forEach(n=>{n.open=false;$("summary",n).focus()})});
 $(".tat").onclick=dong;hop.onclick=e=>{if(e.target===hop)dong()};

@@ -193,6 +193,7 @@ window.CHU={
   "xem": "View",
   "chi_tiet": "See details and buy ↗",
   "sap": "Coming soon",
+  "xem_hd": "Watch the tutorial",
   "phut_moi": "minutes per video",
   "tiep": "Resume",
   "dung": "Pause",

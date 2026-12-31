@@ -29,13 +29,5 @@
  "ma_hien": "EN",
  "nn_muc": "<a href=\"../\" hreflang=\"vi\" lang=\"vi\">Tiếng Việt</a><a href=\"./\" aria-current=\"true\" lang=\"en\">English</a>",
  "link_rt": "/en/privacy/",
- "chan_rt": "Privacy and terms",
- "h2_xem": "Watch one video get made",
- "xem_mo": "A screen recording of War Map 3D, from download to finished video. Spoken in Vietnamese. Pick a moment to jump to it.",
- "xem_moc": "<li><button data-giay=\"0\"><time>0:00</time>The model channel, The Battle Blueprint: 3.1M views</button></li><li><button data-giay=\"89\"><time>1:29</time>Download the app and get your KEY</button></li><li><button data-giay=\"217\"><time>3:37</time>Connect Claude or ChatGPT</button></li><li><button data-giay=\"329\"><time>5:29</time>Type a title, get a video</button></li><li><button data-giay=\"383\"><time>6:23</time>Send Claude one message, get a video</button></li><li><button data-giay=\"523\"><time>8:43</time>One topic, versions for several countries</button></li>",
- "xem_nut": "Play the tutorial",
- "xem_anh": "assets/tutorial-video.jpg",
- "xem_alt": "A scene from a 3D war map video made with the app",
- "xem_nhan": "Get War Map 3D free",
- "xem_dau": "Watch the tutorial · 11:40"
+ "chan_rt": "Privacy and terms"
 }
