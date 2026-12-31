@@ -1,0 +1,473 @@
+{
+ "id": "rhuYy9LP72M",
+ "nhom": "kiem-tien",
+ "luc": "2027-01-01T05:43:38+07:00",
+ "video": {
+  "tieu_de": "I Tried Shopify Dropshipping For 7 Days (Realistic Results)",
+  "kenh": "Mark Tilbury",
+  "kenh_url": "https://www.youtube.com/channel/UCxgAuX3XZROujMmGphN_scA",
+  "view": 5601855,
+  "giay": 1708,
+  "ngay": "2026-05-04"
+ },
+ "vi": {
+  "tieu_de": "Cách dựng và thử cửa hàng dropshipping Shopify bằng AI",
+  "slug": "cach-dung-cua-hang-dropshipping-shopify-bang-ai",
+  "mo_ta": "Chọn ngách, dựng cửa hàng Shopify bằng AI, đặt hàng mẫu, chạy quảng cáo nhỏ và tính đủ chi phí, qua thử nghiệm 7 ngày của Mark Tilbury.",
+  "tra_loi_ngan": "Bạn chọn một ngách, dùng công cụ AI để dựng cửa hàng Shopify, nhập sản phẩm qua AutoDS, đặt hàng mẫu để kiểm tra rồi chạy quảng cáo với ngân sách nhỏ. AI làm nhanh phần dựng trang và viết nội dung, nhưng bạn vẫn phải tự duyệt sản phẩm, quảng cáo và chi phí. Mark Tilbury làm theo cách này trong 7 ngày và không đạt mục tiêu 1.000 đô.",
+  "mo_bai": [
+   "Dropshipping là bán hàng mà không cần giữ kho. Khi có đơn, nhà cung cấp gửi hàng thẳng cho khách, còn bạn hưởng phần chênh lệch sau khi trừ chi phí.",
+   "Bài này dựa trên một video năm 2026 của Mark Tilbury, người tự đặt giới hạn 7 ngày và 250 đô để dựng cửa hàng đồ thú cưng bằng AI. Bạn sẽ thấy từng bước làm, chỗ nào AI làm sai và những khoản tiền dễ bị bỏ quên."
+  ],
+  "muc": [
+   {
+    "h": "1. Chọn ngách từ quảng cáo đang chạy",
+    "giay": 80,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Đừng bán đủ mọi thứ. Hãy chọn một nhóm sản phẩm hẹp để cửa hàng, thương hiệu và quảng cáo cùng nói với một kiểu khách. Cách tìm ý tưởng trong video là để Instagram tự đưa quảng cáo đến cho bạn."
+     },
+     {
+      "loai": "buoc",
+      "y": [
+       "Tạo một tài khoản Instagram mới, chưa có lịch sử xem.",
+       "Lướt Reels và tương tác với mọi quảng cáo dropshipping bạn gặp. Mark Tilbury làm việc này khoảng một tiếng.",
+       "Ghi lại tên từng sản phẩm, nhất là những món có nhiều tương tác.",
+       "Dán cả danh sách vào ChatGPT và nhờ nó chọn một ngách."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Với danh sách của Mark Tilbury, ChatGPT chọn đồ thú cưng. Bạn không cần chọn giống vậy, vì đó chỉ là kết quả tại thời điểm quay. Cũng nên nhớ rằng lượt tương tác cho thấy người ta quan tâm, chưa chứng minh họ sẽ mua ở cửa hàng của bạn."
+     }
+    ]
+   },
+   {
+    "h": "2. Dựng cửa hàng Shopify bằng AI",
+    "giay": 151,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Video dùng công cụ Build Your Store để tạo trang, sau đó nối với một tài khoản Shopify. Bạn nên dùng cùng một email cho cả hai để dễ quản lý."
+     },
+     {
+      "loai": "buoc",
+      "y": [
+       "Đăng ký Build Your Store và chọn ngách.",
+       "Chọn hai ảnh banner. Ưu tiên ảnh thoáng, đúng chủ đề và không có món hàng mà bạn không bán.",
+       "Tạo tài khoản Shopify rồi bỏ qua phần tùy chỉnh ban đầu.",
+       "Sao chép địa chỉ trang quản trị Shopify và dán vào Build Your Store để liên kết.",
+       "Chọn gói Shopify và nhập thông tin thanh toán.",
+       "Cài ứng dụng theo yêu cầu, chọn cửa hàng miễn phí và từ chối các lời mời nâng cấp.",
+       "Bấm tùy chỉnh cửa hàng để AI bắt đầu dựng."
+      ]
+     },
+     {
+      "loai": "luu_y",
+      "chu": "Trong video năm 2026, Shopify cho dùng thử 3 ngày, sau đó tính 1 đô mỗi tháng trong 3 tháng đầu. Ưu đãi này hay thay đổi, nên hãy xem giá hiện tại và ghi lại ngày hết ưu đãi trước khi nhập thẻ."
+     }
+    ]
+   },
+   {
+    "h": "3. Nhập sản phẩm và sửa lại nội dung",
+    "giay": 447,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "AutoDS lo việc nhập sản phẩm, đặt giá, tải ảnh và chuyển đơn cho nhà cung cấp. Mark Tilbury chọn gói Starter 500 và trả 99 xu cho 3 ngày đầu. Video không nói giá sau thời gian thử, vì vậy bạn cần tự kiểm tra trước khi đăng ký."
+     },
+     {
+      "loai": "p",
+      "chu": "Khi kết nối xong, cửa hàng đã có sẵn 10 sản phẩm. Để thêm món mới, bạn mở Marketplace, vào mục sản phẩm thịnh hành và lọc theo ngách. Trước khi nhập, hãy xem các số liệu sau:"
+     },
+     {
+      "loai": "ds",
+      "y": [
+       "Số lượng đã bán và biểu đồ bán hàng theo thời gian.",
+       "Giá bán và phần lãi dự kiến.",
+       "Đánh giá và tỷ lệ tương tác.",
+       "Những quốc gia đang mua nhiều nhất."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Bấm nhập vào bản nháp, đừng đưa thẳng lên cửa hàng. Nội dung của nhà cung cấp thường rất thô. Một tiêu đề trong video còn dính cụm New Year 2026 chẳng liên quan gì đến món hàng. Hãy dùng tính năng AI để viết lại tiêu đề và mô tả, chọn giọng chuyên nghiệp, rồi đọc lại trước khi lưu. Nếu có nhiều bản nháp, bạn có thể chọn tất cả và viết lại hàng loạt."
+     },
+     {
+      "loai": "p",
+      "chu": "Mark Tilbury tránh thức ăn cho thú cưng vì cho rằng hàng dễ hỏng sẽ gây nhiều rắc rối khi dropshipping. Bạn cũng nên xem kỹ phần đánh giá trên trang sản phẩm. Cửa hàng mới chưa có khách, nên hãy biết rõ các đánh giá đó đến từ đâu trước khi để chúng hiển thị."
+     }
+    ]
+   },
+   {
+    "h": "4. Đặt tên, tên miền và logo",
+    "giay": 807,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Khách quyết định có tin cửa hàng hay không rất nhanh, nên trang cần một cái tên và hình ảnh thống nhất. Bạn hãy nhờ ChatGPT gợi ý tên miền theo ngách, rồi kiểm tra xem tên nào còn trống. Tên đầu tiên Mark Tilbury muốn đã có người dùng, vì vậy ông chỉnh một gợi ý của AI thành Thriving Paws."
+     },
+     {
+      "loai": "buoc",
+      "y": [
+       "Đăng ký tên miền còn trống và kết nối với cửa hàng.",
+       "Nhờ ChatGPT viết một câu lệnh chi tiết mô tả logo cho tên đã chọn.",
+       "Dán câu lệnh vào Nano Banana để tạo ảnh.",
+       "Tải logo lên và chỉnh kích thước cho hợp với banner.",
+       "Tắt mật khẩu cửa hàng trong phần cài đặt để khách vào được.",
+       "Mở trang như một khách hàng, bấm thử các nút và đọc từng trang sản phẩm."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Tên miền trong video được cấp miễn phí, nhưng không có thông tin về phí gia hạn. Hãy kiểm tra khoản này trước khi gắn thương hiệu vào đó."
+     }
+    ]
+   },
+   {
+    "h": "5. Đặt hàng mẫu trước khi quảng cáo",
+    "giay": 1075,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Đây là bước AI không làm thay bạn được. Hãy đặt vài đơn mẫu qua AutoDS và so hàng thật với những gì trang web hứa. Hàng của Mark Tilbury đến sau khoảng 3 ngày, và ba món cho ba kết quả khác nhau:"
+     },
+     {
+      "loai": "ds",
+      "y": [
+       "Bóng đồ chơi tương tác: màu đẹp nhưng cảm giác rẻ tiền, hướng dẫn sơ sài. Ông không muốn bán.",
+       "Máy rửa chân chó: chắc tay, chạy êm, có hướng dẫn kèm hình. Ông chọn làm sản phẩm chủ lực.",
+       "Vòng cổ gắn AirTag: dễ đeo, dễ chỉnh, trông chắc chắn. Ông tin món này sẽ bán tốt."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Món đồ chơi tương tác ông xem trên AutoDS có số liệu bán tốt, nhưng quả bóng nhận về lại gây thất vọng. Vì vậy, đừng chọn hàng chỉ dựa vào biểu đồ. Món nào bạn không muốn giao cho khách thì gỡ khỏi cửa hàng."
+     }
+    ]
+   },
+   {
+    "h": "6. Tạo video và chạy quảng cáo nhỏ",
+    "giay": 1266,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Có ba cách đưa sản phẩm đến người mua. Bạn có thể tự quay video cho thấy sản phẩm giải quyết một vấn đề, không cần lộ mặt, nhưng có thể mất vài tuần mới có kết quả. Bạn có thể thuê người có ảnh hưởng, nhưng tìm được người phù hợp không dễ. Cách thứ ba là trả tiền quảng cáo."
+     },
+     {
+      "loai": "p",
+      "chu": "Mark Tilbury chọn quảng cáo trả tiền chỉ vì thiếu thời gian. Bình thường, ông đợi video có lượt xem tự nhiên rồi mới chi tiền. Người mới có ít vốn nên theo thứ tự đó."
+     },
+     {
+      "loai": "p",
+      "chu": "Để có video nhanh, ông dùng công cụ Create UGC, có bản dùng thử cho ba video đầu. Bạn dán liên kết sản phẩm, chọn kiểu video, chọn nhân vật AI rồi sửa kịch bản. Bước sửa rất cần thiết: cả ba kịch bản AI viết đều nói về khả năng chống nước và bỏ sót công dụng chính là chỗ gắn AirTag. Chiếc vòng trong video đầu tiên cũng không giống hẳn hàng thật, nên ông làm lại thêm một vài lần."
+     },
+     {
+      "loai": "luu_y",
+      "chu": "Loại video này được làm để trông như khách thật quay. Nhân vật AI chưa từng dùng sản phẩm, nên đừng trình bày lời của họ như trải nghiệm có thật. Hãy chỉ nói đúng tính năng, dùng hình đúng với hàng giao và xem quy định hiện hành của Meta về nội dung AI."
+     },
+     {
+      "loai": "p",
+      "chu": "Ông chạy hai quảng cáo Meta với ngân sách 20 đô mỗi ngày. Quảng cáo vòng cổ không ra đơn nào nên bị tắt. Bạn cũng nên định trước mức lỗ tối đa và dừng mẫu quảng cáo không hiệu quả."
+     }
+    ]
+   },
+   {
+    "h": "7. Tính lãi thật, không chỉ nhìn doanh thu",
+    "giay": 1562,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Đây là các con số Mark Tilbury công bố cho cửa hàng của mình. Chúng là kết quả của một lần thử, không phải mức bạn có thể trông đợi."
+     },
+     {
+      "loai": "bang",
+      "cot": [
+       "Khoản",
+       "Số tiền ông công bố"
+      ],
+      "hang": [
+       [
+        "Doanh thu",
+        "402,41 đô"
+       ],
+       [
+        "Tiền hàng và vận chuyển",
+        "169,85 đô"
+       ],
+       [
+        "Quảng cáo Meta trong 3 ngày",
+        "Khoảng 150 đô"
+       ],
+       [
+        "Shopify",
+        "1 đô"
+       ],
+       [
+        "Lãi còn lại",
+        "81,56 đô"
+       ]
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Có một điểm không khớp. Ông nói bán được 17 máy rửa chân với giá vốn 16,77 đô mỗi chiếc và một cây chổi giá vốn 18,92 đô. Cộng lại phải là 304,01 đô, không phải 169,85 đô. Con số ông đưa ra chỉ khớp với 9 máy. Nếu thật sự bán 17 máy theo giá vốn đó, cửa hàng đã lỗ khoảng 53 đô."
+     },
+     {
+      "loai": "p",
+      "chu": "Bảng tính cũng không nhắc đến tiền hàng mẫu, 99 xu dùng thử AutoDS hay chi phí công cụ sau khi hết thử. Video không bàn đến hoàn hàng, phí thanh toán hoặc thuế. Khi tự tính, bạn hãy đưa tất cả vào. Mark Tilbury cho rằng cửa hàng có thể lãi 1.000 đô mỗi tháng nếu được chăm thêm, nhưng đó là phỏng đoán, chưa được kiểm chứng."
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "h": "Cần bao nhiêu vốn để thử dropshipping với Shopify?",
+    "d": "Mark Tilbury đặt giới hạn 250 đô và dành phần lớn cho quảng cáo, chi khoảng 150 đô trong 3 ngày. Bạn cần tính thêm hàng mẫu và phí công cụ sau thời gian dùng thử."
+   },
+   {
+    "h": "AI có tự vận hành cửa hàng dropshipping được không?",
+    "d": "Không hoàn toàn. AI dựng trang, viết mô tả và tạo video nhanh, nhưng trong thử nghiệm này nó viết sai trọng tâm quảng cáo và tạo hình sản phẩm chưa đúng. Bạn vẫn phải kiểm tra hàng mẫu, nội dung và chi phí."
+   },
+   {
+    "h": "Người mới có nên chạy quảng cáo ngay không?",
+    "d": "Mark Tilbury khuyên không nên nếu bạn sợ mất tiền. Cách ông thường làm là đăng video trước, xem video nào có lượt xem tự nhiên rồi mới chi tiền cho video đó."
+   },
+   {
+    "h": "Dropshipping bằng AI có lãi sau 7 ngày không?",
+    "d": "Mark Tilbury báo lãi 81,56 đô, thấp hơn nhiều so với mục tiêu 1.000 đô. Con số này chưa tính một số chi phí, và phần giá vốn ông nêu cũng không khớp nhau."
+   }
+  ]
+ },
+ "en": {
+  "tieu_de": "How to Set Up and Test a Shopify Dropshipping Store With AI",
+  "slug": "set-up-test-shopify-dropshipping-store-ai",
+  "mo_ta": "Pick a niche, build a Shopify store with AI, check samples, run small ads and count every cost, using Mark Tilbury's 7-day test as the example.",
+  "tra_loi_ngan": "Choose one niche, let an AI builder create the Shopify store, import products through AutoDS, order samples, then test a few ads on a small budget. AI speeds up the setup and the writing, but you still have to check the products, the ads and the costs yourself. Mark Tilbury tried this for 7 days and missed his $1,000 target.",
+  "mo_bai": [
+   "Dropshipping means selling products you never stock. When an order comes in, the supplier ships it straight to the customer, and you keep whatever is left after costs.",
+   "This guide is based on a 2026 video in which Mark Tilbury gave himself 7 days and $250 to launch a pet store with AI. It covers each step, the places where AI got things wrong, and the costs that are easy to miss."
+  ],
+  "muc": [
+   {
+    "h": "1. Find a niche from ads that are already running",
+    "giay": 80,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Don't try to sell everything. A narrow product group lets your store, brand and ads all speak to the same kind of buyer. The video's research method is to get Instagram to show you what other sellers are promoting."
+     },
+     {
+      "loai": "buoc",
+      "y": [
+       "Open a new Instagram account with no viewing history.",
+       "Scroll Reels and engage with each dropshipping ad that appears. Mark Tilbury spent about an hour on this.",
+       "Write down every product, especially those with a lot of engagement.",
+       "Paste the list into ChatGPT and ask it to choose one niche."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "ChatGPT picked pets from Tilbury's list. You don't have to copy that choice, since it only reflects what he saw at the time. Remember too that engagement shows interest. It doesn't prove people will buy from you."
+     }
+    ]
+   },
+   {
+    "h": "2. Build the Shopify store with AI",
+    "giay": 151,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "The video uses a tool called Build Your Store to generate the site, then links it to a Shopify account. Use the same email for both so they are easier to manage."
+     },
+     {
+      "loai": "buoc",
+      "y": [
+       "Sign up for Build Your Store and select your niche.",
+       "Choose two banner images. Look for clean pictures that fit the topic and don't show items you won't stock.",
+       "Create a Shopify account and skip the setup questions.",
+       "Copy your Shopify admin URL and paste it into Build Your Store to link the two.",
+       "Pick a Shopify plan and add your payment details.",
+       "Install the requested app, choose the free store and decline the upgrade offers.",
+       "Click the option to customize the store so the AI can start building."
+      ]
+     },
+     {
+      "loai": "luu_y",
+      "chu": "In the 2026 video, Shopify offered 3 free days, then $1 a month for 3 months. That deal changes often. Check the current price and note when the discount ends before you enter a card."
+     }
+    ]
+   },
+   {
+    "h": "3. Import products and fix the listings",
+    "giay": 447,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "AutoDS imports products, sets prices, uploads photos and passes orders to suppliers. Tilbury picked the Starter 500 plan and paid 99 cents for the first 3 days. He doesn't say what it costs after that, so look it up before you subscribe."
+     },
+     {
+      "loai": "p",
+      "chu": "His store came with 10 products already loaded. To add more, open the marketplace, go to trending products and filter by your niche. Check these details before importing anything:"
+     },
+     {
+      "loai": "ds",
+      "y": [
+       "Units sold and the sales chart over time.",
+       "Selling price and expected profit.",
+       "Reviews and interaction rate.",
+       "The countries where it sells most."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Import each item as a draft first, because supplier text is often poor. One title in the video mentioned New Year 2026, which had nothing to do with the product. Use the AI option to rewrite the title and description in a professional tone, then read the result before you publish. If you have a pile of drafts, select them all and rewrite them in bulk."
+     },
+     {
+      "loai": "p",
+      "chu": "Tilbury avoided pet food because he expected perishable goods to cause trouble. Look closely at the reviews on your product pages as well. A new store has no customers yet, so know where those reviews came from before you display them."
+     }
+    ]
+   },
+   {
+    "h": "4. Add a name, a domain and a logo",
+    "giay": 807,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Shoppers judge a store quickly, so give yours a consistent name and look. Ask ChatGPT for domain ideas in your niche and see which are free. Tilbury's first choice was taken, so he adapted one of the AI suggestions into Thriving Paws."
+     },
+     {
+      "loai": "buoc",
+      "y": [
+       "Register an available domain and connect it to the store.",
+       "Ask ChatGPT to write a detailed image prompt for a logo using that name.",
+       "Paste the prompt into Nano Banana to generate the logo.",
+       "Upload it and adjust the size to suit the banner.",
+       "Turn off the store password in the settings so visitors can get in.",
+       "Browse the site as a customer would. Try the buttons and read every product page."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "The domain in the video was free to claim, but renewal fees aren't mentioned. Check them before you build a brand on the name."
+     }
+    ]
+   },
+   {
+    "h": "5. Order samples before you advertise",
+    "giay": 1075,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "AI can't do this step for you. Place a few sample orders through AutoDS and compare the real items with what your site promises. Tilbury's arrived in about 3 days, and the results were mixed:"
+     },
+     {
+      "loai": "ds",
+      "y": [
+       "Interactive toy ball: good color, but it felt cheap and the instructions were thin. He didn't want to sell it.",
+       "Dog paw cleaner: solid, quiet and supplied with illustrated instructions. It became his main product.",
+       "AirTag dog collar: easy to clip on and adjust, and it looked well made. He expected it to sell well."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "The interactive toy he opened on AutoDS had strong sales data, yet the ball was a letdown in person. Don't choose stock from a chart alone. If you wouldn't be happy sending an item to a customer, remove it."
+     }
+    ]
+   },
+   {
+    "h": "6. Make the videos and test small ads",
+    "giay": 1266,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "There are three ways to reach buyers. You can film your own clips showing the product solving a problem, without appearing on camera, though it may take weeks to get traction. You can pay an influencer, if you can find a suitable one. Or you can buy ads."
+     },
+     {
+      "loai": "p",
+      "chu": "Tilbury bought ads only because he was short on time. He normally waits until a video gets organic views before spending on it. That order makes more sense for a beginner with little money to lose."
+     },
+     {
+      "loai": "p",
+      "chu": "For quick footage he used Create UGC, which had a free trial covering three videos. You paste a product link, choose a video style, pick an AI avatar and edit the script. Don't skip the editing. All three AI scripts focused on water resistance and missed the collar's main purpose, holding an AirTag. The collar in the first video didn't fully match the real one either, so he repeated the process a couple more times."
+     },
+     {
+      "loai": "luu_y",
+      "chu": "These videos are designed to look like real customer footage. An AI avatar has never used your product, so don't present its lines as a genuine experience. Stick to accurate features, show the item buyers will receive, and check Meta's current rules on AI content."
+     },
+     {
+      "loai": "p",
+      "chu": "He ran two Meta ads with a $20 daily budget. The collar ad produced no sales, so he switched it off. Set your maximum loss in advance and stop any ad that isn't working."
+     }
+    ]
+   },
+   {
+    "h": "7. Work out the real profit, not just the revenue",
+    "giay": 1562,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "These are the figures Tilbury reported for his own store. They come from a single test and are not a forecast of what you would make."
+     },
+     {
+      "loai": "bang",
+      "cot": [
+       "Item",
+       "Amount he reported"
+      ],
+      "hang": [
+       [
+        "Revenue",
+        "$402.41"
+       ],
+       [
+        "Products and shipping",
+        "$169.85"
+       ],
+       [
+        "Meta ads over 3 days",
+        "About $150"
+       ],
+       [
+        "Shopify",
+        "$1"
+       ],
+       [
+        "Profit left",
+        "$81.56"
+       ]
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "The numbers don't fully add up. He says he sold 17 paw cleaners that cost him $16.77 each, plus one broom at $18.92. That comes to $304.01, not $169.85. His total only fits 9 paw cleaners. If he did sell 17 at that cost, the store lost about $53."
+     },
+     {
+      "loai": "p",
+      "chu": "His sum also leaves out the samples, the 99-cent AutoDS trial and any tool fees once trials end. Returns, payment fees and tax aren't discussed. Include all of them in your own calculation. Tilbury believes the store could reach $1,000 a month in profit with more work, but that is a guess he didn't test."
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "h": "How much money do you need to try Shopify dropshipping?",
+    "d": "Mark Tilbury set a $250 limit and kept most of it for ads, spending around $150 on them in 3 days. Allow extra for samples and for tool fees after the trials end."
+   },
+   {
+    "h": "Can AI run a dropshipping store for you?",
+    "d": "Not entirely. It can build pages, write descriptions and make videos quickly, but in this test it missed a product's main selling point and showed the item inaccurately. You still need to check samples, content and costs."
+   },
+   {
+    "h": "Should beginners start with paid ads?",
+    "d": "Tilbury advises against it if you don't want to waste money. He usually posts videos first, sees which ones get organic views, and only then puts a budget behind them."
+   },
+   {
+    "h": "Is AI dropshipping profitable after 7 days?",
+    "d": "Tilbury reported $81.56 in profit, far below his $1,000 goal. That figure leaves out some costs, and the product costs he gave don't match each other."
+   }
+  ]
+ }
+}
