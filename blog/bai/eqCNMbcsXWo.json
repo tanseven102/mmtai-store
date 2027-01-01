@@ -1,0 +1,473 @@
+{
+ "id": "eqCNMbcsXWo",
+ "nhom": "kiem-tien",
+ "luc": "2027-01-02T05:46:37+07:00",
+ "video": {
+  "tieu_de": "How to Turn $100 into $1,000 Flipping Boat Motors! (Best Side Hustle Ever)",
+  "kenh": "BOAT BUSTERS",
+  "kenh_url": "https://www.youtube.com/channel/UCACdv3gFcOVkmYxWu77aeWA",
+  "view": 4240735,
+  "giay": 1712,
+  "ngay": "2025-08-17"
+ },
+ "vi": {
+  "tieu_de": "Cách mua, kiểm tra, sửa và bán lại động cơ thuyền cũ",
+  "slug": "cach-mua-sua-ban-dong-co-thuyen-cu",
+  "mo_ta": "Hướng dẫn mua động cơ thuyền cũ giá rẻ, đo nén, thử tia lửa, kiểm tra xăng, sửa lỗi thường gặp và bán lại trung thực trên Facebook Marketplace.",
+  "tra_loi_ngan": "Bạn tìm động cơ gắn ngoài giá rẻ trên Facebook Marketplace, rồi kiểm tra lần lượt độ nén, tia lửa và đường xăng. Sau đó bạn sửa đúng chỗ hỏng, cho máy chạy thử và đăng bán kèm mô tả trung thực về tình trạng máy. Giá mua phải đủ thấp để bạn vẫn có thể lấy lại vốn nếu máy hỏng nặng hơn dự kiến.",
+  "mo_bai": [
+   "Năm 2025, kênh Boat Busters thử bắt đầu với 100 đô la và dùng số tiền đó để mua, sửa rồi bán lại động cơ thuyền gắn ngoài. Chủ kênh nói mình đạt hơn 1.000 đô la sau một hoặc hai tuần, qua bốn chiếc máy. Đây là kết quả của một người đã có tay nghề và sẵn dụng cụ, không phải mức bạn nên trông đợi.",
+   "Phần đáng học là quy trình: kiểm tra gì trước, tìm lỗi theo thứ tự nào và bán ra sao khi máy không hoàn hảo."
+  ],
+  "muc": [
+   {
+    "h": "Xem trước bốn thương vụ và các khoản chi bị bỏ qua",
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Bảng dưới đây ghi lại số liệu chủ kênh Boat Busters nói trong video năm 2025. Giá tính bằng đô la Mỹ và có thể đã thay đổi, nên bạn hãy xem giá hiện tại ở khu vực mình."
+     },
+     {
+      "loai": "bang",
+      "cot": [
+       "Động cơ",
+       "Giá mua",
+       "Vấn đề chính",
+       "Giá bán"
+      ],
+      "hang": [
+       [
+        "Clinton 5,5 mã lực",
+        "50 đô la",
+        "Bộ chế hòa khí bẩn, ống xăng cũ",
+        "200 đô la"
+       ],
+       [
+        "Mercury 25",
+        "150 đô la",
+        "Sai kim xăng, đánh lửa trễ",
+        "Không nói rõ"
+       ],
+       [
+        "Mercury 3.5 bốn thì",
+        "250 đô la",
+        "Hỏng bộ chế hòa khí và chi tiết bướm ga",
+        "500 đô la"
+       ],
+       [
+        "Mercury 50 mã lực",
+        "Khoảng 100 đô la",
+        "Một xi lanh nén thấp",
+        "400 đô la"
+       ]
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Chênh lệch giữa giá mua và giá bán chưa phải là lãi. Chủ kênh tính khoảng 5 đô la tiền dung dịch vệ sinh cho hai máy đầu, nhưng không nói giá của bộ phụ tùng chế hòa khí, cánh bơm nước, dầu hộp số, chi tiết bướm ga hay bộ chế hòa khí mới. Ống xăng cho chiếc Clinton thì được cửa hàng tặng."
+     },
+     {
+      "loai": "luu_y",
+      "chu": "Thử thách cho phép dùng dụng cụ có sẵn. Nếu bắt đầu từ con số không, bạn phải cộng thêm tiền đồng hồ đo nén, đèn cân lửa, giá đỡ máy và cẩu nâng cho máy lớn. Video không đưa ra tổng chi phí này."
+     }
+    ]
+   },
+   {
+    "h": "Tìm máy rẻ và giữ giá mua an toàn",
+    "giay": 21,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Chủ kênh tìm máy trên Facebook Marketplace và có trả giá. Chiếc Clinton được rao 75 đô la nhưng mua được với giá 50 đô la. Chiếc Mercury 3.5 lại đến từ chính người khách vừa mua máy trước: họ mang theo một máy không nổ được, hai bên thương lượng từ 200 lên 250 đô la."
+     },
+     {
+      "loai": "p",
+      "chu": "Nguyên tắc quan trọng nhất là chỉ mua ở mức giá mà bạn còn cơ hội thu lại vốn, kể cả khi máy có lỗi lớn. Trước khi trả giá, hãy tự hỏi máy này bán được bao nhiêu nếu bạn không sửa được."
+     },
+     {
+      "loai": "p",
+      "chu": "Người mới nên bắt đầu với máy nhỏ. Máy một xi lanh chỉ có một bugi, ít thứ phải kiểm tra hơn. Chiếc 50 mã lực cần cả cẩu nâng, và chính chủ kênh cũng đùa rằng cách mình nhấc nó lên không đúng quy tắc an toàn lao động. Bạn đừng làm theo phần đó."
+     }
+    ]
+   },
+   {
+    "h": "Kiểm tra ba yếu tố cơ bản trước khi sửa",
+    "giay": 43,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Một động cơ cần độ nén, tia lửa và nhiên liệu. Kiểm tra theo thứ tự cố định giúp bạn không thay phụ tùng theo kiểu đoán mò. Nếu người bán đồng ý, hãy làm ngay tại chỗ, vì chiếc máy lỗi nặng nhất trong video được mua mà không xem hay thử trước."
+     },
+     {
+      "loai": "buoc",
+      "y": [
+       "Kéo thử dây khởi động để biết cơ cấu có hoạt động không. Với máy đề điện, nối bộ dây rồi vặn chìa khóa.",
+       "Đo độ nén từng xi lanh và ghi lại con số.",
+       "Thử tia lửa ở bugi. Đứng ở chỗ tối sẽ dễ nhìn hơn.",
+       "Xem bên trong bình xăng và lọc xăng có cặn bẩn không.",
+       "Cấp xăng sạch, kiểm tra xăng có chảy và có rò rỉ không. Máy hai thì cần xăng pha dầu hai thì.",
+       "Đặt phần chân máy vào thùng nước đủ sâu để ngập cửa hút, rồi nổ máy và xem nước làm mát có phun ra không."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Về độ nén, chủ kênh chấp nhận 79 PSI ở chiếc Clinton hai thì đời cũ. Chiếc Mercury 25 đo được 111 và 113 PSI. Với chiếc 3.5 bốn thì, chủ kênh muốn ít nhất 100 PSI và đo được 108. Đây là đánh giá cho từng máy, không phải chuẩn chung."
+     },
+     {
+      "loai": "p",
+      "chu": "Với máy nhiều xi lanh, hãy so các số với nhau. Chiếc Mercury 50 có hai xi lanh quanh mức 110 PSI, còn xi lanh số một chỉ đạt 70. Độ lệch đó là dấu hiệu xấu."
+     }
+    ]
+   },
+   {
+    "h": "Xử lý lỗi bộ chế hòa khí và đường xăng",
+    "giay": 543,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Ba trong bốn máy gặp vấn đề ở bộ chế hòa khí. Dấu hiệu khá khác nhau: chiếc Clinton chạy được nhưng hụt hơi rồi tắt khi lên ga cao, chiếc Mercury 25 chỉ nổ vài tiếng, còn bugi của chiếc 3.5 thì khô hoàn toàn vì không có xăng vào."
+     },
+     {
+      "loai": "buoc",
+      "y": [
+       "Lần theo đường xăng từ bình, qua van khóa và bơm xăng, đến ống cuối nối vào bộ chế hòa khí.",
+       "Nếu xăng đến nơi mà không vào được, tháo bộ chế hòa khí ra.",
+       "Xịt dung dịch vệ sinh qua các giclơ và đường dẫn, rồi soi xem lỗ đã thông chưa.",
+       "Kiểm tra kim xăng. Khi tháo phao, kim phải tự rơi xuống chứ không kẹt lại.",
+       "So kim và các chi tiết khác với sơ đồ phụ tùng của đúng đời máy.",
+       "Kiểm tra bướm gió đóng kín và bướm ga chuyển động khi bạn vặn ga.",
+       "Lắp lại, cấp xăng, tìm chỗ rò rồi mới nổ máy."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Bước so sơ đồ rất đáng làm. Trên chiếc Mercury 25, người chủ trước có vẻ đã lắp nhầm loại kim, nên vệ sinh xong vẫn kẹt. Trên chiếc 3.5, một mẩu nhựa gãy khiến tay ga không mở được bướm ga."
+     },
+     {
+      "loai": "p",
+      "chu": "Đôi khi thay mới hợp lý hơn sửa. Chủ kênh không tìm được bộ phụ tùng cho chiếc 3.5, trong khi bộ chế hòa khí nguyên cụm lại rẻ, nên đã thay cả cụm. Hãy tra giá cả hai phương án trước khi đặt hàng."
+     }
+    ]
+   },
+   {
+    "h": "Kiểm tra thời điểm đánh lửa khi máy vẫn không nổ",
+    "giay": 691,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Nếu độ nén, tia lửa và bộ chế hòa khí đều ổn mà máy vẫn im, hãy nghi ngờ thời điểm đánh lửa. Bugi có lửa nhưng lửa đến sai lúc thì máy vẫn không chạy."
+     },
+     {
+      "loai": "buoc",
+      "y": [
+       "Tháo bộ khởi động kéo và bánh đà, kiểm tra then bán nguyệt giữ bánh đà đúng vị trí. Then có thể gãy hoặc cong.",
+       "Đánh dấu điểm chết trên lên bánh đà bằng bút lông.",
+       "Cố định đèn cân lửa ở nơi tối, đặt điện thoại hoặc máy quay hướng vào vạch mốc.",
+       "Kéo máy, xem lại video để biết đèn chớp khi vạch nằm ở đâu.",
+       "Chỉnh cần điều khiển đánh lửa rồi đo lại."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Trên chiếc Mercury 25, tia lửa đến trễ khoảng 8 đến 10 độ sau điểm chết trên. Chủ kênh chỉnh về khoảng 2 độ trước điểm đó và máy nổ được. Thông số này thuộc về chiếc máy trong video, nên bạn hãy tra tài liệu của đúng đời máy mình."
+     },
+     {
+      "loai": "luu_y",
+      "chu": "Đây là phần khó nhất với người mới. Chủ kênh thừa nhận một người khó tự cân lửa cho máy giật tay, và video không hướng dẫn chi tiết cách tháo bánh đà hay chỉnh cần. Nếu chưa từng làm, hãy nhờ thợ."
+     }
+    ]
+   },
+   {
+    "h": "Đăng bán và nói rõ tình trạng máy",
+    "giay": 334,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Hãy rửa sạch máy, chụp ảnh và đăng lên Marketplace khi máy đã chạy ổn. Chiếc Clinton được rao 250 đô la kèm ghi chú có thể thương lượng, và bán được 200 đô la vào hôm sau. Bạn nên chừa một khoảng để người mua trả giá."
+     },
+     {
+      "loai": "p",
+      "chu": "Khi khách đến, hãy cho họ xem máy nổ và kể rõ đã làm những gì. Với chiếc Mercury 25, chủ kênh nêu việc chỉnh đánh lửa, thay cánh bơm nước, thay dầu hộp số và làm lại bộ chế hòa khí."
+     },
+     {
+      "loai": "p",
+      "chu": "Việc chưa làm cũng phải nói. Chiếc Clinton không được bảo dưỡng hộp số vì thiếu loại mỡ chuyên dụng, nên được bán nguyên trạng. Cách này ổn nếu bạn nói thẳng rằng mình không biết lần bảo dưỡng gần nhất là khi nào."
+     },
+     {
+      "loai": "p",
+      "chu": "Nếu tin nhắn đến dồn dập ngay sau khi đăng, có thể bạn đã để giá hơi thấp. Hãy ghi nhớ cho lần sau."
+     }
+    ]
+   },
+   {
+    "h": "Làm gì khi mua phải máy hỏng nặng",
+    "giay": 1620,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Chiếc Mercury 50 cho thấy vì sao giá mua quan trọng. Sau khi phát hiện một xi lanh nén yếu, bạn có hai hướng đi."
+     },
+     {
+      "loai": "ds",
+      "y": [
+       "Bán nguyên chiếc và công khai lỗi. Chủ kênh rao 450 đô la, nói rõ về xi lanh số một và bán được 400 đô la.",
+       "Rã máy bán từng phần trên eBay. Chủ kênh ước tính riêng hộp số và bộ nâng hạ điện có thể được từ 1.000 đô la trở lên, nhưng không thực hiện nên con số này chưa được kiểm chứng."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Rã máy tốn thời gian và chiếm chỗ trong nhà. Nếu cần quay vốn nhanh, bán nguyên chiếc đơn giản hơn. Dù chọn cách nào, đừng giấu kết quả đo nén."
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "h": "Không biết sửa máy có mua đi bán lại động cơ thuyền được không?",
+    "d": "Chủ kênh Boat Busters cho rằng được, miễn là bạn mua đúng giá, và lấy chiếc Mercury 50 bán nguyên trạng làm ví dụ. Tuy vậy, hai trong bốn máy cần chẩn đoán khá kỹ, nên thiếu kỹ năng sửa sẽ làm bạn có ít lựa chọn hơn."
+   },
+   {
+    "h": "Động cơ thuyền cũ nén bao nhiêu PSI là tốt?",
+    "d": "Không có một con số chung trong video. Chủ kênh chấp nhận 79 PSI ở máy hai thì cũ và muốn ít nhất 100 PSI ở máy 3.5 bốn thì. Với máy nhiều xi lanh, các số nên gần bằng nhau."
+   },
+   {
+    "h": "Vì sao động cơ có tia lửa mà vẫn không nổ?",
+    "d": "Có thể xăng không vào được xi lanh, hoặc tia lửa đến sai thời điểm. Hãy lần theo đường xăng, kiểm tra kim trong bộ chế hòa khí, rồi mới kiểm tra then bánh đà và cân lửa."
+   },
+   {
+    "h": "Cần bao nhiêu vốn để bắt đầu?",
+    "d": "Boat Busters bắt đầu với 100 đô la năm 2025, nhưng đã có sẵn dụng cụ. Bạn cần tính thêm tiền dụng cụ, phụ tùng và kiểm tra giá máy hiện tại ở nơi mình sống."
+   }
+  ]
+ },
+ "en": {
+  "tieu_de": "How to Flip Used Outboard Motors: Buy, Test, Fix and Sell",
+  "slug": "how-to-flip-used-outboard-motors",
+  "mo_ta": "Learn how to buy a cheap used outboard motor, test compression, spark and fuel, fix common faults, and sell it honestly on Facebook Marketplace.",
+  "tra_loi_ngan": "Find a cheap outboard on Facebook Marketplace, then check compression, spark and fuel flow in that order. Repair what the tests point to, prove the motor runs, and list it with an honest description of its condition. Pay little enough that you could still recover your money if the motor turns out worse than expected.",
+  "mo_bai": [
+   "In 2025, the channel Boat Busters started with $100 and used it to buy, repair and resell outboard motors. The creator says they passed $1,000 in a week or two, across four motors. That is one experienced person's result, using tools they already owned. It is not a figure to plan around.",
+   "The useful part is the process: what to test first, how to trace a fault, and how to sell a motor that is not perfect."
+  ],
+  "muc": [
+   {
+    "h": "See the four deals and the costs left out",
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "These are the figures the Boat Busters creator gives in the 2025 video. Prices are in US dollars and may have moved since, so check current listings in your own area."
+     },
+     {
+      "loai": "bang",
+      "cot": [
+       "Motor",
+       "Bought for",
+       "Main problem",
+       "Sold for"
+      ],
+      "hang": [
+       [
+        "Clinton 5.5 hp",
+        "$50",
+        "Dirty carburetor, old fuel lines",
+        "$200"
+       ],
+       [
+        "Mercury 25",
+        "$150",
+        "Wrong carburetor needle, late timing",
+        "Not stated"
+       ],
+       [
+        "Mercury 3.5 four-stroke",
+        "$250",
+        "Faulty carburetor and throttle part",
+        "$500"
+       ],
+       [
+        "Mercury 50 hp",
+        "About $100",
+        "Low compression in one cylinder",
+        "$400"
+       ]
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "The gap between the two prices is not profit. The creator counts about $5 of carb cleaner for the first two motors, but never gives a price for the carburetor parts, water pump impeller, gear oil, throttle piece or replacement carburetor. The fuel line for the Clinton was a gift from the store."
+     },
+     {
+      "loai": "luu_y",
+      "chu": "The challenge allowed tools the creator already owned. If you are starting from nothing, add a compression gauge, a timing light, a motor stand and, for big motors, a hoist. The video does not total these up."
+     }
+    ]
+   },
+   {
+    "h": "Find a cheap motor and protect your buy price",
+    "giay": 21,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "The creator shops on Facebook Marketplace and negotiates. The Clinton was listed at $75 and bought for $50. The Mercury 3.5 came from the people who had just bought the previous motor. They brought along one they could not start, and the two sides moved from an opening offer of $200 to $250."
+     },
+     {
+      "loai": "p",
+      "chu": "The most important rule is to buy only at a price that leaves you a way to get your money back, even if there is a serious fault. Before you make an offer, ask what the motor would sell for if you could not fix it."
+     },
+     {
+      "loai": "p",
+      "chu": "Start small. A single-cylinder motor has one spark plug and fewer things to test. The 50 hp Mercury needed a shop crane, and the creator jokes about breaking workplace safety rules while lifting it. Do not copy that part."
+     }
+    ]
+   },
+   {
+    "h": "Run three basic tests before you repair anything",
+    "giay": 43,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "A motor needs compression, spark and fuel. Testing in a fixed order stops you from buying parts on a guess. If the seller agrees, test before you pay. The motor with the worst fault in the video was bought without being seen or tested."
+     },
+     {
+      "loai": "buoc",
+      "y": [
+       "Pull the starter cord to see whether the mechanism works. On an electric start motor, connect the harness and turn the key.",
+       "Measure compression on every cylinder and write the numbers down.",
+       "Check for spark at the plug. It is easier to see away from bright light.",
+       "Look for dirt inside the fuel tank and the fuel filter.",
+       "Supply clean fuel, then check that it flows and does not leak. A two-stroke needs fuel mixed with two-stroke oil.",
+       "Stand the lower unit in a tank deep enough to cover the water intake, then start the motor and confirm that it pumps out cooling water."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "On compression, the creator was happy with 79 PSI on the old two-stroke Clinton. The Mercury 25 showed 111 and 113 PSI. For the 3.5 four-stroke they wanted 100 or more and read 108. These are judgments about individual motors, not a universal standard."
+     },
+     {
+      "loai": "p",
+      "chu": "On a motor with several cylinders, compare the readings with each other. Two cylinders on the Mercury 50 sat around 110 PSI while the first managed only 70. A gap like that is bad news."
+     }
+    ]
+   },
+   {
+    "h": "Fix carburetor and fuel delivery faults",
+    "giay": 543,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Three of the four motors had carburetor trouble, and each showed it differently. The Clinton ran but cut out at higher throttle. The Mercury 25 gave only a few pops. The plug in the 3.5 stayed completely dry because no fuel was getting in."
+     },
+     {
+      "loai": "buoc",
+      "y": [
+       "Follow the fuel from the tank through the shutoff valve and pump to the last line before the carburetor.",
+       "If fuel arrives but does not get in, remove the carburetor.",
+       "Spray cleaner through the jets and passages, then look through them to confirm they are clear.",
+       "Check the needle. With the float removed, it should drop out freely instead of sticking.",
+       "Compare the needle and other parts with the parts diagram for your exact model.",
+       "Make sure the choke closes fully and the throttle plate moves when you turn the handle.",
+       "Refit everything, connect fuel, look for leaks, and only then try to start it."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "The diagram check is worth the time. On the Mercury 25, a previous owner had apparently fitted the wrong needle, so it kept sticking even after a cleaning. On the 3.5, a small broken piece of plastic meant the handle no longer opened the throttle."
+     },
+     {
+      "loai": "p",
+      "chu": "Sometimes replacing beats rebuilding. The creator could not find a rebuild kit for the 3.5, while a complete carburetor was cheap, so they swapped the whole unit. Price both options before you order."
+     }
+    ]
+   },
+   {
+    "h": "Check ignition timing if it still will not start",
+    "giay": 691,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "If compression, spark and carburetor all check out and the motor is still dead, suspect the timing. A healthy spark at the wrong moment will not run a motor."
+     },
+     {
+      "loai": "buoc",
+      "y": [
+       "Remove the pull starter and flywheel, then inspect the woodruff key that keeps the flywheel aligned. It can shear or bend.",
+       "Mark top dead center on the flywheel with a marker.",
+       "Fix a timing light in place somewhere dark and aim a camera at the timing pointer.",
+       "Pull the motor over, then review the footage to see where your mark sits when the light flashes.",
+       "Adjust the timing linkage and test again."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "The Mercury 25 was sparking roughly 8 to 10 degrees after top dead center. The creator brought it to about 2 degrees before, and the motor came to life. That setting belongs to the motor in the video, so look up the specification for yours."
+     },
+     {
+      "loai": "luu_y",
+      "chu": "This is the hardest step for a beginner. The creator admits that timing a pull-start motor alone is difficult, and the video does not explain flywheel removal or the linkage adjustment in detail. If you have never done it, get help from a mechanic."
+     }
+    ]
+   },
+   {
+    "h": "List the motor and disclose its condition",
+    "giay": 334,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "Once the motor runs well, clean it, take photos and post it on Marketplace. The Clinton was listed at $250 or best offer and went for $200 the next day. Leave some room for buyers to negotiate."
+     },
+     {
+      "loai": "p",
+      "chu": "When a buyer visits, offer to run the motor and explain the work you did. For the Mercury 25, the creator listed the timing correction, new impeller, fresh gear oil and rebuilt carburetor."
+     },
+     {
+      "loai": "p",
+      "chu": "Mention what you did not do as well. The Clinton's lower unit was never serviced because the creator lacked the special grease, so it was sold as is. That is fair if you tell the buyer you do not know when it was last maintained."
+     },
+     {
+      "loai": "p",
+      "chu": "A flood of messages right after posting can mean you priced too low. Note it for the next motor."
+     }
+    ]
+   },
+   {
+    "h": "Know your options when you buy a bad one",
+    "giay": 1620,
+    "khoi": [
+     {
+      "loai": "p",
+      "chu": "The Mercury 50 shows why the purchase price matters so much. Once you find a weak cylinder, you have two realistic routes."
+     },
+     {
+      "loai": "ds",
+      "y": [
+       "Sell it whole and state the fault. The creator asked $450, was open about cylinder one, and accepted $400.",
+       "Strip it and sell the parts on eBay. The creator estimates the lower unit and power trim alone could bring $1,000 or more, but did not try it, so treat that number as untested."
+      ]
+     },
+     {
+      "loai": "p",
+      "chu": "Parting out takes time and fills your garage. If you need your cash back quickly, selling the whole motor is simpler. Either way, never hide a compression reading."
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "h": "Can you flip outboard motors without being a mechanic?",
+    "d": "The Boat Busters creator says yes, if you buy at the right price, and points to the Mercury 50 that was resold without repair. Still, two of the four motors took careful diagnosis, so you will have fewer options without repair skills."
+   },
+   {
+    "h": "What is good compression for a used outboard?",
+    "d": "The video gives no single number. The creator accepted 79 PSI on an old two-stroke and wanted at least 100 PSI on a 3.5 four-stroke. On motors with several cylinders, the readings should be close to each other."
+   },
+   {
+    "h": "Why does my outboard have spark but not start?",
+    "d": "Fuel may not be reaching the cylinder, or the spark may come at the wrong time. Trace the fuel line and check the carburetor needle first, then inspect the flywheel key and timing."
+   },
+   {
+    "h": "How much money do you need to start flipping outboards?",
+    "d": "Boat Busters started with $100 in 2025 but already owned the tools. Budget for tools and parts on top of the motor, and check current prices where you live."
+   }
+  ]
+ }
+}
